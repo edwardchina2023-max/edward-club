@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-02T12:09:54.743569+08:00",
+  "generated_at": "2026-12-03T12:09:50.785220+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月02日 12:09",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月03日 12:09",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 112 条、直播 19 条、观点 2 条、论坛 24 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 127 条、直播 26 条、观点 1 条、论坛 24 条，已按企业家阅读场景分组。",
+    "虎嗅网：亮亮视野创始人吴斐：AI眼镜热潮中坚持克制，字幕翻译眼镜拿掉摄像头 - 虎嗅网",
     "www.36kr.com：擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会 - www.36kr.com",
     "36氪：商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 - 36氪",
-    "虎嗅网：元川微Pre-A+轮融资投后估值48亿元，新智认知与新奥资本合计投资6000万元 - 虎嗅网",
-    "Bilibili：松鼠Ai的未来0618定位专家顾均辉_哔哩哔哩 - Bilibili",
-    "Huawei：华为全联接大会演播室 - Huawei"
+    "新浪财经：WAIC上的机器人“未来态”：打乒乓、踢足球、骑着机器人去逛展 - 新浪财经",
+    "Bilibili：松鼠Ai的未来0618定位专家顾均辉_哔哩哔哩 - Bilibili"
   ],
   "sections": [
     {
@@ -63,24 +63,6 @@
           "image": ""
         },
         {
-          "title": "多项成果重磅首发！这场WAIC论坛锚定AI全球治理与可持续发展新航向 - 复旦发展研究院",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sY2xxb3lsYVNCVjNVdlJ0SmVhekFJeWlMSmlFVVpFMnRDVUVUN29fOFVadzJKZmJKeDNGb2Fpc21BX1Vudi1zOGw2MW1TOTBINENaSjdHTG5iZ0puQ0RrYnAxMzVYX2Rhc1NYYzdB?oc=5",
-          "source": "复旦发展研究院",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "多项成果重磅首发！这场WAIC论坛锚定AI全球治理与可持续发展新航向 复旦发展研究院",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBta2wwLW0xZ0lpQkY1US1vYnhxd2U0M01mWGZCQ0U1cGVwS2VlTTlVZGlwc2ZISlAybTVzZ1o2YXZaeWxDLUxCVW5MSW5qNEhwdTBWdTBBX2NUMm8?oc=5",
-          "source": "上观新闻",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 上观新闻",
-          "image": ""
-        },
-        {
           "title": "WAIC 2026“从大模型到智能体：迈向自主智能新纪元”论坛圆满举办 - 中国日报网",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mMmVqdUdEd1JvSkRSNnU2VlV6c0c0Ti1JckJmOTBLeWUzOFRwbDU0SDFraVhienB4WGJ1a3p2MklKWGlsSWdHU0JWbzN3NHEwelh2WWhsenpYaS1PMEZMeURXRDZvblZ5WkVvejdUR2pyZFEwenQ3RFc4T3E?oc=5",
           "source": "中国日报网",
@@ -108,6 +90,15 @@
           "image": ""
         },
         {
+          "title": "2026世界人工智能大会“AI+媒体”主题论坛在沪举行 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YVjhNTTNKV0gyRFBMa3V3VVpUeElObXNTdDNwSEpDRDJZeWZYVFRQVnNRQUtrVUZfT2NUR1h1ajZWbVhiSWhodllrelpwN3FuOHRuQXZlYVVRWjBrVXc?oc=5",
+          "source": "上观新闻",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“AI+媒体”主题论坛在沪举行 上观新闻",
+          "image": ""
+        },
+        {
           "title": "三地四馆、规模创纪录，WAIC 2026今日开幕 - 观察者网",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wSE95eVVKV2IxbHd4amRvSV9zVE4tVjFLTEw2VXV1MWY0eDBucVkyZVVZNkQ5MHJ0OTI2djlpQVQzSzFhWEgxZWFrSFZ0allkeFFDLVR3LUZacGdPVmJHZ3VyRTJKZw?oc=5",
           "source": "观察者网",
@@ -124,6 +115,15 @@
           "type": "论坛",
           "summary": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 新华网上海频道",
           "image": ""
+        },
+        {
+          "title": "WAIC主论坛现场直击｜第三波AI浪潮是智能体？_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wY040Rkt1Yzc3MUo5Z2NQMmtwUXBMS2RHSnVYUjMxUUZ5MmxqVlZreHdHaVFyWjBpcnpzbEtiXzdKQ1I3MzROTGxlMmtZRjhzaFVUTE9rQQ?oc=5",
+          "source": "Bilibili",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC主论坛现场直击｜第三波AI浪潮是智能体？_哔哩哔哩 Bilibili",
+          "image": ""
         }
       ]
     },
@@ -132,6 +132,24 @@
       "title": "直播间与回放入口",
       "en": "Livestream rooms and replays",
       "items": [
+        {
+          "title": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 - CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWOHdWYjdnS0J4R2ZoWWhmWXNGcGFOSG05MFM3OWNBaUVUQjRUdkRINEg2VVZqbUFScjRydEdkck1pRnUydy1HN2w2cFhUd0hCMnhxTlF6ejJxQW1VZHc?oc=5",
+          "source": "CSDN",
+          "published_at": "2026-07-20T15:00:00+08:00",
+          "type": "直播",
+          "summary": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 CSDN",
+          "image": ""
+        },
+        {
+          "title": "[新闻直播间]2026世界人工智能大会 中国气象“妈祖”方案助力全球防灾减灾 - 央视网",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QNWhBMHRCakZUNjlLeEgwU090VGdyT1RxaEh3bERKMGpsSnpBSkg0YjBoSWJhYVNDUVpMWDNlVHZ3SWJCcTgzYnZMSFgySHJWMDBUeDZwR1NPT1FoMGVZblgwblFmc212MEVyV3RVTDZobHRKTmc?oc=5",
+          "source": "央视网",
+          "published_at": "2026-07-19T15:00:00+08:00",
+          "type": "直播",
+          "summary": "[新闻直播间]2026世界人工智能大会 中国气象“妈祖”方案助力全球防灾减灾 央视网",
+          "image": ""
+        },
         {
           "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 品玩",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1STmNfOGRRX0VnVDROYldlb1dESUdsa2d6d0d1bFJNVktSRVFQWGx6aEFFSWdDS3ZjU25VSlZHbW4xSnVicW5kVg?oc=5",
@@ -157,15 +175,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
           "summary": "2026世界人工智能大会今日开幕，观察者网高端直播间全程陪伴 news.qq.com",
-          "image": ""
-        },
-        {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
-          "source": "中华网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
           "image": ""
         },
         {
@@ -205,39 +214,30 @@
           "image": ""
         },
         {
+          "title": "直播 | 华沿机器人邀您线上逛WAIC 2026 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96ZHZ0UktJVEFVZzhZWUpiZ1U3VUVOMFAzV19mbzZrMEtDWFdSMzMtcjRrVWFiZkNUN3dMT0lmMGNxejBhUHVmVmw3RjFjcHdfSC1ocnhxTm5vVWt0ZWlJOE9sdEhDMzlEZ2FBUUV6WWhPOUNsNlE?oc=5",
+          "source": "新浪财经",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "直播 | 华沿机器人邀您线上逛WAIC 2026 新浪财经",
+          "image": ""
+        },
+        {
+          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
+          "source": "中华网",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
+          "image": ""
+        },
+        {
           "title": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 - 上观新闻",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ULUhUNjFvd2hUVG5wNURQUDlhelVxNjVQQXNNclVTUjdjVDBTeWFURXdrVHotVG9JYjVNdnR4dTI0M0FwazcxN2pMWlhtUzUwTVBvdTQ4cXNYQQ?oc=5",
           "source": "上观新闻",
           "published_at": "2026-07-16T15:00:00+08:00",
           "type": "直播",
           "summary": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 上观新闻",
-          "image": ""
-        },
-        {
-          "title": "【直播预告】WAIC 2026周五开幕，观察者网高端直播间全程陪伴 - 观察者网",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JYnlxUkJRdGxmNkxwY3ZheGlEYUE4cFhfNjZrOXV5dkJka3A5VmJTMUFaLS1UQlkwZFdDLXZHSFltYzVqVFdIbWFoc0hrN2dLRC1zdEYwU2Z5T3dkNksxSkNCNS0?oc=5",
-          "source": "观察者网",
-          "published_at": "2026-07-15T15:00:00+08:00",
-          "type": "直播",
-          "summary": "【直播预告】WAIC 2026周五开幕，观察者网高端直播间全程陪伴 观察者网",
-          "image": ""
-        },
-        {
-          "title": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 - 央视网",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xeThpZ3JvX2xxVHRZSW91RTFWbldad1MtYzBPeTNyOGJ4N0hONk4xVm1FMzdPcnRzNzFESDVwcUpCd3lwSWxRdWFiYzhzMlNCckEtd0dNWTBiRE5ueC1fTm94dmZLWi14UzZ3d0NJc0VWY1RrZFE?oc=5",
-          "source": "央视网",
-          "published_at": "2026-07-08T15:00:00+08:00",
-          "type": "直播",
-          "summary": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 央视网",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会（WAIC 2026）× 36氪「氪话未来直播间」：携AI奔赴前线 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2M1d5eHpGYklHQ3Z1Z0s0Q0pUT1JYOTg4eE5FZVhZTzIwUWJUYWNwaHNWaGVUNlZuaDNZLTB3Vk5HcGxDbDM0RERRREVWS3BQZTlZ?oc=5",
-          "source": "36Kr",
-          "published_at": "2026-06-28T15:00:00+08:00",
-          "type": "直播",
-          "summary": "2026世界人工智能大会（WAIC 2026）× 36氪「氪话未来直播间」：携AI奔赴前线 36Kr",
           "image": ""
         }
       ]
@@ -247,15 +247,6 @@
       "title": "科技与科普创作者观点",
       "en": "Creator and KOL viewpoints",
       "items": [
-        {
-          "title": "上抖音逛WAIC：观点碰撞、首发探展，40余位创作者直击全球AI盛会 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzN2QWlzcHl4MFBvSVRETmpmMmVOZFlITnJ6d1FCNl92RXJxeWU5SzRnMG5yTFFPc2R4YnU4dXlqQ0hJUVNjWXlKRko2S2dBTmRhQm1Hd0p3WHlPSzdCMk1jMl8tMmlIQ1NjRDdaSlVUUFBjclRrTjFMZDVGV25TWl9rU1dRcTd0?oc=5",
-          "source": "Sohu",
-          "published_at": "2026-07-22T15:00:00+08:00",
-          "type": "观点",
-          "summary": "上抖音逛WAIC：观点碰撞、首发探展，40余位创作者直击全球AI盛会 Sohu",
-          "image": ""
-        },
         {
           "title": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 - ThePaper.cn",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1saHo0SGRqcWtjSDFTc1I4UWJ4YkZKSEVkYVBKTDNSZTktWHczTnpmVW5yb1c0QTYwT3hkcThwV1JCUTBDa0Rsa0RQdHVOQWVFLWdKWjE4ODA5QjRkTTIzdg?oc=5",
@@ -272,6 +263,15 @@
       "title": "媒体快讯与产业发布",
       "en": "Media updates and industry announcements",
       "items": [
+        {
+          "title": "亮亮视野创始人吴斐：AI眼镜热潮中坚持克制，字幕翻译眼镜拿掉摄像头 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bTBjMlpTTEUzclBPblA2d1FoZHVYNklNRm40NWxQWmIzQlJNVy0zRkk1SDNITmRvR0NQcDJad1QxamJhdHZvS19oUkc2eFF3aVlzbQ?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2026-12-02T13:53:37+08:00",
+          "type": "媒体",
+          "summary": "亮亮视野创始人吴斐：AI眼镜热潮中坚持克制，字幕翻译眼镜拿掉摄像头 虎嗅网",
+          "image": ""
+        },
         {
           "title": "擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会 - www.36kr.com",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YRVQ3U0hCTFVkTFE3UzdiWEhnOVc4dkhwZ3FmSFM5LXBIb29iU09SeVM1T1BMQkVkTExZb3RYeXVuNkdYRFZkaWJ1RmFRcVBr?oc=5",
@@ -291,12 +291,12 @@
           "image": ""
         },
         {
-          "title": "元川微Pre-A+轮融资投后估值48亿元，新智认知与新奥资本合计投资6000万元 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1NFM3eUlQVHliWDdkQmViMS1RV0dwZlFrUEM1bDBwNm92R2xDeEpCVWhoQjBPVWNoR3diRWlXc05YV2NmZUZtdElWZGxWcXduX2I3Sg?oc=5",
-          "source": "虎嗅网",
-          "published_at": "2026-11-28T14:53:47+08:00",
+          "title": "WAIC上的机器人“未来态”：打乒乓、踢足球、骑着机器人去逛展 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDBBY0tsWVBXTlBBSDZrVVduTFdfajdWcnhLcXp1ZFRDczBzVTRuVUY0c2FlZ1ZPaW1qRjBkcXFsbEZOOE03U0VZRXZHLUxwNTF1YnF6M2x4bnMwNGdkTDhuM2Zfb05oOHNRYzZtdWt1aWtXSF80M1Y0THEtTjNjVmFKZ0RkSFE?oc=5",
+          "source": "新浪财经",
+          "published_at": "2026-10-31T16:44:50+08:00",
           "type": "媒体",
-          "summary": "元川微Pre-A+轮融资投后估值48亿元，新智认知与新奥资本合计投资6000万元 虎嗅网",
+          "summary": "WAIC上的机器人“未来态”：打乒乓、踢足球、骑着机器人去逛展 新浪财经",
           "image": ""
         },
         {
@@ -309,21 +309,21 @@
           "image": ""
         },
         {
+          "title": "跟着36氪逛2026云栖大会：AI如何变成生产力？ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iSWRVODFxYk8xWkNXNWh6bFBhMDQ5OUE4WUpLU3ByZGxHN2dBUU9xeEVFdXFuZFBwVjRtMENTcXNaelF6OG5CVmN1YkpPZw?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-09-27T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "跟着36氪逛2026云栖大会：AI如何变成生产力？ 36Kr",
+          "image": ""
+        },
+        {
           "title": "华为全联接大会演播室 - Huawei",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3WUtxd0F4cnZsT1ZxbWtIS0lpLVhIei1ZVlh3VWxlcEhsanlKTXg2alNoLTJYV1JuSDJ6NVk3RFRULXJZdUl4SmYzMnotSHNKWVdza3hkZmRJQQ?oc=5",
           "source": "Huawei",
           "published_at": "2026-09-16T15:00:00+08:00",
           "type": "媒体",
           "summary": "华为全联接大会演播室 Huawei",
-          "image": ""
-        },
-        {
-          "title": "2026年服贸会海淀展区，探馆看这里→ - 京报网",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLRmlrWnMyUnRBRy1vbG5YWWM2eU1wb0dXTF9SUVBjcjNMUFoxblVLcVBQa3BfRUJOSnp4bEhmaVItWnA3dHNENmVoVGxfeHZLMnBWZUI5WWhNOGhtemJnWDJ2aHFGbVRlMTh3RXNGVkxCZw?oc=5",
-          "source": "京报网",
-          "published_at": "2026-09-09T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "2026年服贸会海淀展区，探馆看这里→ 京报网",
           "image": ""
         },
         {
@@ -354,12 +354,12 @@
           "image": ""
         },
         {
-          "title": "WAIC云逛展，机器人又进化到哪一步了？_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81OWxsOHlaWjg0MUFQUVNwT1ZQN3BKZHhidTdXcEtGTzRzTEZfenBObVVKWWE4X0dDLUlhQ2p5emFjRFZ2cTBwQ1hmVE55Mk9lSldWS0w1MA?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-07-24T15:00:00+08:00",
+          "title": "当数字人有了“活人感”：百度一镜的WAIC时刻 - DoNews",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LU1BkZ0NQVmEySWN0aHdRWWtlRWFpdEFTazM5WTQtRFprNTRQaXc1VzkzZnpZQmItTkJpdXlqWDRRY1Y1LTJycGpINVlPb1Y2amlFNWpUa2RvcGZfV2c?oc=5",
+          "source": "DoNews",
+          "published_at": "2026-07-28T15:00:00+08:00",
           "type": "媒体",
-          "summary": "WAIC云逛展，机器人又进化到哪一步了？_哔哩哔哩 Bilibili",
+          "summary": "当数字人有了“活人感”：百度一镜的WAIC时刻 DoNews",
           "image": ""
         },
         {
@@ -369,15 +369,6 @@
           "published_at": "2026-07-23T15:00:00+08:00",
           "type": "媒体",
           "summary": "同济大学科技园硬科技企业组团亮相2026世界人工智能大会 同济大学新闻网",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2025观察：AI从屏幕走向现实，Agent与具身智能加速落地 - 虎嗅",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GYlg5YVZTLUZhN1p5MzBwazZ4TGxoRExXSTlTUzJBUU5QYWdjMGZWR0VfWkhaQzNsRnRwU2habFJSUDhCcjAwN2JQUmlWRldEalFMZA?oc=5",
-          "source": "虎嗅",
-          "published_at": "2026-07-23T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "WAIC 2025观察：AI从屏幕走向现实，Agent与具身智能加速落地 虎嗅",
           "image": ""
         }
       ]
@@ -436,24 +427,6 @@
           "image": ""
         },
         {
-          "title": "多项成果重磅首发！这场WAIC论坛锚定AI全球治理与可持续发展新航向 - 复旦发展研究院",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sY2xxb3lsYVNCVjNVdlJ0SmVhekFJeWlMSmlFVVpFMnRDVUVUN29fOFVadzJKZmJKeDNGb2Fpc21BX1Vudi1zOGw2MW1TOTBINENaSjdHTG5iZ0puQ0RrYnAxMzVYX2Rhc1NYYzdB?oc=5",
-          "source": "复旦发展研究院",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "多项成果重磅首发！这场WAIC论坛锚定AI全球治理与可持续发展新航向 复旦发展研究院",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBta2wwLW0xZ0lpQkY1US1vYnhxd2U0M01mWGZCQ0U1cGVwS2VlTTlVZGlwc2ZISlAybTVzZ1o2YXZaeWxDLUxCVW5MSW5qNEhwdTBWdTBBX2NUMm8?oc=5",
-          "source": "上观新闻",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 上观新闻",
-          "image": ""
-        },
-        {
           "title": "WAIC 2026“从大模型到智能体：迈向自主智能新纪元”论坛圆满举办 - 中国日报网",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mMmVqdUdEd1JvSkRSNnU2VlV6c0c0Ti1JckJmOTBLeWUzOFRwbDU0SDFraVhienB4WGJ1a3p2MklKWGlsSWdHU0JWbzN3NHEwelh2WWhsenpYaS1PMEZMeURXRDZvblZ5WkVvejdUR2pyZFEwenQ3RFc4T3E?oc=5",
           "source": "中国日报网",
@@ -478,6 +451,15 @@
           "published_at": "2026-07-18T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会自主智能无人系统前沿与应用论坛在同济大学举行 同济大学新闻网",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会“AI+媒体”主题论坛在沪举行 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YVjhNTTNKV0gyRFBMa3V3VVpUeElObXNTdDNwSEpDRDJZeWZYVFRQVnNRQUtrVUZfT2NUR1h1ajZWbVhiSWhodllrelpwN3FuOHRuQXZlYVVRWjBrVXc?oc=5",
+          "source": "上观新闻",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“AI+媒体”主题论坛在沪举行 上观新闻",
           "image": ""
         },
         {
@@ -596,6 +578,15 @@
           "type": "直播",
           "summary": "【回放】直播世界人工智能大会开幕式：马斯克、马云、马化腾“三马”在谈什么？ 21财经",
           "image": ""
+        },
+        {
+          "title": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZXZxZDZycElld3ZPdjBZTDh3Wk1lTmVjVV9xOWhxNzV6V3dLQVNoRDhTVzNBX3NkN1RsaDVFeExOcWNZelZ6QmQzbUJfSzBVaDU0Wl96ZmxtQQ?oc=5",
+          "source": "上观新闻",
+          "published_at": "2020-06-09T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 上观新闻",
+          "image": ""
         }
       ]
     },
@@ -606,21 +597,30 @@
       "description": "展区、展台、探馆、现场走访和新品展示类直播/回放入口。",
       "items": [
         {
-          "title": "逛展直播检索：WAIC 展区 / 探馆 / 展台",
-          "url": "https://www.google.com/search?q=WAIC+%E9%80%9B%E5%B1%95+%E6%8E%A2%E9%A6%86+%E5%B1%95%E5%8C%BA+%E7%9B%B4%E6%92%AD",
-          "source": "Google Search",
-          "published_at": "",
-          "type": "直播",
-          "summary": "用于寻找媒体、展商和创作者的现场逛展直播与回放。",
+          "title": "WAIC 2026现场直击：10万平米“AI宇宙”开启，智能伙伴陪你逛展！ - 国际金融报",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tcy1RNFFuVm9qVE5DUzFwWUJxUUp1U1VmdFRpWWRISHg1TW9DSm9FbHYxdW5NbEkxNk9BNjZKM3BwM1NHVmdrVksybk5FWDRJS3dQTmRB?oc=5",
+          "source": "国际金融报",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "WAIC 2026现场直击：10万平米“AI宇宙”开启，智能伙伴陪你逛展！ 国际金融报",
           "image": ""
         },
         {
-          "title": "B站逛展视频检索",
-          "url": "https://www.google.com/search?q=site%3Abilibili.com+WAIC+%E9%80%9B%E5%B1%95+%E6%8E%A2%E9%A6%86+%E7%9B%B4%E6%92%AD",
-          "source": "Google Search",
-          "published_at": "",
+          "title": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI - 智源社区",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sZmxId1hRWFB0R2s2NXFkMVFUWGZPQk83Umk2MW9uVjItd3pad2xFNGtNQUozc1R0dXRsVHd4dFo5SmpzUFRxdw?oc=5",
+          "source": "智源社区",
+          "published_at": "2026-07-14T15:00:00+08:00",
           "type": "直播",
-          "summary": "补充视频平台上的展区走访、探馆和现场体验内容。",
+          "summary": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI 智源社区",
+          "image": ""
+        },
+        {
+          "title": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wN3EzWnhjaXRLUDVWaU1Wc3JONGtlZ2VGMFFGc0lsdVE2dG1EM2V0MVRTVDZrdUpQbmNjaUxvYUgya3VXTG9QV212dEl3cmFFTmc?oc=5",
+          "source": "Sohu",
+          "published_at": "2026-07-07T15:00:00+08:00",
+          "type": "直播",
+          "summary": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 Sohu",
           "image": ""
         }
       ]
@@ -632,12 +632,21 @@
       "description": "大会嘉宾、专家、企业家、科技媒体和科普创作者的观点解读直播/回放入口。",
       "items": [
         {
-          "title": "上抖音逛WAIC：观点碰撞、首发探展，40余位创作者直击全球AI盛会 - Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzN2QWlzcHl4MFBvSVRETmpmMmVOZFlITnJ6d1FCNl92RXJxeWU5SzRnMG5yTFFPc2R4YnU4dXlqQ0hJUVNjWXlKRko2S2dBTmRhQm1Hd0p3WHlPSzdCMk1jMl8tMmlIQ1NjRDdaSlVUUFBjclRrTjFMZDVGV25TWl9rU1dRcTd0?oc=5",
-          "source": "Sohu",
-          "published_at": "2026-07-22T15:00:00+08:00",
-          "type": "观点",
-          "summary": "上抖音逛WAIC：观点碰撞、首发探展，40余位创作者直击全球AI盛会 Sohu",
+          "title": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 - CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWOHdWYjdnS0J4R2ZoWWhmWXNGcGFOSG05MFM3OWNBaUVUQjRUdkRINEg2VVZqbUFScjRydEdkck1pRnUydy1HN2w2cFhUd0hCMnhxTlF6ejJxQW1VZHc?oc=5",
+          "source": "CSDN",
+          "published_at": "2026-07-20T15:00:00+08:00",
+          "type": "直播",
+          "summary": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 CSDN",
+          "image": ""
+        },
+        {
+          "title": "[新闻直播间]2026世界人工智能大会 中国气象“妈祖”方案助力全球防灾减灾 - 央视网",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QNWhBMHRCakZUNjlLeEgwU090VGdyT1RxaEh3bERKMGpsSnpBSkg0YjBoSWJhYVNDUVpMWDNlVHZ3SWJCcTgzYnZMSFgySHJWMDBUeDZwR1NPT1FoMGVZblgwblFmc212MEVyV3RVTDZobHRKTmc?oc=5",
+          "source": "央视网",
+          "published_at": "2026-07-19T15:00:00+08:00",
+          "type": "直播",
+          "summary": "[新闻直播间]2026世界人工智能大会 中国气象“妈祖”方案助力全球防灾减灾 央视网",
           "image": ""
         },
         {
@@ -668,15 +677,6 @@
           "image": ""
         },
         {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
-          "source": "中华网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
-          "image": ""
-        },
-        {
           "title": "[新闻直播间]2026世界人工智能大会今日开幕 - CCTV",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSFVhOVQwV3FRd3lRWU5qMlRWeUlQaGZwVF9oNmdINTNUNldSc2F5NWVQZUFaZS04V21icktmNkxXdWtoY1NMd243ang0VDNLM0JOSFhpU2FidHZ3dEJ0ckFINExVSDdDS25tU1ZJVGdPSERRd1E?oc=5",
           "source": "CCTV",
@@ -704,6 +704,24 @@
           "image": ""
         },
         {
+          "title": "直播 | 华沿机器人邀您线上逛WAIC 2026 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96ZHZ0UktJVEFVZzhZWUpiZ1U3VUVOMFAzV19mbzZrMEtDWFdSMzMtcjRrVWFiZkNUN3dMT0lmMGNxejBhUHVmVmw3RjFjcHdfSC1ocnhxTm5vVWt0ZWlJOE9sdEhDMzlEZ2FBUUV6WWhPOUNsNlE?oc=5",
+          "source": "新浪财经",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "直播 | 华沿机器人邀您线上逛WAIC 2026 新浪财经",
+          "image": ""
+        },
+        {
+          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
+          "source": "中华网",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
+          "image": ""
+        },
+        {
           "title": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 - 上观新闻",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ULUhUNjFvd2hUVG5wNURQUDlhelVxNjVQQXNNclVTUjdjVDBTeWFURXdrVHotVG9JYjVNdnR4dTI0M0FwazcxN2pMWlhtUzUwTVBvdTQ4cXNYQQ?oc=5",
           "source": "上观新闻",
@@ -719,6 +737,15 @@
           "published_at": "2026-07-15T15:00:00+08:00",
           "type": "直播",
           "summary": "【直播预告】WAIC 2026周五开幕，观察者网高端直播间全程陪伴 观察者网",
+          "image": ""
+        },
+        {
+          "title": "努比亚公布WAIC 2026产品阵容：全球首款AI智能体手机、AI宠物、直播神器 - 驱动之家",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hNlVLVGNRNUxCUGhBWEpnQnVrNllNN3ZWanhwZWlmQTVjYnBSZnExWG5zUWFiVmdNUG5KSXJwMlZlODJZeHpvMmlXMDlNbjlBTjh2VkZ0Tmg?oc=5",
+          "source": "驱动之家",
+          "published_at": "2026-07-14T15:00:00+08:00",
+          "type": "直播",
+          "summary": "努比亚公布WAIC 2026产品阵容：全球首款AI智能体手机、AI宠物、直播神器 驱动之家",
           "image": ""
         },
         {
@@ -755,6 +782,15 @@
           "published_at": "2025-07-26T15:00:00+08:00",
           "type": "直播",
           "summary": "[新闻直播间]上海 2025世界人工智能大会今天开幕 央视网",
+          "image": ""
+        },
+        {
+          "title": "36氪联合WAIC2025打造「氪话未来直播间」，深度剖析AI未来信号 - eu.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqTFcyN21tTFRHYlNUV2l1YTh3VU1JQ3k5M1lfenZnN0JmLVpaMll2aC1CZUc5TU4xdGM0OVFybnNzWmNaZXF1WHFXeDVaZXFWMTdn?oc=5",
+          "source": "eu.36kr.com",
+          "published_at": "2025-07-24T15:00:00+08:00",
+          "type": "直播",
+          "summary": "36氪联合WAIC2025打造「氪话未来直播间」，深度剖析AI未来信号 eu.36kr.com",
           "image": ""
         },
         {
@@ -812,6 +848,16 @@
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
+      "source": "虎嗅网",
+      "title": "亮亮视野创始人吴斐：AI眼镜热潮中坚持克制，字幕翻译眼镜拿掉摄像头",
+      "point": "亮亮视野创始人吴斐：AI眼镜热潮中坚持克制，字幕翻译眼镜拿掉摄像头 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1bTBjMlpTTEUzclBPblA2d1FoZHVYNklNRm40NWxQWmIzQlJNVy0zRkk1SDNITmRvR0NQcDJad1QxamJhdHZvS19oUkc2eFF3aVlzbQ?oc=5",
+      "published_at": "2026-12-02T13:53:37+08:00",
+      "type": "媒体"
+    },
+    {
+      "channel": "媒体快讯",
+      "en": "Media Signals",
       "source": "www.36kr.com",
       "title": "擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会",
       "point": "擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会 www.36kr.com",
@@ -830,54 +876,34 @@
       "type": "媒体"
     },
     {
-      "channel": "媒体快讯",
-      "en": "Media Signals",
-      "source": "虎嗅网",
-      "title": "元川微Pre-A+轮融资投后估值48亿元，新智认知与新奥资本合计投资6000万元",
-      "point": "元川微Pre-A+轮融资投后估值48亿元，新智认知与新奥资本合计投资6000万元 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1NFM3eUlQVHliWDdkQmViMS1RV0dwZlFrUEM1bDBwNm92R2xDeEpCVWhoQjBPVWNoR3diRWlXc05YV2NmZUZtdElWZGxWcXduX2I3Sg?oc=5",
-      "published_at": "2026-11-28T14:53:47+08:00",
+      "channel": "直播 / 逛展",
+      "en": "Live & Expo",
+      "source": "国际金融报",
+      "title": "WAIC 2026现场直击：10万平米“AI宇宙”开启，智能伙伴陪你逛展！",
+      "point": "WAIC 2026现场直击：10万平米“AI宇宙”开启，智能伙伴陪你逛展！ 国际金融报",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tcy1RNFFuVm9qVE5DUzFwWUJxUUp1U1VmdFRpWWRISHg1TW9DSm9FbHYxdW5NbEkxNk9BNjZKM3BwM1NHVmdrVksybk5FWDRJS3dQTmRB?oc=5",
+      "published_at": "2026-07-17T15:00:00+08:00",
       "type": "媒体"
     },
     {
       "channel": "直播 / 逛展",
       "en": "Live & Expo",
-      "source": "Google Search",
-      "title": "逛展直播检索：WAIC 展区 / 探馆 / 展台",
-      "point": "用于寻找媒体、展商和创作者的现场逛展直播与回放。",
-      "url": "https://www.google.com/search?q=WAIC+%E9%80%9B%E5%B1%95+%E6%8E%A2%E9%A6%86+%E5%B1%95%E5%8C%BA+%E7%9B%B4%E6%92%AD",
-      "published_at": "",
+      "source": "智源社区",
+      "title": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI",
+      "point": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI 智源社区",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sZmxId1hRWFB0R2s2NXFkMVFUWGZPQk83Umk2MW9uVjItd3pad2xFNGtNQUozc1R0dXRsVHd4dFo5SmpzUFRxdw?oc=5",
+      "published_at": "2026-07-14T15:00:00+08:00",
       "type": "直播"
     },
     {
       "channel": "直播 / 逛展",
       "en": "Live & Expo",
-      "source": "Google Search",
-      "title": "B站逛展视频检索",
-      "point": "补充视频平台上的展区走访、探馆和现场体验内容。",
-      "url": "https://www.google.com/search?q=site%3Abilibili.com+WAIC+%E9%80%9B%E5%B1%95+%E6%8E%A2%E9%A6%86+%E7%9B%B4%E6%92%AD",
-      "published_at": "",
-      "type": "直播"
-    },
-    {
-      "channel": "直播 / 逛展",
-      "en": "Live & Expo",
-      "source": "虎嗅网",
-      "title": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现",
-      "point": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IaEVneklzTXhzcEFYVmNpUl8wNG5qUmE2MEpNNXZGbGlBOHRCSWJHZVhRMEd3NTdBbkVjYkhzellUUldIdEtmV2dscTJPRS1mcXc?oc=5",
-      "published_at": "2026-08-25T17:48:21+08:00",
-      "type": "论坛"
-    },
-    {
-      "channel": "嘉宾 / 自媒体",
-      "en": "Guests & Creators",
       "source": "Sohu",
-      "title": "上抖音逛WAIC：观点碰撞、首发探展，40余位创作者直击全球AI盛会",
-      "point": "上抖音逛WAIC：观点碰撞、首发探展，40余位创作者直击全球AI盛会 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzN2QWlzcHl4MFBvSVRETmpmMmVOZFlITnJ6d1FCNl92RXJxeWU5SzRnMG5yTFFPc2R4YnU4dXlqQ0hJUVNjWXlKRko2S2dBTmRhQm1Hd0p3WHlPSzdCMk1jMl8tMmlIQ1NjRDdaSlVUUFBjclRrTjFMZDVGV25TWl9rU1dRcTd0?oc=5",
-      "published_at": "2026-07-22T15:00:00+08:00",
-      "type": "观点"
+      "title": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会",
+      "point": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wN3EzWnhjaXRLUDVWaU1Wc3JONGtlZ2VGMFFGc0lsdVE2dG1EM2V0MVRTVDZrdUpQbmNjaUxvYUgya3VXTG9QV212dEl3cmFFTmc?oc=5",
+      "published_at": "2026-07-07T15:00:00+08:00",
+      "type": "直播"
     },
     {
       "channel": "嘉宾 / 自媒体",
@@ -892,12 +918,22 @@
     {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "Sohu",
-      "title": "上抖音逛WAIC：观点碰撞、首发探展，40余位创作者直击全球AI盛会",
-      "point": "上抖音逛WAIC：观点碰撞、首发探展，40余位创作者直击全球AI盛会 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzN2QWlzcHl4MFBvSVRETmpmMmVOZFlITnJ6d1FCNl92RXJxeWU5SzRnMG5yTFFPc2R4YnU4dXlqQ0hJUVNjWXlKRko2S2dBTmRhQm1Hd0p3WHlPSzdCMk1jMl8tMmlIQ1NjRDdaSlVUUFBjclRrTjFMZDVGV25TWl9rU1dRcTd0?oc=5",
-      "published_at": "2026-07-22T15:00:00+08:00",
-      "type": "观点"
+      "source": "CSDN",
+      "title": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法",
+      "point": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWOHdWYjdnS0J4R2ZoWWhmWXNGcGFOSG05MFM3OWNBaUVUQjRUdkRINEg2VVZqbUFScjRydEdkck1pRnUydy1HN2w2cFhUd0hCMnhxTlF6ejJxQW1VZHc?oc=5",
+      "published_at": "2026-07-20T15:00:00+08:00",
+      "type": "直播"
+    },
+    {
+      "channel": "嘉宾 / 自媒体",
+      "en": "Guests & Creators",
+      "source": "央视网",
+      "title": "[新闻直播间]2026世界人工智能大会 中国气象“妈祖”方案助力全球防灾减灾",
+      "point": "[新闻直播间]2026世界人工智能大会 中国气象“妈祖”方案助力全球防灾减灾 央视网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QNWhBMHRCakZUNjlLeEgwU090VGdyT1RxaEh3bERKMGpsSnpBSkg0YjBoSWJhYVNDUVpMWDNlVHZ3SWJCcTgzYnZMSFgySHJWMDBUeDZwR1NPT1FoMGVZblgwblFmc212MEVyV3RVTDZobHRKTmc?oc=5",
+      "published_at": "2026-07-19T15:00:00+08:00",
+      "type": "直播"
     }
   ],
   "sources": [
