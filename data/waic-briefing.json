@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T11:45:36.214752+08:00",
+  "generated_at": "2026-12-05T21:05:37.887384+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月05日 11:45",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月05日 21:05",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 126 条、直播 28 条、观点 1 条、论坛 25 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 125 条、直播 29 条、观点 1 条、论坛 24 条，已按企业家阅读场景分组。",
     "36氪：2022 未来漫游计划 - 36氪",
-    "www.36kr.com：擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会 - www.36kr.com",
     "虎嗅网：英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 - 虎嗅网",
     "36氪：商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 - 36氪",
+    "36Kr：擎天租首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代| 36氪 2026WISE商业之王大会 - 36Kr",
     "36Kr：智联视界携8868体育国际官方网站智能转播平台亮相世界体育科技大会 - 36Kr"
   ],
   "sections": [
@@ -133,6 +133,15 @@
       "en": "Livestream rooms and replays",
       "items": [
         {
+          "title": "直播预告｜乌镇峰会探馆！看机器人天团秀“十八般武艺” - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9udkJyOGdHblNvT0ZBa0VyNnY5TUc3M2NNU2ozV1U4OEtmSGF1U2JselJIbW4xVVdsc2FXTGZQN1hjMnVRU2h0YmFwSlc?oc=5",
+          "source": "凤凰网",
+          "published_at": "2026-11-05T16:00:00+08:00",
+          "type": "直播",
+          "summary": "直播预告｜乌镇峰会探馆！看机器人天团秀“十八般武艺” 凤凰网",
+          "image": ""
+        },
+        {
           "title": "[新闻直播间]上海 2026世界人工智能大会 AI智慧装备助力深井高危现场作业 - 央视网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaldJc3lVMndQLXRfMHhHU3Y5dmJOaVRqaVI3STdqRlFWejZwRW9BR0VaN3ExOUk3MnFvbnp0Z3VTaHE2VHZpUUhrT2pkT21Qd3hoTC1Ib2FGX3dmRXlfdDFfSlVTdVJ6Mlk2SThRcEpMV2JyVFE?oc=5",
           "source": "央视网",
@@ -187,6 +196,15 @@
           "image": ""
         },
         {
+          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
+          "source": "中华网",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
+          "image": ""
+        },
+        {
           "title": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 上观新闻",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQ0UtYUpIdTJ2XzRGUy04cGh3amIxMzJvV3BnQVNnUnBxaFRFVHpvT1Azc21NTTEtaHJBVk1rM282SlpwZGZQbUtYMDJjLUh6MTdSNkZlTTkxUQ?oc=5",
           "source": "上观新闻",
@@ -221,24 +239,6 @@
           "type": "直播",
           "summary": "直播 | 华沿机器人邀您线上逛WAIC 2026 新浪财经",
           "image": ""
-        },
-        {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
-          "source": "中华网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
-          "image": ""
-        },
-        {
-          "title": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42enQ4azlGcWNrYk5FWkpVU1AwMzdyTFNXTGF3TUpmemdpU1BfdWY5Ni04UWVtRWlxY29WSjNrc0J2YXRYYkg1N3ZYRi1mUDlfR0tGSEw5QjQ5eVUz?oc=5",
-          "source": "上观新闻",
-          "published_at": "2026-07-16T15:00:00+08:00",
-          "type": "直播",
-          "summary": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 上观新闻",
-          "image": ""
         }
       ]
     },
@@ -248,12 +248,12 @@
       "en": "Creator and KOL viewpoints",
       "items": [
         {
-          "title": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 - ThePaper.cn",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1saHo0SGRqcWtjSDFTc1I4UWJ4YkZKSEVkYVBKTDNSZTktWHczTnpmVW5yb1c0QTYwT3hkcThwV1JCUTBDa0Rsa0RQdHVOQWVFLWdKWjE4ODA5QjRkTTIzdg?oc=5",
-          "source": "ThePaper.cn",
+          "title": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 - Sohu",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGNDdHhHVXhGQzg1LWxieEloV1NoQ0pZRVVwY1BOVVlqaEE2Tjg0anY2RWw2ZDV0SGhMem1FSmpQVXduYmw1QmRydFdxZzV5OU5UTmM2WUJoaFBoRXVPUEVlMFJ5MW5ueThiYTdNdk1nSTRwY1gwWlVTT1g4VlFmTm9VM1FvUmpMb2N1clZ5bTZ5Q0cyZm03UmgyUmJhU3Np?oc=5",
+          "source": "Sohu",
           "published_at": "2026-07-19T15:00:00+08:00",
           "type": "观点",
-          "summary": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 ThePaper.cn",
+          "summary": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 Sohu",
           "image": ""
         }
       ]
@@ -273,15 +273,6 @@
           "image": ""
         },
         {
-          "title": "擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会 - www.36kr.com",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YRVQ3U0hCTFVkTFE3UzdiWEhnOVc4dkhwZ3FmSFM5LXBIb29iU09SeVM1T1BMQkVkTExZb3RYeXVuNkdYRFZkaWJ1RmFRcVBr?oc=5",
-          "source": "www.36kr.com",
-          "published_at": "2026-12-01T11:45:18+08:00",
-          "type": "媒体",
-          "summary": "擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会 www.36kr.com",
-          "image": ""
-        },
-        {
           "title": "英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 - 虎嗅网",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRXpHS3IxZnJtNlhEcnNuX3R6REh4eFhkTVBJY0Nkc2o5ejdFSDdYbmI0enZGMWdvZWlwbHJ2YlJKTEllbGdOcVJMQ2w0dExnZXEtWg?oc=5",
           "source": "虎嗅网",
@@ -297,6 +288,15 @@
           "published_at": "2026-11-30T23:38:00+08:00",
           "type": "媒体",
           "summary": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 36氪",
+          "image": ""
+        },
+        {
+          "title": "擎天租首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代| 36氪 2026WISE商业之王大会 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvTy05RnZ6N3RNdnVzRVA1ZlQ5bU56Vlhac19HTmFSeXpSYlRHNU82M3ZGOXBkZ1A4Q3BjT0dmbHBBazhja0xUVjRkc3k3Zw?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-11-30T19:41:00+08:00",
+          "type": "媒体",
+          "summary": "擎天租首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代| 36氪 2026WISE商业之王大会 36Kr",
           "image": ""
         },
         {
@@ -554,11 +554,20 @@
         },
         {
           "title": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 - 央视网",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xeThpZ3JvX2xxVHRZSW91RTFWbldad1MtYzBPeTNyOGJ4N0hONk4xVm1FMzdPcnRzNzFESDVwcUpCd3lwSWxRdWFiYzhzMlNCckEtd0dNWTBiRE5ueC1fTm94dmZLWi14UzZ3d0NJc0VWY1RrZFE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pQTBnQTJhTkUyU3dUUmR1Zkl4RFdpdGxPN3J3UV8zMl9fZzRiZGoxQWd6UjFuLVVNOGI0QjJvYXFKMENrRC1BZ1lsWVlZTXRIVjRlTkQwTkhZLWlkRl9tSVNua1hUQWpFbVhxNnN4eWtIWUltVVE?oc=5",
           "source": "央视网",
           "published_at": "2026-07-08T15:00:00+08:00",
           "type": "直播",
           "summary": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 央视网",
+          "image": ""
+        },
+        {
+          "title": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 - CCTV",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySTNyNkR4dGt2b0lqZ2x3N01PVmwzTml3TTkxblRXYVM5SFNwRFpGS0tqTGI3WHoyZXRndU51OUxFQnJFQ0hQdldHSWpvdGVRUUltZzJ4T0N2VE1NRWVTdjc3al9EbFFKMGRPeUdLbEx4LVJQcGc?oc=5",
+          "source": "CCTV",
+          "published_at": "2026-07-07T15:00:00+08:00",
+          "type": "直播",
+          "summary": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 CCTV",
           "image": ""
         },
         {
@@ -578,6 +587,15 @@
       "en": "Expo Walkthroughs",
       "description": "展区、展台、探馆、现场走访和新品展示类直播/回放入口。",
       "items": [
+        {
+          "title": "直播预告｜乌镇峰会探馆！看机器人天团秀“十八般武艺” - 凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9udkJyOGdHblNvT0ZBa0VyNnY5TUc3M2NNU2ozV1U4OEtmSGF1U2JselJIbW4xVVdsc2FXTGZQN1hjMnVRU2h0YmFwSlc?oc=5",
+          "source": "凤凰网",
+          "published_at": "2026-11-05T16:00:00+08:00",
+          "type": "直播",
+          "summary": "直播预告｜乌镇峰会探馆！看机器人天团秀“十八般武艺” 凤凰网",
+          "image": ""
+        },
         {
           "title": "WAIC 2026现场直击：10万平米“AI宇宙”开启，智能伙伴陪你逛展！ - 国际金融报",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tcy1RNFFuVm9qVE5DUzFwWUJxUUp1U1VmdFRpWWRISHg1TW9DSm9FbHYxdW5NbEkxNk9BNjZKM3BwM1NHVmdrVksybk5FWDRJS3dQTmRB?oc=5",
@@ -668,6 +686,15 @@
           "image": ""
         },
         {
+          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
+          "source": "中华网",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
+          "image": ""
+        },
+        {
           "title": "[新闻直播间]2026世界人工智能大会今日开幕 - CCTV",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSFVhOVQwV3FRd3lRWU5qMlRWeUlQaGZwVF9oNmdINTNUNldSc2F5NWVQZUFaZS04V21icktmNkxXdWtoY1NMd243ang0VDNLM0JOSFhpU2FidHZ3dEJ0ckFINExVSDdDS25tU1ZJVGdPSERRd1E?oc=5",
           "source": "CCTV",
@@ -692,15 +719,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
           "summary": "直播 | 华沿机器人邀您线上逛WAIC 2026 新浪财经",
-          "image": ""
-        },
-        {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
-          "source": "中华网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
           "image": ""
         },
         {
@@ -867,22 +885,32 @@
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "www.36kr.com",
-      "title": "擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会",
-      "point": "擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会 www.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YRVQ3U0hCTFVkTFE3UzdiWEhnOVc4dkhwZ3FmSFM5LXBIb29iU09SeVM1T1BMQkVkTExZb3RYeXVuNkdYRFZkaWJ1RmFRcVBr?oc=5",
-      "published_at": "2026-12-01T11:45:18+08:00",
-      "type": "媒体"
-    },
-    {
-      "channel": "媒体快讯",
-      "en": "Media Signals",
       "source": "虎嗅网",
       "title": "英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验",
       "point": "英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRXpHS3IxZnJtNlhEcnNuX3R6REh4eFhkTVBJY0Nkc2o5ejdFSDdYbmI0enZGMWdvZWlwbHJ2YlJKTEllbGdOcVJMQ2w0dExnZXEtWg?oc=5",
       "published_at": "2026-12-01T07:27:17+08:00",
       "type": "媒体"
+    },
+    {
+      "channel": "媒体快讯",
+      "en": "Media Signals",
+      "source": "36氪",
+      "title": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会",
+      "point": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QY3RHUHQ1elAzRjhTOVNCOFloTHpnQTZ5RVJyNlEzb3VKSXhlUXQ1M3Qwb3RITS1OWUFCNGYwVEQwNjdHaFJCQldseTVRdw?oc=5",
+      "published_at": "2026-11-30T23:38:00+08:00",
+      "type": "媒体"
+    },
+    {
+      "channel": "直播 / 逛展",
+      "en": "Live & Expo",
+      "source": "凤凰网",
+      "title": "直播预告｜乌镇峰会探馆！看机器人天团秀“十八般武艺”",
+      "point": "直播预告｜乌镇峰会探馆！看机器人天团秀“十八般武艺” 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9udkJyOGdHblNvT0ZBa0VyNnY5TUc3M2NNU2ozV1U4OEtmSGF1U2JselJIbW4xVVdsc2FXTGZQN1hjMnVRU2h0YmFwSlc?oc=5",
+      "published_at": "2026-11-05T16:00:00+08:00",
+      "type": "直播"
     },
     {
       "channel": "直播 / 逛展",
@@ -905,22 +933,12 @@
       "type": "直播"
     },
     {
-      "channel": "直播 / 逛展",
-      "en": "Live & Expo",
-      "source": "Sohu",
-      "title": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会",
-      "point": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wN3EzWnhjaXRLUDVWaU1Wc3JONGtlZ2VGMFFGc0lsdVE2dG1EM2V0MVRTVDZrdUpQbmNjaUxvYUgya3VXTG9QV212dEl3cmFFTmc?oc=5",
-      "published_at": "2026-07-07T15:00:00+08:00",
-      "type": "直播"
-    },
-    {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "ThePaper.cn",
+      "source": "Sohu",
       "title": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会",
-      "point": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1saHo0SGRqcWtjSDFTc1I4UWJ4YkZKSEVkYVBKTDNSZTktWHczTnpmVW5yb1c0QTYwT3hkcThwV1JCUTBDa0Rsa0RQdHVOQWVFLWdKWjE4ODA5QjRkTTIzdg?oc=5",
+      "point": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 Sohu",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGNDdHhHVXhGQzg1LWxieEloV1NoQ0pZRVVwY1BOVVlqaEE2Tjg0anY2RWw2ZDV0SGhMem1FSmpQVXduYmw1QmRydFdxZzV5OU5UTmM2WUJoaFBoRXVPUEVlMFJ5MW5ueThiYTdNdk1nSTRwY1gwWlVTT1g4VlFmTm9VM1FvUmpMb2N1clZ5bTZ5Q0cyZm03UmgyUmJhU3Np?oc=5",
       "published_at": "2026-07-19T15:00:00+08:00",
       "type": "观点"
     },
