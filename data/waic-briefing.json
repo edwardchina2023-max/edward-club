@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T06:07:14.549287+08:00",
+  "generated_at": "2026-12-05T11:45:36.214752+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月05日 06:07",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月05日 11:45",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 127 条、直播 28 条、观点 1 条、论坛 24 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 126 条、直播 28 条、观点 1 条、论坛 25 条，已按企业家阅读场景分组。",
+    "36氪：2022 未来漫游计划 - 36氪",
     "www.36kr.com：擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会 - www.36kr.com",
     "虎嗅网：英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 - 虎嗅网",
     "36氪：商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 - 36氪",
-    "36Kr：智联视界携8868体育国际官方网站智能转播平台亮相世界体育科技大会 - 36Kr",
-    "Bilibili：松鼠Ai的未来0618定位专家顾均辉_哔哩哔哩 - Bilibili"
+    "36Kr：智联视界携8868体育国际官方网站智能转播平台亮相世界体育科技大会 - 36Kr"
   ],
   "sections": [
     {
@@ -33,6 +33,15 @@
           "published_at": "2026-07-27T15:00:00+08:00",
           "type": "论坛",
           "summary": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势 智慧城市行业分析",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会“数据要素×行业智能体”分论坛在沪举办 - 央视网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14VVBwcDBnRUp4dU4zM09Na1cwMzNHMDR5SHVrMDFvN2N3dkdULVdLTDdCUm53Qm16NkpxTVY0MlhESWdKdEZVVFZadkh1emxsdk5JNjNHQ2p4c3BGU3NPazg0MkVnZ2NXeXU5Q1pQeHhGeDlEQ1VDcGM5eGplQQ?oc=5",
+          "source": "央视网",
+          "published_at": "2026-07-22T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“数据要素×行业智能体”分论坛在沪举办 央视网",
           "image": ""
         },
         {
@@ -60,15 +69,6 @@
           "published_at": "2026-07-21T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行 中国日报网",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会｜上海市第七人民医院胡聃教授出席浦江医学人工智能论坛并作主题分享报告 - 新华网上海",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VUk5nS25OOWRzd2VjTUtWWW5LR3pFYzA2aFo5R2YxMHlmNjhYd3llWXF4RGM3OUYxN21xNTlPal9JZ3MwZ2xpbldEeTdCdWlnSVNDRFNVdFV4ckpCT0xTOEtzT0pnT0N5T0FXVXlaTFdocTVI?oc=5",
-          "source": "新华网上海",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "2026世界人工智能大会｜上海市第七人民医院胡聃教授出席浦江医学人工智能论坛并作主题分享报告 新华网上海",
           "image": ""
         },
         {
@@ -264,6 +264,15 @@
       "en": "Media updates and industry announcements",
       "items": [
         {
+          "title": "2022 未来漫游计划 - 36氪",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51N25lc1pOREZUazNfSWVzQnQtOHNOeHN0NUpiNWxJbE5XU2lySzFrLXhKZ1QxLUlXcjdSSXFIYUFGUmxlYk9pOW1aNnZFamhJQk1MR2FCNmd0WnM?oc=5",
+          "source": "36氪",
+          "published_at": "2026-12-04T14:59:47+08:00",
+          "type": "媒体",
+          "summary": "2022 未来漫游计划 36氪",
+          "image": ""
+        },
+        {
           "title": "擎天租 首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代 | 36氪 2026WISE商业之王大会 - www.36kr.com",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YRVQ3U0hCTFVkTFE3UzdiWEhnOVc4dkhwZ3FmSFM5LXBIb29iU09SeVM1T1BMQkVkTExZb3RYeXVuNkdYRFZkaWJ1RmFRcVBr?oc=5",
           "source": "www.36kr.com",
@@ -361,15 +370,6 @@
           "type": "媒体",
           "summary": "带着AI去前线！36氪逛透WAIC，带你看懂2026全行业AI最真实走向！ 36Kr",
           "image": ""
-        },
-        {
-          "title": "SMG千人团队深度参与2026世界人工智能大会 - guan.media",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FU1BueTFZM2ZXT2xEemNWY29KMmNQWF9VUGRTczhCTXB4ZEJ0Znp2Q3NaY2VHMUlkRXdIcnVGTWdRRzZFV0lwcDBfSnZZcENwcTdZ?oc=5",
-          "source": "guan.media",
-          "published_at": "2026-07-22T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "SMG千人团队深度参与2026世界人工智能大会 guan.media",
-          "image": ""
         }
       ]
     }
@@ -400,6 +400,15 @@
           "image": ""
         },
         {
+          "title": "2026世界人工智能大会“数据要素×行业智能体”分论坛在沪举办 - 央视网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14VVBwcDBnRUp4dU4zM09Na1cwMzNHMDR5SHVrMDFvN2N3dkdULVdLTDdCUm53Qm16NkpxTVY0MlhESWdKdEZVVFZadkh1emxsdk5JNjNHQ2p4c3BGU3NPazg0MkVnZ2NXeXU5Q1pQeHhGeDlEQ1VDcGM5eGplQQ?oc=5",
+          "source": "央视网",
+          "published_at": "2026-07-22T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“数据要素×行业智能体”分论坛在沪举办 央视网",
+          "image": ""
+        },
+        {
           "title": "启明头条 | WAIC启明创投·创业与投资论坛—从算力原点到应用落地的进化征程成功举办 - 启明创投",
           "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQVXByRVQ1S1lURXZKOGFtMWIzQ2UwcTdlWnFyc2o3QjFKNXdrdzhXOFJnSXVIOWp3eEFfSlY2MURvc0lRNHBaQjZUNmhJaXdwSmp6VFA5UGZiTkVhbGFacXpkeThXcG5MS19OUEdLeXJTUklVdWwxWlF3UDNwM3VZc2ZuZDFIazVsVVBLaHY1TmFRaFpzeXhQRi1ET29mdlFfcVFkNzloOE1PU1ViTGF5ZUl2bDRmMDRjTFdqSkhRbzBvTC01MDEtYzhZLVEwX0RrN0VqdlgzWk02ajNLVHB6dWl2VzJYNkdEaURnT1VabUFjVlV5TkVoZjZENkVJUTNqVG53YTZod3c2Z2FIWEVUY19abUY0YnNZLTdKWVd2dzZLaS0wYXVCWTZHUlB6ZGNoSXNSTk1FaW5HS0pVZlVRZjNhYnZkVTRhcFpoU1hiMkdrQlhTODFpbjN5eXU3cFl4dV9pdWE0ODA0X2w4TjVyRUpCRWsySUdOdzV2REJvUXlXS0FMZUNJSUVOSC13YjJPMHdORThZRVo3U3dYQXp2WGJjQlU1ZFh1cG5CemIxSWlXUVF0eTRncE9jelNNQ0h5QnRkSDZ5TWhsLWpnS2FYVkYyOC1FYkJFaHhjVnNDeEozY2QtS1Y1X0tCeFlxLXVGbndfVFEzbUpmMUk?oc=5",
           "source": "启明创投",
@@ -424,15 +433,6 @@
           "published_at": "2026-07-21T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行 中国日报网",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会｜上海市第七人民医院胡聃教授出席浦江医学人工智能论坛并作主题分享报告 - 新华网上海",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VUk5nS25OOWRzd2VjTUtWWW5LR3pFYzA2aFo5R2YxMHlmNjhYd3llWXF4RGM3OUYxN21xNTlPal9JZ3MwZ2xpbldEeTdCdWlnSVNDRFNVdFV4ckpCT0xTOEtzT0pnT0N5T0FXVXlaTFdocTVI?oc=5",
-          "source": "新华网上海",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "2026世界人工智能大会｜上海市第七人民医院胡聃教授出席浦江医学人工智能论坛并作主题分享报告 新华网上海",
           "image": ""
         },
         {
@@ -554,20 +554,11 @@
         },
         {
           "title": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 - 央视网",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pQTBnQTJhTkUyU3dUUmR1Zkl4RFdpdGxPN3J3UV8zMl9fZzRiZGoxQWd6UjFuLVVNOGI0QjJvYXFKMENrRC1BZ1lsWVlZTXRIVjRlTkQwTkhZLWlkRl9tSVNua1hUQWpFbVhxNnN4eWtIWUltVVE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xeThpZ3JvX2xxVHRZSW91RTFWbldad1MtYzBPeTNyOGJ4N0hONk4xVm1FMzdPcnRzNzFESDVwcUpCd3lwSWxRdWFiYzhzMlNCckEtd0dNWTBiRE5ueC1fTm94dmZLWi14UzZ3d0NJc0VWY1RrZFE?oc=5",
           "source": "央视网",
           "published_at": "2026-07-08T15:00:00+08:00",
           "type": "直播",
           "summary": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 央视网",
-          "image": ""
-        },
-        {
-          "title": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 - CCTV",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySTNyNkR4dGt2b0lqZ2x3N01PVmwzTml3TTkxblRXYVM5SFNwRFpGS0tqTGI3WHoyZXRndU51OUxFQnJFQ0hQdldHSWpvdGVRUUltZzJ4T0N2VE1NRWVTdjc3al9EbFFKMGRPeUdLbEx4LVJQcGc?oc=5",
-          "source": "CCTV",
-          "published_at": "2026-07-07T15:00:00+08:00",
-          "type": "直播",
-          "summary": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 CCTV",
           "image": ""
         },
         {
@@ -856,12 +847,22 @@
     {
       "channel": "官方 / 论坛",
       "en": "Official & Forum",
-      "source": "启明创投",
-      "title": "启明头条 | WAIC启明创投·创业与投资论坛—从算力原点到应用落地的进化征程成功举办",
-      "point": "启明头条 | WAIC启明创投·创业与投资论坛—从算力原点到应用落地的进化征程成功举办 启明创投",
-      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQVXByRVQ1S1lURXZKOGFtMWIzQ2UwcTdlWnFyc2o3QjFKNXdrdzhXOFJnSXVIOWp3eEFfSlY2MURvc0lRNHBaQjZUNmhJaXdwSmp6VFA5UGZiTkVhbGFacXpkeThXcG5MS19OUEdLeXJTUklVdWwxWlF3UDNwM3VZc2ZuZDFIazVsVVBLaHY1TmFRaFpzeXhQRi1ET29mdlFfcVFkNzloOE1PU1ViTGF5ZUl2bDRmMDRjTFdqSkhRbzBvTC01MDEtYzhZLVEwX0RrN0VqdlgzWk02ajNLVHB6dWl2VzJYNkdEaURnT1VabUFjVlV5TkVoZjZENkVJUTNqVG53YTZod3c2Z2FIWEVUY19abUY0YnNZLTdKWVd2dzZLaS0wYXVCWTZHUlB6ZGNoSXNSTk1FaW5HS0pVZlVRZjNhYnZkVTRhcFpoU1hiMkdrQlhTODFpbjN5eXU3cFl4dV9pdWE0ODA0X2w4TjVyRUpCRWsySUdOdzV2REJvUXlXS0FMZUNJSUVOSC13YjJPMHdORThZRVo3U3dYQXp2WGJjQlU1ZFh1cG5CemIxSWlXUVF0eTRncE9jelNNQ0h5QnRkSDZ5TWhsLWpnS2FYVkYyOC1FYkJFaHhjVnNDeEozY2QtS1Y1X0tCeFlxLXVGbndfVFEzbUpmMUk?oc=5",
+      "source": "央视网",
+      "title": "2026世界人工智能大会“数据要素×行业智能体”分论坛在沪举办",
+      "point": "2026世界人工智能大会“数据要素×行业智能体”分论坛在沪举办 央视网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14VVBwcDBnRUp4dU4zM09Na1cwMzNHMDR5SHVrMDFvN2N3dkdULVdLTDdCUm53Qm16NkpxTVY0MlhESWdKdEZVVFZadkh1emxsdk5JNjNHQ2p4c3BGU3NPazg0MkVnZ2NXeXU5Q1pQeHhGeDlEQ1VDcGM5eGplQQ?oc=5",
       "published_at": "2026-07-22T15:00:00+08:00",
       "type": "论坛"
+    },
+    {
+      "channel": "媒体快讯",
+      "en": "Media Signals",
+      "source": "36氪",
+      "title": "2022 未来漫游计划",
+      "point": "2022 未来漫游计划 36氪",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51N25lc1pOREZUazNfSWVzQnQtOHNOeHN0NUpiNWxJbE5XU2lySzFrLXhKZ1QxLUlXcjdSSXFIYUFGUmxlYk9pOW1aNnZFamhJQk1MR2FCNmd0WnM?oc=5",
+      "published_at": "2026-12-04T14:59:47+08:00",
+      "type": "媒体"
     },
     {
       "channel": "媒体快讯",
@@ -881,16 +882,6 @@
       "point": "英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRXpHS3IxZnJtNlhEcnNuX3R6REh4eFhkTVBJY0Nkc2o5ejdFSDdYbmI0enZGMWdvZWlwbHJ2YlJKTEllbGdOcVJMQ2w0dExnZXEtWg?oc=5",
       "published_at": "2026-12-01T07:27:17+08:00",
-      "type": "媒体"
-    },
-    {
-      "channel": "媒体快讯",
-      "en": "Media Signals",
-      "source": "36氪",
-      "title": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会",
-      "point": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QY3RHUHQ1elAzRjhTOVNCOFloTHpnQTZ5RVJyNlEzb3VKSXhlUXQ1M3Qwb3RITS1OWUFCNGYwVEQwNjdHaFJCQldseTVRdw?oc=5",
-      "published_at": "2026-11-30T23:38:00+08:00",
       "type": "媒体"
     },
     {
