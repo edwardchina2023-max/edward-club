@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T09:59:56.856885+08:00",
+  "generated_at": "2026-12-07T19:22:59.413692+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月07日 09:59",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月07日 19:22",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 126 条、直播 26 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 125 条、直播 23 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
     "36氪：2022 未来漫游计划 - 36氪",
     "虎嗅网：英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 - 虎嗅网",
     "36氪：商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 - 36氪",
@@ -178,21 +178,12 @@
           "image": ""
         },
         {
-          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdnVvaExCWGxDT0FTOFkzLUYzWXExekV2NnpOWk5MQ3RYaEEwcVhKWTlpSFpkSlpKUWdTYl9VakJkT0FMQjYzb0g2aTNrTV9FVW1nQmE0LU1ERllrdTZWZUNYdHI1VzRkUzU2ajBYcw?oc=5",
-          "source": "新浪财经",
-          "published_at": "2026-07-17T16:20:41+08:00",
-          "type": "直播",
-          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会今日开幕，观察者网高端直播间全程陪伴 - news.qq.com",
+          "title": "2026世界人工智能大会今日开幕，观察者网高端直播间全程陪伴 - 腾讯新闻",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uS0VHOFNsUG04YjRYVTItbnk3U1NqTG5MYU1Qc2FXb2RLZ1ctOXQ5Wk80UENUSW9rWF9leDgzYXlYWDMtdjgtaV9hZl9PZVpISXVIeEJ3?oc=5",
-          "source": "news.qq.com",
+          "source": "腾讯新闻",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
-          "summary": "2026世界人工智能大会今日开幕，观察者网高端直播间全程陪伴 news.qq.com",
+          "summary": "2026世界人工智能大会今日开幕，观察者网高端直播间全程陪伴 腾讯新闻",
           "image": ""
         },
         {
@@ -238,6 +229,15 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
           "summary": "直播 | 华沿机器人邀您线上逛WAIC 2026 新浪财经",
+          "image": ""
+        },
+        {
+          "title": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42enQ4azlGcWNrYk5FWkpVU1AwMzdyTFNXTGF3TUpmemdpU1BfdWY5Ni04UWVtRWlxY29WSjNrc0J2YXRYYkg1N3ZYRi1mUDlfR0tGSEw5QjQ5eVUz?oc=5",
+          "source": "上观新闻",
+          "published_at": "2026-07-16T15:00:00+08:00",
+          "type": "直播",
+          "summary": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 上观新闻",
           "image": ""
         }
       ]
@@ -345,6 +345,15 @@
           "image": ""
         },
         {
+          "title": "上海包玉刚实验学校亮相世界人工智能大会WAIC 2026：科创教育非遗AI 多元绽放 - 美通社",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ReHFjWjdKOGpGVHUzTURXTlg1S25FQU85ZmpQdTNUejN6SmhfY0FXV0FlWUMxa0pEcGVxckY1OEdyb1FZamZXcmpyNjEyaTdRNkVDbWpMQQ?oc=5",
+          "source": "美通社",
+          "published_at": "2026-07-28T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "上海包玉刚实验学校亮相世界人工智能大会WAIC 2026：科创教育非遗AI 多元绽放 美通社",
+          "image": ""
+        },
+        {
           "title": "当数字人有了“活人感”：百度一镜的WAIC时刻 - DoNews",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LU1BkZ0NQVmEySWN0aHdRWWtlRWFpdEFTazM5WTQtRFprNTRQaXc1VzkzZnpZQmItTkJpdXlqWDRRY1Y1LTJycGpINVlPb1Y2amlFNWpUa2RvcGZfV2c?oc=5",
           "source": "DoNews",
@@ -360,15 +369,6 @@
           "published_at": "2026-07-23T15:00:00+08:00",
           "type": "媒体",
           "summary": "带着AI去前线！36氪逛透WAIC，带你看懂2026全行业AI最真实走向！ 36Kr",
-          "image": ""
-        },
-        {
-          "title": "SMG千人团队深度参与2026世界人工智能大会 - guan.media",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FU1BueTFZM2ZXT2xEemNWY29KMmNQWF9VUGRTczhCTXB4ZEJ0Znp2Q3NaY2VHMUlkRXdIcnVGTWdRRzZFV0lwcDBfSnZZcENwcTdZ?oc=5",
-          "source": "guan.media",
-          "published_at": "2026-07-22T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "SMG千人团队深度参与2026世界人工智能大会 guan.media",
           "image": ""
         }
       ]
@@ -553,12 +553,12 @@
           "image": ""
         },
         {
-          "title": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 - CCTV",
+          "title": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 - 央视网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySTNyNkR4dGt2b0lqZ2x3N01PVmwzTml3TTkxblRXYVM5SFNwRFpGS0tqTGI3WHoyZXRndU51OUxFQnJFQ0hQdldHSWpvdGVRUUltZzJ4T0N2VE1NRWVTdjc3al9EbFFKMGRPeUdLbEx4LVJQcGc?oc=5",
-          "source": "CCTV",
+          "source": "央视网",
           "published_at": "2026-07-07T15:00:00+08:00",
           "type": "直播",
-          "summary": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 CCTV",
+          "summary": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 央视网",
           "image": ""
         },
         {
@@ -668,21 +668,12 @@
           "image": ""
         },
         {
-          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdnVvaExCWGxDT0FTOFkzLUYzWXExekV2NnpOWk5MQ3RYaEEwcVhKWTlpSFpkSlpKUWdTYl9VakJkT0FMQjYzb0g2aTNrTV9FVW1nQmE0LU1ERllrdTZWZUNYdHI1VzRkUzU2ajBYcw?oc=5",
-          "source": "新浪财经",
-          "published_at": "2026-07-17T16:20:41+08:00",
-          "type": "直播",
-          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会今日开幕，观察者网高端直播间全程陪伴 - news.qq.com",
+          "title": "2026世界人工智能大会今日开幕，观察者网高端直播间全程陪伴 - 腾讯新闻",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uS0VHOFNsUG04YjRYVTItbnk3U1NqTG5MYU1Qc2FXb2RLZ1ctOXQ5Wk80UENUSW9rWF9leDgzYXlYWDMtdjgtaV9hZl9PZVpISXVIeEJ3?oc=5",
-          "source": "news.qq.com",
+          "source": "腾讯新闻",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
-          "summary": "2026世界人工智能大会今日开幕，观察者网高端直播间全程陪伴 news.qq.com",
+          "summary": "2026世界人工智能大会今日开幕，观察者网高端直播间全程陪伴 腾讯新闻",
           "image": ""
         },
         {
@@ -749,15 +740,6 @@
           "image": ""
         },
         {
-          "title": "[新闻直播间]2026世界人工智能大会启幕在即 布展进入冲刺阶段 各界期待全球AI盛会 - 央视网",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84RDdPQTFXS25OR3BMTEI5ZXlMaGozR25TYW50QXZxZkdqWm5DU2Z3cExnSVhoY3dEb2xVdDUzZmE5M1FJM2tlcjRWUTZkM0hXNVZobzBFRkZxSmlEOVRKc0dJQlcteW95MDRTSEw3NkRiUlpzRVE?oc=5",
-          "source": "央视网",
-          "published_at": "2026-07-14T15:00:00+08:00",
-          "type": "直播",
-          "summary": "[新闻直播间]2026世界人工智能大会启幕在即 布展进入冲刺阶段 各界期待全球AI盛会 央视网",
-          "image": ""
-        },
-        {
           "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
           "source": "36Kr",
@@ -767,30 +749,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月26日 - 央视网",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaLWJSVDNpUU9Ob2hOLUpfZ1ZyNHpqRXNGZ2Q0bm93aVE3ZlV6aUp4WnB3dDA0Z0Yzc2ozbEwxVm1BTXJ6YXllRkY1LWVqYnYyLWVIRmJQTXJrXzFCVjA5TjhoWS1BYTY3NnVIcDlGVDRZR1dvUERmQ3hfUmZaUQ?oc=5",
-          "source": "央视网",
-          "published_at": "2025-07-27T15:00:00+08:00",
-          "type": "直播",
-          "summary": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月26日 央视网",
-          "image": ""
-        },
-        {
           "title": "[新闻直播间]上海 2025世界人工智能大会今天开幕 - 央视网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53enJrVHlQWjh5bjh1ZnJOQVNMUHlzOURCVkNwVzNqLThPVUZfdEZfOGMtYW1MdUNnOTRGd1piS0Nxal8xY0xpLWhRNl90dXRNUDhxdDlMTmZjSlBISm5WZlB4Vktnd3JIY3ZIcVVCZ2xpemZ2NVE?oc=5",
           "source": "央视网",
           "published_at": "2025-07-26T15:00:00+08:00",
           "type": "直播",
           "summary": "[新闻直播间]上海 2025世界人工智能大会今天开幕 央视网",
-          "image": ""
-        },
-        {
-          "title": "36氪联合WAIC2025打造「氪话未来直播间」，深度剖析AI未来信号 - eu.36kr.com",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqTFcyN21tTFRHYlNUV2l1YTh3VU1JQ3k5M1lfenZnN0JmLVpaMll2aC1CZUc5TU4xdGM0OVFybnNzWmNaZXF1WHFXeDVaZXFWMTdn?oc=5",
-          "source": "eu.36kr.com",
-          "published_at": "2025-07-24T15:00:00+08:00",
-          "type": "直播",
-          "summary": "36氪联合WAIC2025打造「氪话未来直播间」，深度剖析AI未来信号 eu.36kr.com",
           "image": ""
         },
         {
@@ -827,6 +791,15 @@
           "published_at": "2022-09-02T15:00:00+08:00",
           "type": "媒体",
           "summary": "直击WAIC 2022｜旷视唐文斌：AI落到产业，技术、硬件与空间三者缺一不可 36氪",
+          "image": ""
+        },
+        {
+          "title": "2026中国航展今日开幕，军工组带你零距离看飞行表演 - 哔哩哔哩直播",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jSW1Ja2NEWkx4TXB3QXdfUjZrMFo5TXNQSUdCV19nTEw1OEd3TUFuQklTRlRFX25zV2dfSlV4ZWw5ZW5IeFM4?oc=5",
+          "source": "哔哩哔哩直播",
+          "published_at": "2017-04-12T16:44:56+08:00",
+          "type": "直播",
+          "summary": "2026中国航展今日开幕，军工组带你零距离看飞行表演 哔哩哔哩直播",
           "image": ""
         }
       ]
