@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T04:07:17.279017+08:00",
+  "generated_at": "2026-12-07T09:59:56.856885+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月07日 04:07",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月07日 09:59",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 127 条、直播 25 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 126 条、直播 26 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
     "36氪：2022 未来漫游计划 - 36氪",
     "虎嗅网：英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 - 虎嗅网",
     "36氪：商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 - 36氪",
@@ -767,6 +767,15 @@
           "image": ""
         },
         {
+          "title": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月26日 - 央视网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaLWJSVDNpUU9Ob2hOLUpfZ1ZyNHpqRXNGZ2Q0bm93aVE3ZlV6aUp4WnB3dDA0Z0Yzc2ozbEwxVm1BTXJ6YXllRkY1LWVqYnYyLWVIRmJQTXJrXzFCVjA5TjhoWS1BYTY3NnVIcDlGVDRZR1dvUERmQ3hfUmZaUQ?oc=5",
+          "source": "央视网",
+          "published_at": "2025-07-27T15:00:00+08:00",
+          "type": "直播",
+          "summary": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月26日 央视网",
+          "image": ""
+        },
+        {
           "title": "[新闻直播间]上海 2025世界人工智能大会今天开幕 - 央视网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53enJrVHlQWjh5bjh1ZnJOQVNMUHlzOURCVkNwVzNqLThPVUZfdEZfOGMtYW1MdUNnOTRGd1piS0Nxal8xY0xpLWhRNl90dXRNUDhxdDlMTmZjSlBISm5WZlB4Vktnd3JIY3ZIcVVCZ2xpemZ2NVE?oc=5",
           "source": "央视网",
@@ -809,6 +818,15 @@
           "published_at": "2023-02-12T16:32:04+08:00",
           "type": "直播",
           "summary": "【直播回顾】WAIC开幕式现场直击01：沈南鹏孙正义等重磅嘉宾畅想对论 21财经",
+          "image": ""
+        },
+        {
+          "title": "直击WAIC 2022｜旷视唐文斌：AI落到产业，技术、硬件与空间三者缺一不可 - 36氪",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HM1ZOVlhCamd5SzNycTZvenUzVU5ZWG42NFU4OGxxNEp2VUVBMXlBVjZ1N1dnNHY3NnZRR1RnLTdIVkhpZ2kzNE5SMXFKUQ?oc=5",
+          "source": "36氪",
+          "published_at": "2022-09-02T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "直击WAIC 2022｜旷视唐文斌：AI落到产业，技术、硬件与空间三者缺一不可 36氪",
           "image": ""
         }
       ]
