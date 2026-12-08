@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T19:22:59.413692+08:00",
+  "generated_at": "2026-12-08T08:42:40.623723+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月07日 19:22",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月08日 08:42",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 125 条、直播 23 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 126 条、直播 24 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
+    "虎嗅网：美国出台限制中国企业远程访问先进AI芯片新规，中美围绕WAICO与硅和平展开AI合作规则竞争 - 虎嗅网",
+    "36Kr：36Kr 直播 - 36Kr",
     "36氪：2022 未来漫游计划 - 36氪",
-    "虎嗅网：英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 - 虎嗅网",
-    "36氪：商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 - 36氪",
-    "36Kr：擎天租首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代| 36氪 2026WISE商业之王大会 - 36Kr",
-    "36Kr：智联视界携8868体育国际官方网站智能转播平台亮相世界体育科技大会 - 36Kr"
+    "36Kr：商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪2026WISE商业之王大会 - 36Kr",
+    "36Kr：擎天租首席营销官李可为：让机器人形成生产力Worken定义机器人服务新时代| 36氪2026WISE商业之王大会 - 36Kr"
   ],
   "sections": [
     {
@@ -17,15 +17,6 @@
       "title": "论坛议题与大会现场",
       "en": "Forum agenda and conference signals",
       "items": [
-        {
-          "title": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IaEVneklzTXhzcEFYVmNpUl8wNG5qUmE2MEpNNXZGbGlBOHRCSWJHZVhRMEd3NTdBbkVjYkhzellUUldIdEtmV2dscTJPRS1mcXc?oc=5",
-          "source": "虎嗅网",
-          "published_at": "2026-08-25T17:48:21+08:00",
-          "type": "论坛",
-          "summary": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 虎嗅网",
-          "image": ""
-        },
         {
           "title": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势 - 智慧城市行业分析",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlMGxJRlB6MzV1UjlNcnc4SnVMT003RUZzNmJtbnZjR1BVZ3g4QnlQS0ZnZllMZFpBZmJHX0lLTDFBTm1qM3hQX01VVjBVaU1TdXJDWGEtTGpwcWJB?oc=5",
@@ -124,6 +115,15 @@
           "type": "论坛",
           "summary": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 新华网上海",
           "image": ""
+        },
+        {
+          "title": "WAIC主论坛现场直击｜第三波AI浪潮是智能体？_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wY040Rkt1Yzc3MUo5Z2NQMmtwUXBMS2RHSnVYUjMxUUZ5MmxqVlZreHdHaVFyWjBpcnpzbEtiXzdKQ1I3MzROTGxlMmtZRjhzaFVUTE9rQQ?oc=5",
+          "source": "Bilibili",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC主论坛现场直击｜第三波AI浪潮是智能体？_哔哩哔哩 Bilibili",
+          "image": ""
         }
       ]
     },
@@ -132,6 +132,15 @@
       "title": "直播间与回放入口",
       "en": "Livestream rooms and replays",
       "items": [
+        {
+          "title": "36Kr 直播 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJQ054b2p3UGNSZnZ3LWxyaTZ2Y1ZhNE1QWV9TX2x5RS1tWjZNd3ZvUmdETS1iMlNhLTkxN3FCTzlvNHdDNzB6TE5pU1ZFdFV6cWJWOGNxb1ZES3VNUnNoempCRQ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-07T03:58:36+08:00",
+          "type": "直播",
+          "summary": "36Kr 直播 36Kr",
+          "image": ""
+        },
         {
           "title": "直播预告｜乌镇峰会探馆！看机器人天团秀“十八般武艺” - 凤凰网",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9udkJyOGdHblNvT0ZBa0VyNnY5TUc3M2NNU2ozV1U4OEtmSGF1U2JselJIbW4xVVdsc2FXTGZQN1hjMnVRU2h0YmFwSlc?oc=5",
@@ -187,15 +196,6 @@
           "image": ""
         },
         {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
-          "source": "中华网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
-          "image": ""
-        },
-        {
           "title": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 上观新闻",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQ0UtYUpIdTJ2XzRGUy04cGh3amIxMzJvV3BnQVNnUnBxaFRFVHpvT1Azc21NTTEtaHJBVk1rM282SlpwZGZQbUtYMDJjLUh6MTdSNkZlTTkxUQ?oc=5",
           "source": "上观新闻",
@@ -223,12 +223,12 @@
           "image": ""
         },
         {
-          "title": "直播 | 华沿机器人邀您线上逛WAIC 2026 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96ZHZ0UktJVEFVZzhZWUpiZ1U3VUVOMFAzV19mbzZrMEtDWFdSMzMtcjRrVWFiZkNUN3dMT0lmMGNxejBhUHVmVmw3RjFjcHdfSC1ocnhxTm5vVWt0ZWlJOE9sdEhDMzlEZ2FBUUV6WWhPOUNsNlE?oc=5",
-          "source": "新浪财经",
+          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
+          "source": "中华网",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
-          "summary": "直播 | 华沿机器人邀您线上逛WAIC 2026 新浪财经",
+          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
           "image": ""
         },
         {
@@ -264,6 +264,15 @@
       "en": "Media updates and industry announcements",
       "items": [
         {
+          "title": "美国出台限制中国企业远程访问先进AI芯片新规，中美围绕WAICO与硅和平展开AI合作规则竞争 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnejNTZTJ2T2JSMW12Z0Rsa01LWDlHYlNMeU43bmJqWVRveFZmNldiZmkza0Z1VllBNFFvWWtXTUo1a1pwVGRraFB2RU55ZWVuS29pVQ?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2026-12-07T21:27:14+08:00",
+          "type": "媒体",
+          "summary": "美国出台限制中国企业远程访问先进AI芯片新规，中美围绕WAICO与硅和平展开AI合作规则竞争 虎嗅网",
+          "image": ""
+        },
+        {
           "title": "2022 未来漫游计划 - 36氪",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51N25lc1pOREZUazNfSWVzQnQtOHNOeHN0NUpiNWxJbE5XU2lySzFrLXhKZ1QxLUlXcjdSSXFIYUFGUmxlYk9pOW1aNnZFamhJQk1MR2FCNmd0WnM?oc=5",
           "source": "36氪",
@@ -273,30 +282,21 @@
           "image": ""
         },
         {
-          "title": "英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRXpHS3IxZnJtNlhEcnNuX3R6REh4eFhkTVBJY0Nkc2o5ejdFSDdYbmI0enZGMWdvZWlwbHJ2YlJKTEllbGdOcVJMQ2w0dExnZXEtWg?oc=5",
-          "source": "虎嗅网",
-          "published_at": "2026-12-01T07:27:17+08:00",
-          "type": "媒体",
-          "summary": "英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 虎嗅网",
-          "image": ""
-        },
-        {
-          "title": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 - 36氪",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QY3RHUHQ1elAzRjhTOVNCOFloTHpnQTZ5RVJyNlEzb3VKSXhlUXQ1M3Qwb3RITS1OWUFCNGYwVEQwNjdHaFJCQldseTVRdw?oc=5",
-          "source": "36氪",
+          "title": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪2026WISE商业之王大会 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aWU1RbW5YdEswaThrR1FVZjJiM2F3VkJEZlpwVG1WVURhZGZwaUZJZE9jT0JsLXB1TlM3bXVUb0pEN1F2c3NwWkJrX0pjS1N6aEIw?oc=5",
+          "source": "36Kr",
           "published_at": "2026-11-30T23:38:00+08:00",
           "type": "媒体",
-          "summary": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 36氪",
+          "summary": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪2026WISE商业之王大会 36Kr",
           "image": ""
         },
         {
-          "title": "擎天租首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代| 36氪 2026WISE商业之王大会 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvTy05RnZ6N3RNdnVzRVA1ZlQ5bU56Vlhac19HTmFSeXpSYlRHNU82M3ZGOXBkZ1A4Q3BjT0dmbHBBazhja0xUVjRkc3k3Zw?oc=5",
+          "title": "擎天租首席营销官李可为：让机器人形成生产力Worken定义机器人服务新时代| 36氪2026WISE商业之王大会 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ySGpnczRPM3pCc19hbHRGSVlwVHZMWkdBRl9ZdHA0UnlxRWY3d1d2emZfeUNQbGNvQ0YzTWVZcW5EZ3Z1bzc1MlJaUWI2RnhfUU5j?oc=5",
           "source": "36Kr",
           "published_at": "2026-11-30T19:41:00+08:00",
           "type": "媒体",
-          "summary": "擎天租首席营销官李可为：让机器人形成生产力：Worken定义机器人服务新时代| 36氪 2026WISE商业之王大会 36Kr",
+          "summary": "擎天租首席营销官李可为：让机器人形成生产力Worken定义机器人服务新时代| 36氪2026WISE商业之王大会 36Kr",
           "image": ""
         },
         {
@@ -363,12 +363,12 @@
           "image": ""
         },
         {
-          "title": "带着AI去前线！36氪逛透WAIC，带你看懂2026全行业AI最真实走向！ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51X05nYUU1cnJDUzdYTDZQQkZ5ZWxSdzhsSTVuMGRVQndsMEQ1SERnTGRPRUk3T1VqZFBDc1RtMEZIU1dkRGEtS0V1cDVKdw?oc=5",
-          "source": "36Kr",
+          "title": "WAIC 2025观察：AI从屏幕走向现实，Agent与具身智能加速落地 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GYlg5YVZTLUZhN1p5MzBwazZ4TGxoRExXSTlTUzJBUU5QYWdjMGZWR0VfWkhaQzNsRnRwU2habFJSUDhCcjAwN2JQUmlWRldEalFMZA?oc=5",
+          "source": "虎嗅网",
           "published_at": "2026-07-23T15:00:00+08:00",
           "type": "媒体",
-          "summary": "带着AI去前线！36氪逛透WAIC，带你看懂2026全行业AI最真实走向！ 36Kr",
+          "summary": "WAIC 2025观察：AI从屏幕走向现实，Agent与具身智能加速落地 虎嗅网",
           "image": ""
         }
       ]
@@ -381,15 +381,6 @@
       "en": "Forum Livestreams",
       "description": "主论坛、分论坛、圆桌、开幕式与高级别会议的直播/回放入口。",
       "items": [
-        {
-          "title": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IaEVneklzTXhzcEFYVmNpUl8wNG5qUmE2MEpNNXZGbGlBOHRCSWJHZVhRMEd3NTdBbkVjYkhzellUUldIdEtmV2dscTJPRS1mcXc?oc=5",
-          "source": "虎嗅网",
-          "published_at": "2026-08-25T17:48:21+08:00",
-          "type": "论坛",
-          "summary": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 虎嗅网",
-          "image": ""
-        },
         {
           "title": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势 - 智慧城市行业分析",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlMGxJRlB6MzV1UjlNcnc4SnVMT003RUZzNmJtbnZjR1BVZ3g4QnlQS0ZnZllMZFpBZmJHX0lLTDFBTm1qM3hQX01VVjBVaU1TdXJDWGEtTGpwcWJB?oc=5",
@@ -632,6 +623,15 @@
       "description": "大会嘉宾、专家、企业家、科技媒体和科普创作者的观点解读直播/回放入口。",
       "items": [
         {
+          "title": "36Kr 直播 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJQ054b2p3UGNSZnZ3LWxyaTZ2Y1ZhNE1QWV9TX2x5RS1tWjZNd3ZvUmdETS1iMlNhLTkxN3FCTzlvNHdDNzB6TE5pU1ZFdFV6cWJWOGNxb1ZES3VNUnNoempCRQ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-07T03:58:36+08:00",
+          "type": "直播",
+          "summary": "36Kr 直播 36Kr",
+          "image": ""
+        },
+        {
           "title": "[新闻直播间]上海 2026世界人工智能大会 AI智慧装备助力深井高危现场作业 - 央视网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaldJc3lVMndQLXRfMHhHU3Y5dmJOaVRqaVI3STdqRlFWejZwRW9BR0VaN3ExOUk3MnFvbnp0Z3VTaHE2VHZpUUhrT2pkT21Qd3hoTC1Ib2FGX3dmRXlfdDFfSlVTdVJ6Mlk2SThRcEpMV2JyVFE?oc=5",
           "source": "央视网",
@@ -677,15 +677,6 @@
           "image": ""
         },
         {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
-          "source": "中华网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
-          "image": ""
-        },
-        {
           "title": "[新闻直播间]2026世界人工智能大会今日开幕 - CCTV",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSFVhOVQwV3FRd3lRWU5qMlRWeUlQaGZwVF9oNmdINTNUNldSc2F5NWVQZUFaZS04V21icktmNkxXdWtoY1NMd243ang0VDNLM0JOSFhpU2FidHZ3dEJ0ckFINExVSDdDS25tU1ZJVGdPSERRd1E?oc=5",
           "source": "CCTV",
@@ -704,12 +695,12 @@
           "image": ""
         },
         {
-          "title": "直播 | 华沿机器人邀您线上逛WAIC 2026 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96ZHZ0UktJVEFVZzhZWUpiZ1U3VUVOMFAzV19mbzZrMEtDWFdSMzMtcjRrVWFiZkNUN3dMT0lmMGNxejBhUHVmVmw3RjFjcHdfSC1ocnhxTm5vVWt0ZWlJOE9sdEhDMzlEZ2FBUUV6WWhPOUNsNlE?oc=5",
-          "source": "新浪财经",
+          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
+          "source": "中华网",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
-          "summary": "直播 | 华沿机器人邀您线上逛WAIC 2026 新浪财经",
+          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
           "image": ""
         },
         {
@@ -749,6 +740,15 @@
           "image": ""
         },
         {
+          "title": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月28日 - 央视网",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jYkVmcTJ3c2FkeExieGpJTTdIZlhyc1hPaHpOVlc4anpIVEhFZTI0UHZIUzFUMXZFX2lCSGtvLWNGT3dMM1BtR1hYcDB0SFA3dnFPSlM1a043YWVKVmZHUXdUX0NVZFc5aWlaTE4tR2ZuWGQ0cVRfaUk4QVY2QQ?oc=5",
+          "source": "央视网",
+          "published_at": "2025-07-28T15:00:00+08:00",
+          "type": "直播",
+          "summary": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月28日 央视网",
+          "image": ""
+        },
+        {
           "title": "[新闻直播间]上海 2025世界人工智能大会今天开幕 - 央视网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53enJrVHlQWjh5bjh1ZnJOQVNMUHlzOURCVkNwVzNqLThPVUZfdEZfOGMtYW1MdUNnOTRGd1piS0Nxal8xY0xpLWhRNl90dXRNUDhxdDlMTmZjSlBISm5WZlB4Vktnd3JIY3ZIcVVCZ2xpemZ2NVE?oc=5",
           "source": "央视网",
@@ -785,12 +785,21 @@
           "image": ""
         },
         {
-          "title": "直击WAIC 2022｜旷视唐文斌：AI落到产业，技术、硬件与空间三者缺一不可 - 36氪",
+          "title": "直击WAIC 2022｜旷视唐文斌：AI落到产业，技术、硬件与空间三者缺一不可 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HM1ZOVlhCamd5SzNycTZvenUzVU5ZWG42NFU4OGxxNEp2VUVBMXlBVjZ1N1dnNHY3NnZRR1RnLTdIVkhpZ2kzNE5SMXFKUQ?oc=5",
-          "source": "36氪",
+          "source": "36Kr",
           "published_at": "2022-09-02T15:00:00+08:00",
           "type": "媒体",
-          "summary": "直击WAIC 2022｜旷视唐文斌：AI落到产业，技术、硬件与空间三者缺一不可 36氪",
+          "summary": "直击WAIC 2022｜旷视唐文斌：AI落到产业，技术、硬件与空间三者缺一不可 36Kr",
+          "image": ""
+        },
+        {
+          "title": "2020世界人工智能大会云端峰会7月9日启幕，500多名重量级演讲嘉宾将亮相！ - 上海国际人才网",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54N2ZUalNkT3ZXcW5KTE1uZExrakxNN2NELU9PY000eXlLT3VRcFBRNjl3LW44SXJEaFIxSkgya2VLR2dzaGUxclRvWHl3Zm1VMmdFdmhGcThZTTdYSkVhejd0XzJMOFhIek9ZaQ?oc=5",
+          "source": "上海国际人才网",
+          "published_at": "2020-06-16T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2020世界人工智能大会云端峰会7月9日启幕，500多名重量级演讲嘉宾将亮相！ 上海国际人才网",
           "image": ""
         },
         {
@@ -806,16 +815,6 @@
     }
   ],
   "channel_viewpoints": [
-    {
-      "channel": "官方 / 论坛",
-      "en": "Official & Forum",
-      "source": "虎嗅网",
-      "title": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现",
-      "point": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IaEVneklzTXhzcEFYVmNpUl8wNG5qUmE2MEpNNXZGbGlBOHRCSWJHZVhRMEd3NTdBbkVjYkhzellUUldIdEtmV2dscTJPRS1mcXc?oc=5",
-      "published_at": "2026-08-25T17:48:21+08:00",
-      "type": "论坛"
-    },
     {
       "channel": "官方 / 论坛",
       "en": "Official & Forum",
@@ -837,6 +836,26 @@
       "type": "论坛"
     },
     {
+      "channel": "官方 / 论坛",
+      "en": "Official & Forum",
+      "source": "启明创投",
+      "title": "启明头条 | WAIC启明创投·创业与投资论坛—从算力原点到应用落地的进化征程成功举办",
+      "point": "启明头条 | WAIC启明创投·创业与投资论坛—从算力原点到应用落地的进化征程成功举办 启明创投",
+      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQVXByRVQ1S1lURXZKOGFtMWIzQ2UwcTdlWnFyc2o3QjFKNXdrdzhXOFJnSXVIOWp3eEFfSlY2MURvc0lRNHBaQjZUNmhJaXdwSmp6VFA5UGZiTkVhbGFacXpkeThXcG5MS19OUEdLeXJTUklVdWwxWlF3UDNwM3VZc2ZuZDFIazVsVVBLaHY1TmFRaFpzeXhQRi1ET29mdlFfcVFkNzloOE1PU1ViTGF5ZUl2bDRmMDRjTFdqSkhRbzBvTC01MDEtYzhZLVEwX0RrN0VqdlgzWk02ajNLVHB6dWl2VzJYNkdEaURnT1VabUFjVlV5TkVoZjZENkVJUTNqVG53YTZod3c2Z2FIWEVUY19abUY0YnNZLTdKWVd2dzZLaS0wYXVCWTZHUlB6ZGNoSXNSTk1FaW5HS0pVZlVRZjNhYnZkVTRhcFpoU1hiMkdrQlhTODFpbjN5eXU3cFl4dV9pdWE0ODA0X2w4TjVyRUpCRWsySUdOdzV2REJvUXlXS0FMZUNJSUVOSC13YjJPMHdORThZRVo3U3dYQXp2WGJjQlU1ZFh1cG5CemIxSWlXUVF0eTRncE9jelNNQ0h5QnRkSDZ5TWhsLWpnS2FYVkYyOC1FYkJFaHhjVnNDeEozY2QtS1Y1X0tCeFlxLXVGbndfVFEzbUpmMUk?oc=5",
+      "published_at": "2026-07-22T15:00:00+08:00",
+      "type": "论坛"
+    },
+    {
+      "channel": "媒体快讯",
+      "en": "Media Signals",
+      "source": "虎嗅网",
+      "title": "美国出台限制中国企业远程访问先进AI芯片新规，中美围绕WAICO与硅和平展开AI合作规则竞争",
+      "point": "美国出台限制中国企业远程访问先进AI芯片新规，中美围绕WAICO与硅和平展开AI合作规则竞争 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnejNTZTJ2T2JSMW12Z0Rsa01LWDlHYlNMeU43bmJqWVRveFZmNldiZmkza0Z1VllBNFFvWWtXTUo1a1pwVGRraFB2RU55ZWVuS29pVQ?oc=5",
+      "published_at": "2026-12-07T21:27:14+08:00",
+      "type": "媒体"
+    },
+    {
       "channel": "媒体快讯",
       "en": "Media Signals",
       "source": "36氪",
@@ -849,20 +868,10 @@
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "虎嗅网",
-      "title": "英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验",
-      "point": "英伟达对华算力供给受限，国产算力企业面临订单向利润转化考验 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRXpHS3IxZnJtNlhEcnNuX3R6REh4eFhkTVBJY0Nkc2o5ejdFSDdYbmI0enZGMWdvZWlwbHJ2YlJKTEllbGdOcVJMQ2w0dExnZXEtWg?oc=5",
-      "published_at": "2026-12-01T07:27:17+08:00",
-      "type": "媒体"
-    },
-    {
-      "channel": "媒体快讯",
-      "en": "Media Signals",
-      "source": "36氪",
-      "title": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会",
-      "point": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪 2026WISE商业之王大会 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QY3RHUHQ1elAzRjhTOVNCOFloTHpnQTZ5RVJyNlEzb3VKSXhlUXQ1M3Qwb3RITS1OWUFCNGYwVEQwNjdHaFJCQldseTVRdw?oc=5",
+      "source": "36Kr",
+      "title": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪2026WISE商业之王大会",
+      "point": "商汤大装置品牌市场中心总经理马婷婷：智变·共生加速AI基础设施持续升级| 36氪2026WISE商业之王大会 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aWU1RbW5YdEswaThrR1FVZjJiM2F3VkJEZlpwVG1WVURhZGZwaUZJZE9jT0JsLXB1TlM3bXVUb0pEN1F2c3NwWkJrX0pjS1N6aEIw?oc=5",
       "published_at": "2026-11-30T23:38:00+08:00",
       "type": "媒体"
     },
@@ -909,21 +918,21 @@
     {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "央视网",
-      "title": "[新闻直播间]上海 2026世界人工智能大会 AI智慧装备助力深井高危现场作业",
-      "point": "[新闻直播间]上海 2026世界人工智能大会 AI智慧装备助力深井高危现场作业 央视网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaldJc3lVMndQLXRfMHhHU3Y5dmJOaVRqaVI3STdqRlFWejZwRW9BR0VaN3ExOUk3MnFvbnp0Z3VTaHE2VHZpUUhrT2pkT21Qd3hoTC1Ib2FGX3dmRXlfdDFfSlVTdVJ6Mlk2SThRcEpMV2JyVFE?oc=5",
-      "published_at": "2026-07-20T15:00:00+08:00",
+      "source": "36Kr",
+      "title": "36Kr 直播",
+      "point": "36Kr 直播 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJQ054b2p3UGNSZnZ3LWxyaTZ2Y1ZhNE1QWV9TX2x5RS1tWjZNd3ZvUmdETS1iMlNhLTkxN3FCTzlvNHdDNzB6TE5pU1ZFdFV6cWJWOGNxb1ZES3VNUnNoempCRQ?oc=5",
+      "published_at": "2026-12-07T03:58:36+08:00",
       "type": "直播"
     },
     {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
       "source": "央视网",
-      "title": "[新闻直播间]2026世界人工智能大会 中国气象“妈祖”方案助力全球防灾减灾",
-      "point": "[新闻直播间]2026世界人工智能大会 中国气象“妈祖”方案助力全球防灾减灾 央视网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QNWhBMHRCakZUNjlLeEgwU090VGdyT1RxaEh3bERKMGpsSnpBSkg0YjBoSWJhYVNDUVpMWDNlVHZ3SWJCcTgzYnZMSFgySHJWMDBUeDZwR1NPT1FoMGVZblgwblFmc212MEVyV3RVTDZobHRKTmc?oc=5",
-      "published_at": "2026-07-19T15:00:00+08:00",
+      "title": "[新闻直播间]上海 2026世界人工智能大会 AI智慧装备助力深井高危现场作业",
+      "point": "[新闻直播间]上海 2026世界人工智能大会 AI智慧装备助力深井高危现场作业 央视网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaldJc3lVMndQLXRfMHhHU3Y5dmJOaVRqaVI3STdqRlFWejZwRW9BR0VaN3ExOUk3MnFvbnp0Z3VTaHE2VHZpUUhrT2pkT21Qd3hoTC1Ib2FGX3dmRXlfdDFfSlVTdVJ6Mlk2SThRcEpMV2JyVFE?oc=5",
+      "published_at": "2026-07-20T15:00:00+08:00",
       "type": "直播"
     }
   ],
