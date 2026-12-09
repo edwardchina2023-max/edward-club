@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T07:20:28.747535+08:00",
+  "generated_at": "2026-12-09T15:50:46.571351+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月09日 07:20",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月09日 15:50",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
     "本轮抓取到 媒体 120 条、直播 23 条、观点 1 条、论坛 17 条，已按企业家阅读场景分组。",
     "36Kr：年尾怎么安排？来香港逛一场有温度的科技“思想集市”！ - 36Kr",
-    "36Kr：月活在“注水”：WorkBuddy、千问办公们何时进入下一个Level？ - 36Kr",
+    "36Kr：月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？ - 36Kr",
     "虎嗅网：美国出台限制中国企业远程访问先进AI芯片新规，中美围绕WAICO与硅和平展开AI合作规则竞争 - 虎嗅网",
     "36Kr：36Kr 直播 - 36Kr",
     "36氪：2022 未来漫游计划 - 36氪"
@@ -273,12 +273,12 @@
           "image": ""
         },
         {
-          "title": "月活在“注水”：WorkBuddy、千问办公们何时进入下一个Level？ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nUVEtQk9uQXZidE0wek9idmJpZ2xkamdueFVpd0lESWtmeUh0OHZSa2ZrYzJkNFZ2NjJuTjk5OTZmS0tRSnFobzdXd0JVUQ?oc=5",
+          "title": "月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Bd1RUVWdRTDBNYUpmakZRS19iTWNMbUEzTU13R1FDQTlTZFgxQnFVdlhqcy0tVzFNZWRTWHNlNkFJWWhlem4xN01zNUI2YlJsVzFB?oc=5",
           "source": "36Kr",
           "published_at": "2026-12-07T23:28:00+08:00",
           "type": "媒体",
-          "summary": "月活在“注水”：WorkBuddy、千问办公们何时进入下一个Level？ 36Kr",
+          "summary": "月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？ 36Kr",
           "image": ""
         },
         {
@@ -569,6 +569,15 @@
           "image": ""
         },
         {
+          "title": "WAIC 2026现场直击：世界人工智能大会十大核心趋势权威解读 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0QjNySUdvYXI1X21lMXYyTG84TDdXaklGUUxBUkdlQWZSTG1fTXhvTF8tRjQ0WWNZaFFTeDlORXBKbUJfeVNidUdzTWFYQkhHNXZZ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-07-21T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "WAIC 2026现场直击：世界人工智能大会十大核心趋势权威解读 36Kr",
+          "image": ""
+        },
+        {
           "title": "[新闻直播间]上海 2026世界人工智能大会 AI智慧装备助力深井高危现场作业 - 央视网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaldJc3lVMndQLXRfMHhHU3Y5dmJOaVRqaVI3STdqRlFWejZwRW9BR0VaN3ExOUk3MnFvbnp0Z3VTaHE2VHZpUUhrT2pkT21Qd3hoTC1Ib2FGX3dmRXlfdDFfSlVTdVJ6Mlk2SThRcEpMV2JyVFE?oc=5",
           "source": "央视网",
@@ -778,9 +787,9 @@
       "channel": "媒体快讯",
       "en": "Media Signals",
       "source": "36Kr",
-      "title": "月活在“注水”：WorkBuddy、千问办公们何时进入下一个Level？",
-      "point": "月活在“注水”：WorkBuddy、千问办公们何时进入下一个Level？ 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nUVEtQk9uQXZidE0wek9idmJpZ2xkamdueFVpd0lESWtmeUh0OHZSa2ZrYzJkNFZ2NjJuTjk5OTZmS0tRSnFobzdXd0JVUQ?oc=5",
+      "title": "月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？",
+      "point": "月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？ 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Bd1RUVWdRTDBNYUpmakZRS19iTWNMbUEzTU13R1FDQTlTZFgxQnFVdlhqcy0tVzFNZWRTWHNlNkFJWWhlem4xN01zNUI2YlJsVzFB?oc=5",
       "published_at": "2026-12-07T23:28:00+08:00",
       "type": "媒体"
     },
@@ -847,12 +856,12 @@
     {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "央视网",
-      "title": "[新闻直播间]上海 2026世界人工智能大会 AI智慧装备助力深井高危现场作业",
-      "point": "[新闻直播间]上海 2026世界人工智能大会 AI智慧装备助力深井高危现场作业 央视网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NaldJc3lVMndQLXRfMHhHU3Y5dmJOaVRqaVI3STdqRlFWejZwRW9BR0VaN3ExOUk3MnFvbnp0Z3VTaHE2VHZpUUhrT2pkT21Qd3hoTC1Ib2FGX3dmRXlfdDFfSlVTdVJ6Mlk2SThRcEpMV2JyVFE?oc=5",
-      "published_at": "2026-07-20T15:00:00+08:00",
-      "type": "直播"
+      "source": "36Kr",
+      "title": "WAIC 2026现场直击：世界人工智能大会十大核心趋势权威解读",
+      "point": "WAIC 2026现场直击：世界人工智能大会十大核心趋势权威解读 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0QjNySUdvYXI1X21lMXYyTG84TDdXaklGUUxBUkdlQWZSTG1fTXhvTF8tRjQ0WWNZaFFTeDlORXBKbUJfeVNidUdzTWFYQkhHNXZZ?oc=5",
+      "published_at": "2026-07-21T15:00:00+08:00",
+      "type": "媒体"
     }
   ],
   "sources": [
