@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T12:40:30.891271+08:00",
+  "generated_at": "2026-12-12T05:47:36.165299+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月11日 12:40",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月12日 05:47",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 128 条、直播 24 条、观点 2 条、论坛 23 条，已按企业家阅读场景分组。",
-    "eu.36kr.com：2027 WAIC HONG KONG全球启新盛会香港盛大开幕 李家超出席致辞 汇聚全球创新力量 - eu.36kr.com",
-    "36Kr：年尾怎么安排？来香港逛一场有温度的科技“思想集市”！ - 36Kr",
-    "36Kr：月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？ - 36Kr",
-    "虎嗅网：美国出台限制中国企业远程访问先进AI芯片新规，中美围绕WAICO与硅和平展开AI合作规则竞争 - 虎嗅网",
-    "36Kr：36Kr 直播 - 36Kr"
+    "本轮抓取到 媒体 126 条、直播 21 条、观点 2 条、论坛 26 条，已按企业家阅读场景分组。",
+    "36Kr：探展WAIC HONG KONG ：十类展位，看清 AI 从「能力」到「兑现」 - 36Kr",
+    "36氪：光源资本郑烜乐：拥抱全新生产力与产业加速融合的聚变黎明 - 36氪",
+    "www.36kr.com：「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展-36氪 - www.36kr.com",
+    "www.36kr.com：2027 WAIC HONG KONG全球启新盛会开幕李家超出席开幕式并致辞，全球创新力量齐聚香港-36氪 - www.36kr.com",
+    "Bilibili：齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络_哔哩哔哩 - Bilibili"
   ],
   "sections": [
     {
@@ -18,12 +18,21 @@
       "en": "Forum agenda and conference signals",
       "items": [
         {
-          "title": "2027 WAIC HONG KONG全球启新盛会香港盛大开幕 李家超出席致辞 汇聚全球创新力量 - eu.36kr.com",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53SktPRVJ5QURUNVhENHFXbjRuYjR2bHNFTFpUYnE3S1FFZ3ltcE84QWR5Nl9TTWlubVExODhBNDdQdzJzVklTNEJRRWJ1MVlTMndV?oc=5",
-          "source": "eu.36kr.com",
-          "published_at": "2026-12-10T18:14:00+08:00",
+          "title": "2027 WAIC HONG KONG全球启新盛会开幕李家超出席开幕式并致辞，全球创新力量齐聚香港-36氪 - www.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzVUozRG1ZQmUxSVgtQnA3aVk3UmkyQWlzN1NvcUlfdlpyTVJnZlRWMG9DVWtldGp1YWFMcmh2MnpOV3RydV8ybmQ1MlVCb28?oc=5",
+          "source": "www.36kr.com",
+          "published_at": "2026-12-11T10:15:08+08:00",
           "type": "论坛",
-          "summary": "2027 WAIC HONG KONG全球启新盛会香港盛大开幕 李家超出席致辞 汇聚全球创新力量 eu.36kr.com",
+          "summary": "2027 WAIC HONG KONG全球启新盛会开幕李家超出席开幕式并致辞，全球创新力量齐聚香港-36氪 www.36kr.com",
+          "image": ""
+        },
+        {
+          "title": "世界人工智能大会｜政商科界领袖云集论坛交流 01独家免费门票 - 香港01",
+          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOanlOS2dvenZFOEhLcmhEeWk4Vlpfc3BVQ0RVTmFNcC10eTNOblE4QzRWaHJualYwQWV3RlJIdkd2cUxmUmltaGVjS2R2WTkyM2FnREtWNTItbzJaamZxanVud2ZKdDJrTnRSSXllWVVvdHNGX3dwZldrZnRMMjBEUUlFcE9CemlNUVdlSUtUQmRyVkE0Vl9PNFVFWFRxRVpIUHlsU3NXcFFVV0JicGM0QUdMOUtGT3k0VXB3RkJ0LXdpM3pmYUFRemhpYzRjQ1FnMFBfT2RIUldsaEwtSV9meDYtZE56a3lScEIxTTctSFd3SUpkRXMzMGRuQndLODQybGotV0RlY2JSY09pRTVVQldnSlBEZTJvNTV3RjJzQ0VIb3M3WThBUmpMdEZreXdsYjYyenNPa1lTSkZnQVJ2VkhXWVB5dmdMMUJYN2xZSGF0dVVhemV2dTdoc0JsQ0hwUE51SXcwS25QbzF0blNxSFBuRkFfOERyVE9KSVZydnRrZ0FSYXFmMFdJWUZ6NnBvWFREcmZhZWtxU3NYQ09uN2VCdXVNbEZ6RVB0Wi1iY1R1bE0ybG5peUt3?oc=5",
+          "source": "香港01",
+          "published_at": "2026-12-08T18:59:00+08:00",
+          "type": "论坛",
+          "summary": "世界人工智能大会｜政商科界领袖云集论坛交流 01独家免费门票 香港01",
           "image": ""
         },
         {
@@ -45,12 +54,12 @@
           "image": ""
         },
         {
-          "title": "2026世界人工智能大会“数据要素×行业智能体”分论坛举办 - 新华网客户端",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXRyNVZYR0YtdHdiNFVoNW43Xy1taXk4aGV3UUlFcEF4cEhjb1piY1p3RVpWRG1zLU4wUU1uNzRiSFJBN3JyRWFYWFRpUGZuUURnbHFrbkZ1dmcweS1DSDFMQkJXaXZYNHlVZFJWdm5wU3d3aGRmM2VrSnYzcFp6ZmdqQ2tSSWRwNURBYjR2TFlXUWExRC1WbmRB?oc=5",
-          "source": "新华网客户端",
-          "published_at": "2026-07-21T15:00:00+08:00",
+          "title": "启明头条 | WAIC启明创投·创业与投资论坛—从算力原点到应用落地的进化征程成功举办 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQVXByRVQ1S1lURXZKOGFtMWIzQ2UwcTdlWnFyc2o3QjFKNXdrdzhXOFJnSXVIOWp3eEFfSlY2MURvc0lRNHBaQjZUNmhJaXdwSmp6VFA5UGZiTkVhbGFacXpkeThXcG5MS19OUEdLeXJTUklVdWwxWlF3UDNwM3VZc2ZuZDFIazVsVVBLaHY1TmFRaFpzeXhQRi1ET29mdlFfcVFkNzloOE1PU1ViTGF5ZUl2bDRmMDRjTFdqSkhRbzBvTC01MDEtYzhZLVEwX0RrN0VqdlgzWk02ajNLVHB6dWl2VzJYNkdEaURnT1VabUFjVlV5TkVoZjZENkVJUTNqVG53YTZod3c2Z2FIWEVUY19abUY0YnNZLTdKWVd2dzZLaS0wYXVCWTZHUlB6ZGNoSXNSTk1FaW5HS0pVZlVRZjNhYnZkVTRhcFpoU1hiMkdrQlhTODFpbjN5eXU3cFl4dV9pdWE0ODA0X2w4TjVyRUpCRWsySUdOdzV2REJvUXlXS0FMZUNJSUVOSC13YjJPMHdORThZRVo3U3dYQXp2WGJjQlU1ZFh1cG5CemIxSWlXUVF0eTRncE9jelNNQ0h5QnRkSDZ5TWhsLWpnS2FYVkYyOC1FYkJFaHhjVnNDeEozY2QtS1Y1X0tCeFlxLXVGbndfVFEzbUpmMUk?oc=5",
+          "source": "启明创投",
+          "published_at": "2026-07-22T15:00:00+08:00",
           "type": "论坛",
-          "summary": "2026世界人工智能大会“数据要素×行业智能体”分论坛举办 新华网客户端",
+          "summary": "启明头条 | WAIC启明创投·创业与投资论坛—从算力原点到应用落地的进化征程成功举办 启明创投",
           "image": ""
         },
         {
@@ -60,6 +69,15 @@
           "published_at": "2026-07-21T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行 中国日报网",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会“数据要素×行业智能体”分论坛举办 - 新华网客户端",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXRyNVZYR0YtdHdiNFVoNW43Xy1taXk4aGV3UUlFcEF4cEhjb1piY1p3RVpWRG1zLU4wUU1uNzRiSFJBN3JyRWFYWFRpUGZuUURnbHFrbkZ1dmcweS1DSDFMQkJXaXZYNHlVZFJWdm5wU3d3aGRmM2VrSnYzcFp6ZmdqQ2tSSWRwNURBYjR2TFlXUWExRC1WbmRB?oc=5",
+          "source": "新华网客户端",
+          "published_at": "2026-07-21T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“数据要素×行业智能体”分论坛举办 新华网客户端",
           "image": ""
         },
         {
@@ -105,24 +123,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
-          "image": ""
-        },
-        {
-          "title": "三地四馆、规模创纪录，WAIC 2026今日开幕 - 观察者网",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wSE95eVVKV2IxbHd4amRvSV9zVE4tVjFLTEw2VXV1MWY0eDBucVkyZVVZNkQ5MHJ0OTI2djlpQVQzSzFhWEgxZWFrSFZ0allkeFFDLVR3LUZacGdPVmJHZ3VyRTJKZw?oc=5",
-          "source": "观察者网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "三地四馆、规模创纪录，WAIC 2026今日开幕 观察者网",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 - 新华网上海",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SHh2RXdmOGZLTERpNlo3VzB2dkdMdlUyYXJ6V0xSWmI1ckdNTjFNcEJvdDRsMTZ1S2pHRWJvTjlUNlE3RnFWSHM1UXVLaE01MUlxbGFJbFpydGpDSTZFdTB3VGpTYkVNaXVpcjhRWlFYR09G?oc=5",
-          "source": "新华网上海",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 新华网上海",
           "image": ""
         }
       ]
@@ -196,15 +196,6 @@
           "image": ""
         },
         {
-          "title": "[新闻直播间]2026世界人工智能大会今日开幕 - CCTV",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSFVhOVQwV3FRd3lRWU5qMlRWeUlQaGZwVF9oNmdINTNUNldSc2F5NWVQZUFaZS04V21icktmNkxXdWtoY1NMd243ang0VDNLM0JOSFhpU2FidHZ3dEJ0ckFINExVSDdDS25tU1ZJVGdPSERRd1E?oc=5",
-          "source": "CCTV",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "[新闻直播间]2026世界人工智能大会今日开幕 CCTV",
-          "image": ""
-        },
-        {
           "title": "逛WAIC不用到场！京东“Aidol创造营”直播带你解锁全品类AI智能装备 - Sohu",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oNUtNNVpHRjk2ZHdfelA4RnlMOXFuZnFqWGxPdWFVRDhVSXJ4OUJtRDMtU2c0MHEtWGpuZFV6UzR1SEsxNzZMT0Q4RmpKNzVBY2c?oc=5",
           "source": "Sohu",
@@ -238,6 +229,15 @@
           "published_at": "2026-07-16T15:00:00+08:00",
           "type": "直播",
           "summary": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 上观新闻",
+          "image": ""
+        },
+        {
+          "title": "【直播预告】WAIC 2026周五开幕，观察者网高端直播间全程陪伴 - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JYnlxUkJRdGxmNkxwY3ZheGlEYUE4cFhfNjZrOXV5dkJka3A5VmJTMUFaLS1UQlkwZFdDLXZHSFltYzVqVFdIbWFoc0hrN2dLRC1zdEYwU2Z5T3dkNksxSkNCNS0?oc=5",
+          "source": "观察者网",
+          "published_at": "2026-07-15T15:00:00+08:00",
+          "type": "直播",
+          "summary": "【直播预告】WAIC 2026周五开幕，观察者网高端直播间全程陪伴 观察者网",
           "image": ""
         }
       ]
@@ -273,21 +273,66 @@
       "en": "Media updates and industry announcements",
       "items": [
         {
-          "title": "年尾怎么安排？来香港逛一场有温度的科技“思想集市”！ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56SWJoMGM3OHAxTW5nTXllZWJBZVd0VmFlOGxoRGdLQzBjaHljUEFnLVl1bHdxaVB4enU1dzE4Y1BFME84ZF9UTEtubWF2YjQ?oc=5",
+          "title": "探展WAIC HONG KONG ：十类展位，看清 AI 从「能力」到「兑现」 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTRHNCOGVOMHdSdjd4R2tqM2VJUlpzYjZITWVBejVDb09acm9OT0RxaFB6bDJMN0tlbXk3ekRzUGpnWS1vc2Jxb2tfWFo4T2c?oc=5",
           "source": "36Kr",
-          "published_at": "2026-12-08T18:41:55+08:00",
+          "published_at": "2026-12-11T22:28:18+08:00",
+          "type": "媒体",
+          "summary": "探展WAIC HONG KONG ：十类展位，看清 AI 从「能力」到「兑现」 36Kr",
+          "image": ""
+        },
+        {
+          "title": "光源资本郑烜乐：拥抱全新生产力与产业加速融合的聚变黎明 - 36氪",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IZW10bFQ3NWdMRUJONURpSWFuV0RZbHZqQTFpaTZha3BadzlXcURibU0wczBUQ1BIMHJNUzRVVkFRR0R2N3VicjI1eG1iQQ?oc=5",
+          "source": "36氪",
+          "published_at": "2026-12-11T18:18:20+08:00",
+          "type": "媒体",
+          "summary": "光源资本郑烜乐：拥抱全新生产力与产业加速融合的聚变黎明 36氪",
+          "image": ""
+        },
+        {
+          "title": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展-36氪 - www.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YRXFLQ0lJeWhlTGtfWlVndXY2YmtJWUU2bkNlQUJLSk5OWk93TUhBeUNHdVV1c2xLM0Q5NjNvM01uX3JfaHFoRVlJczNxX3Mt?oc=5",
+          "source": "www.36kr.com",
+          "published_at": "2026-12-11T17:16:48+08:00",
+          "type": "媒体",
+          "summary": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展-36氪 www.36kr.com",
+          "image": ""
+        },
+        {
+          "title": "齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KZDN0S2RuTWlNaWZUYWYwMUh0UzJEMGRERjZxUjNHMjE4UjV4Vk1UN3pRZ3p3Z1JrTnZQUkVWd1UzM3h3bFl3MkdWMTlMa2lPM1R1TVNEMA?oc=5",
+          "source": "Bilibili",
+          "published_at": "2026-12-11T08:00:00+08:00",
+          "type": "媒体",
+          "summary": "齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络_哔哩哔哩 Bilibili",
+          "image": ""
+        },
+        {
+          "title": "段永平说码农工作没了，初级岗位早已暴跌40% - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLaElvdlhUeTdadV9HYkZkLXBJVmxocF9tc2ZFaUNWNGp2UktxRDNTd0t2T0ZJOUpzRDN4aHhtbGdLQmNDQ09TYXU4aWlfdw?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-08T16:50:00+08:00",
+          "type": "媒体",
+          "summary": "段永平说码农工作没了，初级岗位早已暴跌40% 36Kr",
+          "image": ""
+        },
+        {
+          "title": "年尾怎么安排？来香港逛一场有温度的科技“思想集市”！ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LRGFwaF9GRFRvYnFsNy05aHBaeXV4NVplZlRqR0tjYkViOVFRcmtpdHZ6QmkwX2o2MWhIVm1ycUxSOFFPVm1jOE5UTQ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-08T02:38:00+08:00",
           "type": "媒体",
           "summary": "年尾怎么安排？来香港逛一场有温度的科技“思想集市”！ 36Kr",
           "image": ""
         },
         {
-          "title": "月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Bd1RUVWdRTDBNYUpmakZRS19iTWNMbUEzTU13R1FDQTlTZFgxQnFVdlhqcy0tVzFNZWRTWHNlNkFJWWhlem4xN01zNUI2YlJsVzFB?oc=5",
+          "title": "月活在“注水”：WorkBuddy、千问办公们何时进入下一个Level？ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nUVEtQk9uQXZidE0wek9idmJpZ2xkamdueFVpd0lESWtmeUh0OHZSa2ZrYzJkNFZ2NjJuTjk5OTZmS0tRSnFobzdXd0JVUQ?oc=5",
           "source": "36Kr",
           "published_at": "2026-12-07T23:28:00+08:00",
           "type": "媒体",
-          "summary": "月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？ 36Kr",
+          "summary": "月活在“注水”：WorkBuddy、千问办公们何时进入下一个Level？ 36Kr",
           "image": ""
         },
         {
@@ -327,57 +372,12 @@
           "image": ""
         },
         {
-          "title": "华为全联接大会演播室 - Huawei",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3WUtxd0F4cnZsT1ZxbWtIS0lpLVhIei1ZVlh3VWxlcEhsanlKTXg2alNoLTJYV1JuSDJ6NVk3RFRULXJZdUl4SmYzMnotSHNKWVdza3hkZmRJQQ?oc=5",
-          "source": "Huawei",
-          "published_at": "2026-09-16T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "华为全联接大会演播室 Huawei",
-          "image": ""
-        },
-        {
-          "title": "线性资本对话它石智航丁文超：具身智能，24个月后或迎来真正的涌现时刻 - 36氪",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fOVNJdW16NmdhMXVkLWdxR1AxdEZMRDhSV2ZGdW9ISHhiMVlES0ZmTUgzQ2VqZVNSaEhsazVIaThwQmRJYXU0TWxBRXpDZnZMRkcw?oc=5",
-          "source": "36氪",
-          "published_at": "2026-07-31T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "线性资本对话它石智航丁文超：具身智能，24个月后或迎来真正的涌现时刻 36氪",
-          "image": ""
-        },
-        {
           "title": "启明星 | 回顾一下！那些你在WAIC 2026意犹未尽的展览和演讲 - 启明创投",
           "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNLUVKcVZwSnhMdzF5c2pOQ2xadTFyaG9jeEhuQk9sbDdGT1VCcXg5M1FqekRaVktlRF9jMFdQZzZpZ19MSFdpMjVZMi1UWFhEMWRnOE12YUE2c1dQT09nOW50c2xPYk9Wcmp0Q3poRVBRUElidC1IVjZfTHdPYnVqdDBkdTFITnhFbUQ0YmhreVJoQXoySVE0alhQT21VWHZwTG9BckdLSWJuRWduRTZxYVEtZHFHczZZcXp2VDgxTDAxUjRsNnZCXzlPZ2NIUlNWZzljOU1ieFlTb2Y1TUdHSE1oNlpUd3lERnNfX3JvYnItc3BOSWdybzV5M1ZNNnM5SEEySHkzN2N4Q0RYR001OTJwSzczQmRBOFRPQ2tPalpENzA3elN5RXZ6cEZRRnFaT1ZsdGpKcWlES05VT3EtdG1PYUxSTG9uSG9BZ0gwa0d0d0lhMjNpcms1a2hFQQ?oc=5",
           "source": "启明创投",
           "published_at": "2026-07-29T15:00:00+08:00",
           "type": "媒体",
           "summary": "启明星 | 回顾一下！那些你在WAIC 2026意犹未尽的展览和演讲 启明创投",
-          "image": ""
-        },
-        {
-          "title": "上海包玉刚实验学校亮相世界人工智能大会WAIC 2026：科创教育非遗AI 多元绽放 - 美通社",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ReHFjWjdKOGpGVHUzTURXTlg1S25FQU85ZmpQdTNUejN6SmhfY0FXV0FlWUMxa0pEcGVxckY1OEdyb1FZamZXcmpyNjEyaTdRNkVDbWpMQQ?oc=5",
-          "source": "美通社",
-          "published_at": "2026-07-28T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "上海包玉刚实验学校亮相世界人工智能大会WAIC 2026：科创教育非遗AI 多元绽放 美通社",
-          "image": ""
-        },
-        {
-          "title": "当数字人有了“活人感”：百度一镜的WAIC时刻 - DoNews",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LU1BkZ0NQVmEySWN0aHdRWWtlRWFpdEFTazM5WTQtRFprNTRQaXc1VzkzZnpZQmItTkJpdXlqWDRRY1Y1LTJycGpINVlPb1Y2amlFNWpUa2RvcGZfV2c?oc=5",
-          "source": "DoNews",
-          "published_at": "2026-07-28T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "当数字人有了“活人感”：百度一镜的WAIC时刻 DoNews",
-          "image": ""
-        },
-        {
-          "title": "带着AI去前线！36氪逛透WAIC，带你看懂2026全行业AI最真实走向！ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51X05nYUU1cnJDUzdYTDZQQkZ5ZWxSdzhsSTVuMGRVQndsMEQ1SERnTGRPRUk3T1VqZFBDc1RtMEZIU1dkRGEtS0V1cDVKdw?oc=5",
-          "source": "36Kr",
-          "published_at": "2026-07-23T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "带着AI去前线！36氪逛透WAIC，带你看懂2026全行业AI最真实走向！ 36Kr",
           "image": ""
         }
       ]
@@ -390,6 +390,24 @@
       "en": "Forum Livestreams",
       "description": "主论坛、分论坛、圆桌、开幕式与高级别会议的直播/回放入口。",
       "items": [
+        {
+          "title": "2027 WAIC HONG KONG全球启新盛会开幕李家超出席开幕式并致辞，全球创新力量齐聚香港-36氪 - www.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzVUozRG1ZQmUxSVgtQnA3aVk3UmkyQWlzN1NvcUlfdlpyTVJnZlRWMG9DVWtldGp1YWFMcmh2MnpOV3RydV8ybmQ1MlVCb28?oc=5",
+          "source": "www.36kr.com",
+          "published_at": "2026-12-11T10:15:08+08:00",
+          "type": "论坛",
+          "summary": "2027 WAIC HONG KONG全球启新盛会开幕李家超出席开幕式并致辞，全球创新力量齐聚香港-36氪 www.36kr.com",
+          "image": ""
+        },
+        {
+          "title": "世界人工智能大会｜政商科界领袖云集论坛交流 01独家免费门票 - 香港01",
+          "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOanlOS2dvenZFOEhLcmhEeWk4Vlpfc3BVQ0RVTmFNcC10eTNOblE4QzRWaHJualYwQWV3RlJIdkd2cUxmUmltaGVjS2R2WTkyM2FnREtWNTItbzJaamZxanVud2ZKdDJrTnRSSXllWVVvdHNGX3dwZldrZnRMMjBEUUlFcE9CemlNUVdlSUtUQmRyVkE0Vl9PNFVFWFRxRVpIUHlsU3NXcFFVV0JicGM0QUdMOUtGT3k0VXB3RkJ0LXdpM3pmYUFRemhpYzRjQ1FnMFBfT2RIUldsaEwtSV9meDYtZE56a3lScEIxTTctSFd3SUpkRXMzMGRuQndLODQybGotV0RlY2JSY09pRTVVQldnSlBEZTJvNTV3RjJzQ0VIb3M3WThBUmpMdEZreXdsYjYyenNPa1lTSkZnQVJ2VkhXWVB5dmdMMUJYN2xZSGF0dVVhemV2dTdoc0JsQ0hwUE51SXcwS25QbzF0blNxSFBuRkFfOERyVE9KSVZydnRrZ0FSYXFmMFdJWUZ6NnBvWFREcmZhZWtxU3NYQ09uN2VCdXVNbEZ6RVB0Wi1iY1R1bE0ybG5peUt3?oc=5",
+          "source": "香港01",
+          "published_at": "2026-12-08T18:59:00+08:00",
+          "type": "论坛",
+          "summary": "世界人工智能大会｜政商科界领袖云集论坛交流 01独家免费门票 香港01",
+          "image": ""
+        },
         {
           "title": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 - 虎嗅网",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IaEVneklzTXhzcEFYVmNpUl8wNG5qUmE2MEpNNXZGbGlBOHRCSWJHZVhRMEd3NTdBbkVjYkhzellUUldIdEtmV2dscTJPRS1mcXc?oc=5",
@@ -409,12 +427,12 @@
           "image": ""
         },
         {
-          "title": "2026世界人工智能大会“数据要素×行业智能体”分论坛举办 - 新华网客户端",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXRyNVZYR0YtdHdiNFVoNW43Xy1taXk4aGV3UUlFcEF4cEhjb1piY1p3RVpWRG1zLU4wUU1uNzRiSFJBN3JyRWFYWFRpUGZuUURnbHFrbkZ1dmcweS1DSDFMQkJXaXZYNHlVZFJWdm5wU3d3aGRmM2VrSnYzcFp6ZmdqQ2tSSWRwNURBYjR2TFlXUWExRC1WbmRB?oc=5",
-          "source": "新华网客户端",
-          "published_at": "2026-07-21T15:00:00+08:00",
+          "title": "启明头条 | WAIC启明创投·创业与投资论坛—从算力原点到应用落地的进化征程成功举办 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQVXByRVQ1S1lURXZKOGFtMWIzQ2UwcTdlWnFyc2o3QjFKNXdrdzhXOFJnSXVIOWp3eEFfSlY2MURvc0lRNHBaQjZUNmhJaXdwSmp6VFA5UGZiTkVhbGFacXpkeThXcG5MS19OUEdLeXJTUklVdWwxWlF3UDNwM3VZc2ZuZDFIazVsVVBLaHY1TmFRaFpzeXhQRi1ET29mdlFfcVFkNzloOE1PU1ViTGF5ZUl2bDRmMDRjTFdqSkhRbzBvTC01MDEtYzhZLVEwX0RrN0VqdlgzWk02ajNLVHB6dWl2VzJYNkdEaURnT1VabUFjVlV5TkVoZjZENkVJUTNqVG53YTZod3c2Z2FIWEVUY19abUY0YnNZLTdKWVd2dzZLaS0wYXVCWTZHUlB6ZGNoSXNSTk1FaW5HS0pVZlVRZjNhYnZkVTRhcFpoU1hiMkdrQlhTODFpbjN5eXU3cFl4dV9pdWE0ODA0X2w4TjVyRUpCRWsySUdOdzV2REJvUXlXS0FMZUNJSUVOSC13YjJPMHdORThZRVo3U3dYQXp2WGJjQlU1ZFh1cG5CemIxSWlXUVF0eTRncE9jelNNQ0h5QnRkSDZ5TWhsLWpnS2FYVkYyOC1FYkJFaHhjVnNDeEozY2QtS1Y1X0tCeFlxLXVGbndfVFEzbUpmMUk?oc=5",
+          "source": "启明创投",
+          "published_at": "2026-07-22T15:00:00+08:00",
           "type": "论坛",
-          "summary": "2026世界人工智能大会“数据要素×行业智能体”分论坛举办 新华网客户端",
+          "summary": "启明头条 | WAIC启明创投·创业与投资论坛—从算力原点到应用落地的进化征程成功举办 启明创投",
           "image": ""
         },
         {
@@ -424,6 +442,15 @@
           "published_at": "2026-07-21T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行 中国日报网",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会“数据要素×行业智能体”分论坛举办 - 新华网客户端",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXRyNVZYR0YtdHdiNFVoNW43Xy1taXk4aGV3UUlFcEF4cEhjb1piY1p3RVpWRG1zLU4wUU1uNzRiSFJBN3JyRWFYWFRpUGZuUURnbHFrbkZ1dmcweS1DSDFMQkJXaXZYNHlVZFJWdm5wU3d3aGRmM2VrSnYzcFp6ZmdqQ2tSSWRwNURBYjR2TFlXUWExRC1WbmRB?oc=5",
+          "source": "新华网客户端",
+          "published_at": "2026-07-21T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“数据要素×行业智能体”分论坛举办 新华网客户端",
           "image": ""
         },
         {
@@ -469,6 +496,15 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
+          "image": ""
+        },
+        {
+          "title": "倒计时2天 | 2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程即将启幕 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNeWhidnpEeHRRaUtCeFduSjIyREc0enJpWVZPNTM3ejlpOXRUVVp5a2NJQVdMSFRqdXpBWXlfZ2pCdnBqZ2VkVFdrTEJFalA2ZU5hcTRNWWdqMVdKa2phdXNGZV9ZM3Y1ZzhVN3NaVXFKTWczV3hOQkIxc3NGZmxPV1dtUmdSdDJ3SldVYzlCVGtDb0lDbTJmaDlXYTJuMmM0QW5MSUFIdURNank3cVdaME1ZNE1ITV9vNGU3WEVZTXpCWnBOVTVpVlRIbHpmTVlsSHRoejFrZmFuQmdRR2pld1hDcVNBMDJTQ1J1ZkxSZF9vVG5vY3hYeGhBZ2x3VlNucFpwOFNHb1p0Sm5OYmpTTFZfYkZybWZJelpnd1c5cldiMWNlckhMcDh1NGs0c0RhUHlBNENnUndwa19wTTF4OFF3R29qWXI0Y250Z1NEaDRrU3BSUVFtWXBqdG1xNDEzX3IyNUtaUS1sbGtpenFDM1RwdXdQOGlkbC15MHcza2lzOFpYV0ptSl9XbUw0M2NxRVdMeDRKeTZWOGNTQkZrTmVENFd0dzlzdmNSMUtwZENKaWxZTzB2d3NfSDd6Q2FEZHZPNDhFWTlleWNHUngwTjhEWjRvWlM1ZVFleF9RQzh0WWswUHVHUHVYc0JQaVR1YU5HSjVYSXdpMnVhV3ZRcjBOSDFtTDQ3WjhIS3Zn?oc=5",
+          "source": "启明创投",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "倒计时2天 | 2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程即将启幕 启明创投",
           "image": ""
         },
         {
@@ -614,6 +650,15 @@
       "description": "大会嘉宾、专家、企业家、科技媒体和科普创作者的观点解读直播/回放入口。",
       "items": [
         {
+          "title": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展-36氪 - www.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YRXFLQ0lJeWhlTGtfWlVndXY2YmtJWUU2bkNlQUJLSk5OWk93TUhBeUNHdVV1c2xLM0Q5NjNvM01uX3JfaHFoRVlJczNxX3Mt?oc=5",
+          "source": "www.36kr.com",
+          "published_at": "2026-12-11T17:16:48+08:00",
+          "type": "媒体",
+          "summary": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展-36氪 www.36kr.com",
+          "image": ""
+        },
+        {
           "title": "36Kr 直播 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJQ054b2p3UGNSZnZ3LWxyaTZ2Y1ZhNE1QWV9TX2x5RS1tWjZNd3ZvUmdETS1iMlNhLTkxN3FCTzlvNHdDNzB6TE5pU1ZFdFV6cWJWOGNxb1ZES3VNUnNoempCRQ?oc=5",
           "source": "36Kr",
@@ -629,6 +674,15 @@
           "published_at": "2026-07-22T15:00:00+08:00",
           "type": "观点",
           "summary": "上抖音逛WAIC：观点碰撞、首发探展，40余位创作者直击全球AI盛会 Sohu",
+          "image": ""
+        },
+        {
+          "title": "直击超维动力WAIC：全球首个115自由度人形机器人有多强？_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TLW43YkZHZk5LdHZQRGd2UFNoNVd4WUZHa2NPdFNXelh1YmtvMEtDUWhfX2ZZeGJRQnBNOC1OQ285UDB2MTI2WmFRbEtmejVsbTdYMmxIOA?oc=5",
+          "source": "Bilibili",
+          "published_at": "2026-07-22T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "直击超维动力WAIC：全球首个115自由度人形机器人有多强？_哔哩哔哩 Bilibili",
           "image": ""
         },
         {
@@ -674,15 +728,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "媒体",
           "summary": "B站成WAIC官方AI科技视频平台，月均超1.9亿用户观看AI内容 TradingView",
-          "image": ""
-        },
-        {
-          "title": "[新闻直播间]2026世界人工智能大会今日开幕 - CCTV",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSFVhOVQwV3FRd3lRWU5qMlRWeUlQaGZwVF9oNmdINTNUNldSc2F5NWVQZUFaZS04V21icktmNkxXdWtoY1NMd243ang0VDNLM0JOSFhpU2FidHZ3dEJ0ckFINExVSDdDS25tU1ZJVGdPSERRd1E?oc=5",
-          "source": "CCTV",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "[新闻直播间]2026世界人工智能大会今日开幕 CCTV",
           "image": ""
         },
         {
@@ -785,24 +830,6 @@
           "image": ""
         },
         {
-          "title": "直播回放 | 共享善智正当时 探营2024世界人工智能大会 - 新民网",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSXZIZFVvWnkzZU0yOGU2UEZ5OEM5TjRST0h3OVBYZUp3MTZOZ0NTUk90YWZUSDZSYXZBRi1oM1ZYc3E2MkpKZ0k2N1NhZ1EtcVloSThB?oc=5",
-          "source": "新民网",
-          "published_at": "2024-07-04T15:00:00+08:00",
-          "type": "直播",
-          "summary": "直播回放 | 共享善智正当时 探营2024世界人工智能大会 新民网",
-          "image": ""
-        },
-        {
-          "title": "36氪 x WAIC携手推出「AI Partner氪话未来直播间」，AI热门话题这里都在聊！ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xZ0dDb2FZLTIzTWVFV0VFeUphVVBMeEtSWmdrUzRxSEpZdTY4OTdjN2NrNDNnNjNnZFVVLVBFRWZtMS1nZ1Z5X1lYM3p0dw?oc=5",
-          "source": "36Kr",
-          "published_at": "2024-07-02T15:00:00+08:00",
-          "type": "直播",
-          "summary": "36氪 x WAIC携手推出「AI Partner氪话未来直播间」，AI热门话题这里都在聊！ 36Kr",
-          "image": ""
-        },
-        {
           "title": "【直播回顾】WAIC开幕式现场直击01：沈南鹏孙正义等重磅嘉宾畅想对论 - 21财经",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fMmFDV0l4UzB5eWtiR25wYTJVUHd1UnA1UDZXSm92djZrQ3FFbHF2UWFuTHVYRWVLZ1hENmhOSWF5WGVTM2Z6OHMzeVZLOUkya0E?oc=5",
           "source": "21财经",
@@ -818,11 +845,21 @@
     {
       "channel": "官方 / 论坛",
       "en": "Official & Forum",
-      "source": "eu.36kr.com",
-      "title": "2027 WAIC HONG KONG全球启新盛会香港盛大开幕 李家超出席致辞 汇聚全球创新力量",
-      "point": "2027 WAIC HONG KONG全球启新盛会香港盛大开幕 李家超出席致辞 汇聚全球创新力量 eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53SktPRVJ5QURUNVhENHFXbjRuYjR2bHNFTFpUYnE3S1FFZ3ltcE84QWR5Nl9TTWlubVExODhBNDdQdzJzVklTNEJRRWJ1MVlTMndV?oc=5",
-      "published_at": "2026-12-10T18:14:00+08:00",
+      "source": "www.36kr.com",
+      "title": "2027 WAIC HONG KONG全球启新盛会开幕李家超出席开幕式并致辞，全球创新力量齐聚香港-36氪",
+      "point": "2027 WAIC HONG KONG全球启新盛会开幕李家超出席开幕式并致辞，全球创新力量齐聚香港-36氪 www.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzVUozRG1ZQmUxSVgtQnA3aVk3UmkyQWlzN1NvcUlfdlpyTVJnZlRWMG9DVWtldGp1YWFMcmh2MnpOV3RydV8ybmQ1MlVCb28?oc=5",
+      "published_at": "2026-12-11T10:15:08+08:00",
+      "type": "论坛"
+    },
+    {
+      "channel": "官方 / 论坛",
+      "en": "Official & Forum",
+      "source": "香港01",
+      "title": "世界人工智能大会｜政商科界领袖云集论坛交流 01独家免费门票",
+      "point": "世界人工智能大会｜政商科界领袖云集论坛交流 01独家免费门票 香港01",
+      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOanlOS2dvenZFOEhLcmhEeWk4Vlpfc3BVQ0RVTmFNcC10eTNOblE4QzRWaHJualYwQWV3RlJIdkd2cUxmUmltaGVjS2R2WTkyM2FnREtWNTItbzJaamZxanVud2ZKdDJrTnRSSXllWVVvdHNGX3dwZldrZnRMMjBEUUlFcE9CemlNUVdlSUtUQmRyVkE0Vl9PNFVFWFRxRVpIUHlsU3NXcFFVV0JicGM0QUdMOUtGT3k0VXB3RkJ0LXdpM3pmYUFRemhpYzRjQ1FnMFBfT2RIUldsaEwtSV9meDYtZE56a3lScEIxTTctSFd3SUpkRXMzMGRuQndLODQybGotV0RlY2JSY09pRTVVQldnSlBEZTJvNTV3RjJzQ0VIb3M3WThBUmpMdEZreXdsYjYyenNPa1lTSkZnQVJ2VkhXWVB5dmdMMUJYN2xZSGF0dVVhemV2dTdoc0JsQ0hwUE51SXcwS25QbzF0blNxSFBuRkFfOERyVE9KSVZydnRrZ0FSYXFmMFdJWUZ6NnBvWFREcmZhZWtxU3NYQ09uN2VCdXVNbEZ6RVB0Wi1iY1R1bE0ybG5peUt3?oc=5",
+      "published_at": "2026-12-08T18:59:00+08:00",
       "type": "论坛"
     },
     {
@@ -836,43 +873,33 @@
       "type": "论坛"
     },
     {
-      "channel": "官方 / 论坛",
-      "en": "Official & Forum",
-      "source": "智慧城市行业分析",
-      "title": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势",
-      "point": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势 智慧城市行业分析",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlMGxJRlB6MzV1UjlNcnc4SnVMT003RUZzNmJtbnZjR1BVZ3g4QnlQS0ZnZllMZFpBZmJHX0lLTDFBTm1qM3hQX01VVjBVaU1TdXJDWGEtTGpwcWJB?oc=5",
-      "published_at": "2026-07-27T15:00:00+08:00",
-      "type": "论坛"
-    },
-    {
       "channel": "媒体快讯",
       "en": "Media Signals",
       "source": "36Kr",
-      "title": "年尾怎么安排？来香港逛一场有温度的科技“思想集市”！",
-      "point": "年尾怎么安排？来香港逛一场有温度的科技“思想集市”！ 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56SWJoMGM3OHAxTW5nTXllZWJBZVd0VmFlOGxoRGdLQzBjaHljUEFnLVl1bHdxaVB4enU1dzE4Y1BFME84ZF9UTEtubWF2YjQ?oc=5",
-      "published_at": "2026-12-08T18:41:55+08:00",
+      "title": "探展WAIC HONG KONG ：十类展位，看清 AI 从「能力」到「兑现」",
+      "point": "探展WAIC HONG KONG ：十类展位，看清 AI 从「能力」到「兑现」 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTRHNCOGVOMHdSdjd4R2tqM2VJUlpzYjZITWVBejVDb09acm9OT0RxaFB6bDJMN0tlbXk3ekRzUGpnWS1vc2Jxb2tfWFo4T2c?oc=5",
+      "published_at": "2026-12-11T22:28:18+08:00",
       "type": "媒体"
     },
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "36Kr",
-      "title": "月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？",
-      "point": "月活数据注水疑云 WorkBuddy与千问办公等AI办公产品何时进阶下一发展Level？ 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Bd1RUVWdRTDBNYUpmakZRS19iTWNMbUEzTU13R1FDQTlTZFgxQnFVdlhqcy0tVzFNZWRTWHNlNkFJWWhlem4xN01zNUI2YlJsVzFB?oc=5",
-      "published_at": "2026-12-07T23:28:00+08:00",
+      "source": "36氪",
+      "title": "光源资本郑烜乐：拥抱全新生产力与产业加速融合的聚变黎明",
+      "point": "光源资本郑烜乐：拥抱全新生产力与产业加速融合的聚变黎明 36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IZW10bFQ3NWdMRUJONURpSWFuV0RZbHZqQTFpaTZha3BadzlXcURibU0wczBUQ1BIMHJNUzRVVkFRR0R2N3VicjI1eG1iQQ?oc=5",
+      "published_at": "2026-12-11T18:18:20+08:00",
       "type": "媒体"
     },
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "虎嗅网",
-      "title": "美国出台限制中国企业远程访问先进AI芯片新规，中美围绕WAICO与硅和平展开AI合作规则竞争",
-      "point": "美国出台限制中国企业远程访问先进AI芯片新规，中美围绕WAICO与硅和平展开AI合作规则竞争 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnejNTZTJ2T2JSMW12Z0Rsa01LWDlHYlNMeU43bmJqWVRveFZmNldiZmkza0Z1VllBNFFvWWtXTUo1a1pwVGRraFB2RU55ZWVuS29pVQ?oc=5",
-      "published_at": "2026-12-07T21:27:14+08:00",
+      "source": "www.36kr.com",
+      "title": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展-36氪",
+      "point": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展-36氪 www.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YRXFLQ0lJeWhlTGtfWlVndXY2YmtJWUU2bkNlQUJLSk5OWk93TUhBeUNHdVV1c2xLM0Q5NjNvM01uX3JfaHFoRVlJczNxX3Mt?oc=5",
+      "published_at": "2026-12-11T17:16:48+08:00",
       "type": "媒体"
     },
     {
@@ -898,11 +925,11 @@
     {
       "channel": "直播 / 逛展",
       "en": "Live & Expo",
-      "source": "虎嗅网",
-      "title": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现",
-      "point": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IaEVneklzTXhzcEFYVmNpUl8wNG5qUmE2MEpNNXZGbGlBOHRCSWJHZVhRMEd3NTdBbkVjYkhzellUUldIdEtmV2dscTJPRS1mcXc?oc=5",
-      "published_at": "2026-08-25T17:48:21+08:00",
+      "source": "www.36kr.com",
+      "title": "2027 WAIC HONG KONG全球启新盛会开幕李家超出席开幕式并致辞，全球创新力量齐聚香港-36氪",
+      "point": "2027 WAIC HONG KONG全球启新盛会开幕李家超出席开幕式并致辞，全球创新力量齐聚香港-36氪 www.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzVUozRG1ZQmUxSVgtQnA3aVk3UmkyQWlzN1NvcUlfdlpyTVJnZlRWMG9DVWtldGp1YWFMcmh2MnpOV3RydV8ybmQ1MlVCb28?oc=5",
+      "published_at": "2026-12-11T10:15:08+08:00",
       "type": "论坛"
     },
     {
@@ -928,12 +955,12 @@
     {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "36Kr",
-      "title": "36Kr 直播",
-      "point": "36Kr 直播 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJQ054b2p3UGNSZnZ3LWxyaTZ2Y1ZhNE1QWV9TX2x5RS1tWjZNd3ZvUmdETS1iMlNhLTkxN3FCTzlvNHdDNzB6TE5pU1ZFdFV6cWJWOGNxb1ZES3VNUnNoempCRQ?oc=5",
-      "published_at": "2026-12-07T03:58:36+08:00",
-      "type": "直播"
+      "source": "www.36kr.com",
+      "title": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展-36氪",
+      "point": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展-36氪 www.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YRXFLQ0lJeWhlTGtfWlVndXY2YmtJWUU2bkNlQUJLSk5OWk93TUhBeUNHdVV1c2xLM0Q5NjNvM01uX3JfaHFoRVlJczNxX3Mt?oc=5",
+      "published_at": "2026-12-11T17:16:48+08:00",
+      "type": "媒体"
     }
   ],
   "sources": [
