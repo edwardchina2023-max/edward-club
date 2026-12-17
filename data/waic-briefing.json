@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T17:26:44.461873+08:00",
+  "generated_at": "2026-12-17T23:59:33.383861+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月17日 17:26",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月17日 23:59",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 129 条、直播 20 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 129 条、直播 19 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
     "36kr：24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 - 36kr",
-    "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」-36氪 - 36Kr",
+    "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr",
     "虎嗅网：豆包手机系统级智能体服务突然下线，涉及努比亚M153和NaviX Ultra两款机型 - 虎嗅网",
     "36kr：这15位大厂天才，集体杀入机器人赛道-36氪 - 36kr",
     "36Kr：当Agent开始做判断：禾蛙荣获“36氪WISE2026年度企业·产业数智化服务企业” - 36Kr"
@@ -90,6 +90,15 @@
           "image": ""
         },
         {
+          "title": "2026世界人工智能大会自主智能无人系统前沿与应用论坛在同济大学举行 - 同济大学新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDY2lNSXFKZXpDb3k1UXIzS0RRdEdtV3cxVzR2UGdlbzJEeWRuZVp4VXJuYVJkVXlPUndjOVpuS0REQktKY0FhdmRMdFBkVDN6UzZQMm5Xa3J3dw?oc=5",
+          "source": "同济大学新闻网",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会自主智能无人系统前沿与应用论坛在同济大学举行 同济大学新闻网",
+          "image": ""
+        },
+        {
           "title": "2026世界人工智能大会“AI+媒体”主题论坛在沪举行 - 上观新闻",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YVjhNTTNKV0gyRFBMa3V3VVpUeElObXNTdDNwSEpDRDJZeWZYVFRQVnNRQUtrVUZfT2NUR1h1ajZWbVhiSWhodllrelpwN3FuOHRuQXZlYVVRWjBrVXc?oc=5",
           "source": "上观新闻",
@@ -114,15 +123,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
-          "image": ""
-        },
-        {
-          "title": "三地四馆、规模创纪录，WAIC 2026今日开幕 - 观察者网",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wSE95eVVKV2IxbHd4amRvSV9zVE4tVjFLTEw2VXV1MWY0eDBucVkyZVVZNkQ5MHJ0OTI2djlpQVQzSzFhWEgxZWFrSFZ0allkeFFDLVR3LUZacGdPVmJHZ3VyRTJKZw?oc=5",
-          "source": "观察者网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "三地四馆、规模创纪录，WAIC 2026今日开幕 观察者网",
           "image": ""
         }
       ]
@@ -273,12 +273,12 @@
           "image": ""
         },
         {
-          "title": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」-36氪 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CZGZMWUdkdk0tSTJpSDVfZENuaVJHSEY4aGNONklZZmRnSWE2NzJWM3VNNUdCRFdiNGphaU5sTlZQTUMwTXRVQTYxYmFaNmxK?oc=5",
+          "title": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKclZvZmVOUXpZUi14V3E4NFlQVnBNUUF6aE44OFE1QloyT2dsdTdxcG9KdWk0M01EYnh2REdDMFJYQmEwTldwNnBsa3QxZw?oc=5",
           "source": "36Kr",
           "published_at": "2026-12-15T02:13:00+08:00",
           "type": "媒体",
-          "summary": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」-36氪 36Kr",
+          "summary": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 36Kr",
           "image": ""
         },
         {
@@ -336,26 +336,17 @@
           "image": ""
         },
         {
-          "title": "【科技补全132】GPT-6.3 Astra发布，OpenAI王者归来！手机电脑市场全面崩盘，销量跌回20年前；_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xdjc3WkN0RjQxQnpBSWw3UmhDSU82N29hNzF2bGJxQXo5Y2F3MTUyYVFySGxWeDVwZmhSSGpZWnAwbXlHTERQUXNBbmhUZmZhZ3I2VVlIYw?oc=5",
+          "title": "6.3Astra真的进入大前端时代了！_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBucm1qT0hMYzhDZmZwdWdtTUtqX09ZZjAyTzlXN2EyYnhNcUFvaWdIYVJhQmU2eUJPUWNhbVM3SVdraC1zdGtXMDJyZlpGUlVta0p2Z3NQcw?oc=5",
           "source": "Bilibili",
-          "published_at": "2026-12-12T19:12:40+08:00",
+          "published_at": "2026-12-12T07:07:41+08:00",
           "type": "媒体",
-          "summary": "【科技补全132】GPT-6.3 Astra发布，OpenAI王者归来！手机电脑市场全面崩盘，销量跌回20年前；_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
-          "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达2.0 的启幕_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MdjZOeS1HOEtpdks3RjU2MkNKUGwzek81UGsxei16ZVAzTGp0V3B1dFRzSWYzdXc2NVJXSXoxZ3FrX0FsM19fX05SZTVWZndQT3Y5MVpubw?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-12T08:40:09+08:00",
-          "type": "媒体",
-          "summary": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达2.0 的启幕_哔哩哔哩 Bilibili",
+          "summary": "6.3Astra真的进入大前端时代了！_哔哩哔哩 Bilibili",
           "image": ""
         },
         {
           "title": "探展WAIC HONG KONG ：十类展位，看清 AI 从「能力」到「兑现」 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05SUc2Skp5Rks2bmdHeE13U1N2TW9ubDEtaWFCR3NZQ0l2dGNhb1U1ZVBtazU3NWhlb19MWmdEMzk0anB2SnZfUDc1eXFPQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5Tm9SdGRGLUQ2eFJLMUpmU3N6dDByNkdZakdnWXctQURvN09jVUEweWxzVS1BLXRZSHJqZHRPeEk1SXpPTWFId1VjZUNLWDdk?oc=5",
           "source": "36Kr",
           "published_at": "2026-12-11T06:26:00+08:00",
           "type": "媒体",
@@ -363,12 +354,21 @@
           "image": ""
         },
         {
-          "title": "审计九连败，后勤全烂账，五角大楼审计难度迎来史诗级？ | 花生AI_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YYkVuRDExbld2LThJNG44VERLVW5lTmFxMW1oLVp3S1ZCZl9tc3dkelZHMEthLTNTc1k5UWo4SEVWMVRCM19iNU1adW1QdGZBRGltb3FOdw?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-09T18:11:40+08:00",
+          "title": "跟着36氪逛2026云栖大会：AI如何变成生产力？ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iSWRVODFxYk8xWkNXNWh6bFBhMDQ5OUE4WUpLU3ByZGxHN2dBUU9xeEVFdXFuZFBwVjRtMENTcXNaelF6OG5CVmN1YkpPZw?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-09-27T15:00:00+08:00",
           "type": "媒体",
-          "summary": "审计九连败，后勤全烂账，五角大楼审计难度迎来史诗级？ | 花生AI_哔哩哔哩 Bilibili",
+          "summary": "跟着36氪逛2026云栖大会：AI如何变成生产力？ 36Kr",
+          "image": ""
+        },
+        {
+          "title": "WAIC前瞻:近30万AI人才上海如何成为创新强磁场|世界人工智能大会|看看新闻knews|商汤科技|上海市|大模型 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMjVsMXF2WUY1WVBTMDRmZzJyTEUycE5sU0ppWHRCV2NuMnZXVlhuMFYzRUtBYUtGVFhGdWc1Q3J5LTc1ek4wdGsxbjBCWmg1YWdTbWNLNEN6aDh4NTZsWFdDTHY5UmswTWtzYnFYLU5rWnhVRmptckZnT3IwVlFDaUtmb21nRlE?oc=5",
+          "source": "新浪财经",
+          "published_at": "2026-08-20T20:44:55+08:00",
+          "type": "媒体",
+          "summary": "WAIC前瞻:近30万AI人才上海如何成为创新强磁场|世界人工智能大会|看看新闻knews|商汤科技|上海市|大模型 新浪财经",
           "image": ""
         }
       ]
@@ -442,6 +442,15 @@
           "published_at": "2026-07-18T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会人工智能国际标准化论坛在沪召开 中国科技网",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会自主智能无人系统前沿与应用论坛在同济大学举行 - 同济大学新闻网",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDY2lNSXFKZXpDb3k1UXIzS0RRdEdtV3cxVzR2UGdlbzJEeWRuZVp4VXJuYVJkVXlPUndjOVpuS0REQktKY0FhdmRMdFBkVDN6UzZQMm5Xa3J3dw?oc=5",
+          "source": "同济大学新闻网",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会自主智能无人系统前沿与应用论坛在同济大学举行 同济大学新闻网",
           "image": ""
         },
         {
@@ -577,6 +586,15 @@
           "published_at": "2022-09-01T15:00:00+08:00",
           "type": "论坛",
           "summary": "高通总裁兼CEO安蒙（Cristiano Amon）开幕式主题演讲_哔哩哔哩 Bilibili",
+          "image": ""
+        },
+        {
+          "title": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZXZxZDZycElld3ZPdjBZTDh3Wk1lTmVjVV9xOWhxNzV6V3dLQVNoRDhTVzNBX3NkN1RsaDVFeExOcWNZelZ6QmQzbUJfSzBVaDU0Wl96ZmxtQQ?oc=5",
+          "source": "上观新闻",
+          "published_at": "2020-06-09T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 上观新闻",
           "image": ""
         }
       ]
@@ -740,15 +758,6 @@
           "image": ""
         },
         {
-          "title": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月28日 - 央视网",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jYkVmcTJ3c2FkeExieGpJTTdIZlhyc1hPaHpOVlc4anpIVEhFZTI0UHZIUzFUMXZFX2lCSGtvLWNGT3dMM1BtR1hYcDB0SFA3dnFPSlM1a043YWVKVmZHUXdUX0NVZFc5aWlaTE4tR2ZuWGQ0cVRfaUk4QVY2QQ?oc=5",
-          "source": "央视网",
-          "published_at": "2025-07-28T15:00:00+08:00",
-          "type": "直播",
-          "summary": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月28日 央视网",
-          "image": ""
-        },
-        {
           "title": "[新闻直播间]上海 2025世界人工智能大会今天开幕 - 央视网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53enJrVHlQWjh5bjh1ZnJOQVNMUHlzOURCVkNwVzNqLThPVUZfdEZfOGMtYW1MdUNnOTRGd1piS0Nxal8xY0xpLWhRNl90dXRNUDhxdDlMTmZjSlBISm5WZlB4Vktnd3JIY3ZIcVVCZ2xpemZ2NVE?oc=5",
           "source": "央视网",
@@ -782,15 +791,6 @@
           "published_at": "2023-02-12T16:32:04+08:00",
           "type": "直播",
           "summary": "【直播回顾】WAIC开幕式现场直击01：沈南鹏孙正义等重磅嘉宾畅想对论 21财经",
-          "image": ""
-        },
-        {
-          "title": "2020世界人工智能大会云端峰会7月9日启幕，500多名重量级演讲嘉宾将亮相！ - 上海国际人才网",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54N2ZUalNkT3ZXcW5KTE1uZExrakxNN2NELU9PY000eXlLT3VRcFBRNjl3LW44SXJEaFIxSkgya2VLR2dzaGUxclRvWHl3Zm1VMmdFdmhGcThZTTdYSkVhejd0XzJMOFhIek9ZaQ?oc=5",
-          "source": "上海国际人才网",
-          "published_at": "2020-06-16T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "2020世界人工智能大会云端峰会7月9日启幕，500多名重量级演讲嘉宾将亮相！ 上海国际人才网",
           "image": ""
         }
       ]
@@ -841,9 +841,9 @@
       "channel": "媒体快讯",
       "en": "Media Signals",
       "source": "36Kr",
-      "title": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」-36氪",
-      "point": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」-36氪 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CZGZMWUdkdk0tSTJpSDVfZENuaVJHSEY4aGNONklZZmRnSWE2NzJWM3VNNUdCRFdiNGphaU5sTlZQTUMwTXRVQTYxYmFaNmxK?oc=5",
+      "title": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」",
+      "point": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKclZvZmVOUXpZUi14V3E4NFlQVnBNUUF6aE44OFE1QloyT2dsdTdxcG9KdWk0M01EYnh2REdDMFJYQmEwTldwNnBsa3QxZw?oc=5",
       "published_at": "2026-12-15T02:13:00+08:00",
       "type": "媒体"
     },
