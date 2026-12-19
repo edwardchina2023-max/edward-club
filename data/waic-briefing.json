@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T08:20:31.354189+08:00",
+  "generated_at": "2026-12-19T13:38:00.889255+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月19日 08:20",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月19日 13:38",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 127 条、直播 21 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 127 条、直播 20 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
     "36kr：24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 - 36kr",
     "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr",
     "虎嗅网：豆包手机系统级智能体服务突然下线，涉及努比亚M153和NaviX Ultra两款机型 - 虎嗅网",
     "36Kr：这15位大厂天才，集体杀入机器人赛道 - 36Kr",
-    "36Kr：张忠谋：在潮汐退去前上岸 - 36Kr"
+    "36Kr：当Agent开始做判断：禾蛙荣获“36氪WISE2026年度企业·产业数智化服务企业” - 36Kr"
   ],
   "sections": [
     {
@@ -300,6 +300,15 @@
           "image": ""
         },
         {
+          "title": "当Agent开始做判断：禾蛙荣获“36氪WISE2026年度企业·产业数智化服务企业” - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBobENCY0ppV0RTeDV3bzlXNnhMS3ZjWnJQT0ZXeU1vT0lWYm04THN3Qk14aW1NZ3FUWGZsclVyb0pwQ1M0MTZyQU9rRGpUUQ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-13T22:32:00+08:00",
+          "type": "媒体",
+          "summary": "当Agent开始做判断：禾蛙荣获“36氪WISE2026年度企业·产业数智化服务企业” 36Kr",
+          "image": ""
+        },
+        {
           "title": "张忠谋：在潮汐退去前上岸 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jd3dXMnl0QWZJM0FXT3VTYmlNdWN5bEV5MlBLUVJhbnFkWTM4WC1ZWDFjMFhLVVBUa3FNc2N1QVNFcmN5aUJ0WUhVU0stdw?oc=5",
           "source": "36Kr",
@@ -327,12 +336,21 @@
           "image": ""
         },
         {
-          "title": "当我问了一批真的用AI赚到钱的老哥…_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rdG9SZ2dHcTJ1QnNSMjVkRmUzaU9tWVZRdVd2aXdCNF9lYXozMEpPZlljU1Zvc0w4Vnd5ejdQM0xudE1VdkVrRUsxTE1HaDdpRFF4d25TTQ?oc=5",
+          "title": "【科技补全132】GPT-6.3 Astra发布，OpenAI王者归来！手机电脑市场全面崩盘，销量跌回20年前；_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xdjc3WkN0RjQxQnpBSWw3UmhDSU82N29hNzF2bGJxQXo5Y2F3MTUyYVFySGxWeDVwZmhSSGpZWnAwbXlHTERQUXNBbmhUZmZhZ3I2VVlIYw?oc=5",
           "source": "Bilibili",
-          "published_at": "2026-12-11T20:00:00+08:00",
+          "published_at": "2026-12-12T19:12:40+08:00",
           "type": "媒体",
-          "summary": "当我问了一批真的用AI赚到钱的老哥…_哔哩哔哩 Bilibili",
+          "summary": "【科技补全132】GPT-6.3 Astra发布，OpenAI王者归来！手机电脑市场全面崩盘，销量跌回20年前；_哔哩哔哩 Bilibili",
+          "image": ""
+        },
+        {
+          "title": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1d0E5NTR4WHd5dURORFlrbUc3LV9aMnJPd1NxOXdCU1BCeDc4a2tieEVwNEc3c21CaWpoTmx3NXZ0RnZQNWN4M19LS0s4RnoyOGtwanM0OA?oc=5",
+          "source": "Bilibili",
+          "published_at": "2026-12-12T12:44:25+08:00",
+          "type": "媒体",
+          "summary": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想_哔哩哔哩 Bilibili",
           "image": ""
         },
         {
@@ -351,24 +369,6 @@
           "published_at": "2026-08-20T20:44:55+08:00",
           "type": "媒体",
           "summary": "WAIC前瞻:近30万AI人才上海如何成为创新强磁场|世界人工智能大会|看看新闻knews|商汤科技|上海市|大模型 新浪财经",
-          "image": ""
-        },
-        {
-          "title": "启明星 | 回顾一下！那些你在WAIC 2026意犹未尽的展览和演讲 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNLUVKcVZwSnhMdzF5c2pOQ2xadTFyaG9jeEhuQk9sbDdGT1VCcXg5M1FqekRaVktlRF9jMFdQZzZpZ19MSFdpMjVZMi1UWFhEMWRnOE12YUE2c1dQT09nOW50c2xPYk9Wcmp0Q3poRVBRUElidC1IVjZfTHdPYnVqdDBkdTFITnhFbUQ0YmhreVJoQXoySVE0alhQT21VWHZwTG9BckdLSWJuRWduRTZxYVEtZHFHczZZcXp2VDgxTDAxUjRsNnZCXzlPZ2NIUlNWZzljOU1ieFlTb2Y1TUdHSE1oNlpUd3lERnNfX3JvYnItc3BOSWdybzV5M1ZNNnM5SEEySHkzN2N4Q0RYR001OTJwSzczQmRBOFRPQ2tPalpENzA3elN5RXZ6cEZRRnFaT1ZsdGpKcWlES05VT3EtdG1PYUxSTG9uSG9BZ0gwa0d0d0lhMjNpcms1a2hFQQ?oc=5",
-          "source": "启明创投",
-          "published_at": "2026-07-29T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "启明星 | 回顾一下！那些你在WAIC 2026意犹未尽的展览和演讲 启明创投",
-          "image": ""
-        },
-        {
-          "title": "上海包玉刚实验学校亮相世界人工智能大会WAIC 2026：科创教育非遗AI 多元绽放 - 美通社",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ReHFjWjdKOGpGVHUzTURXTlg1S25FQU85ZmpQdTNUejN6SmhfY0FXV0FlWUMxa0pEcGVxckY1OEdyb1FZamZXcmpyNjEyaTdRNkVDbWpMQQ?oc=5",
-          "source": "美通社",
-          "published_at": "2026-07-28T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "上海包玉刚实验学校亮相世界人工智能大会WAIC 2026：科创教育非遗AI 多元绽放 美通社",
           "image": ""
         }
       ]
@@ -773,15 +773,6 @@
           "published_at": "2025-07-26T15:00:00+08:00",
           "type": "直播",
           "summary": "[新闻直播间]上海 2025世界人工智能大会今天开幕 央视网",
-          "image": ""
-        },
-        {
-          "title": "[新闻直播间]上海 2025世界人工智能大会今天开幕 - CCTV节目官网",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03Mzc0OEFhdHF2NjR0WUtlc2toMGNhTmJ1cmwtSmpUdXQxR0tjdE1KdUdSLUdpLUhIQzV2ekFJV2hnYjFLUVJYVTI0VGY0U29rMHBNLVVOcTgxTGk2SWI2VkhzZllySHhZcS1lUGpOaXhxd0RJYUE?oc=5",
-          "source": "CCTV节目官网",
-          "published_at": "2025-07-26T15:00:00+08:00",
-          "type": "直播",
-          "summary": "[新闻直播间]上海 2025世界人工智能大会今天开幕 CCTV节目官网",
           "image": ""
         },
         {
