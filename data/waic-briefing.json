@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T04:59:44.811421+08:00",
+  "generated_at": "2026-12-19T08:20:31.354189+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月19日 04:59",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月19日 08:20",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 127 条、直播 22 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 127 条、直播 21 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
     "36kr：24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 - 36kr",
     "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr",
     "虎嗅网：豆包手机系统级智能体服务突然下线，涉及努比亚M153和NaviX Ultra两款机型 - 虎嗅网",
-    "36氪：这15位大厂天才，集体杀入机器人赛道 - 36氪",
-    "36Kr：当Agent开始做判断：禾蛙荣获“36氪WISE2026年度企业·产业数智化服务企业” - 36Kr"
+    "36Kr：这15位大厂天才，集体杀入机器人赛道 - 36Kr",
+    "36Kr：张忠谋：在潮汐退去前上岸 - 36Kr"
   ],
   "sections": [
     {
@@ -291,21 +291,12 @@
           "image": ""
         },
         {
-          "title": "这15位大厂天才，集体杀入机器人赛道 - 36氪",
+          "title": "这15位大厂天才，集体杀入机器人赛道 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmUE82MDIyVzVMbEJFa0Y5WHN5bVdiN2VVak4zWExPOU9scGs3bVlTMlZXOV9WcC1abTVORkpuMmM1TV9NeHVjWE8wbUQzZw?oc=5",
-          "source": "36氪",
+          "source": "36Kr",
           "published_at": "2026-12-14T19:08:00+08:00",
           "type": "媒体",
-          "summary": "这15位大厂天才，集体杀入机器人赛道 36氪",
-          "image": ""
-        },
-        {
-          "title": "当Agent开始做判断：禾蛙荣获“36氪WISE2026年度企业·产业数智化服务企业” - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBobENCY0ppV0RTeDV3bzlXNnhMS3ZjWnJQT0ZXeU1vT0lWYm04THN3Qk14aW1NZ3FUWGZsclVyb0pwQ1M0MTZyQU9rRGpUUQ?oc=5",
-          "source": "36Kr",
-          "published_at": "2026-12-13T22:32:00+08:00",
-          "type": "媒体",
-          "summary": "当Agent开始做判断：禾蛙荣获“36氪WISE2026年度企业·产业数智化服务企业” 36Kr",
+          "summary": "这15位大厂天才，集体杀入机器人赛道 36Kr",
           "image": ""
         },
         {
@@ -369,6 +360,15 @@
           "published_at": "2026-07-29T15:00:00+08:00",
           "type": "媒体",
           "summary": "启明星 | 回顾一下！那些你在WAIC 2026意犹未尽的展览和演讲 启明创投",
+          "image": ""
+        },
+        {
+          "title": "上海包玉刚实验学校亮相世界人工智能大会WAIC 2026：科创教育非遗AI 多元绽放 - 美通社",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ReHFjWjdKOGpGVHUzTURXTlg1S25FQU85ZmpQdTNUejN6SmhfY0FXV0FlWUMxa0pEcGVxckY1OEdyb1FZamZXcmpyNjEyaTdRNkVDbWpMQQ?oc=5",
+          "source": "美通社",
+          "published_at": "2026-07-28T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "上海包玉刚实验学校亮相世界人工智能大会WAIC 2026：科创教育非遗AI 多元绽放 美通社",
           "image": ""
         }
       ]
@@ -481,15 +481,6 @@
           "image": ""
         },
         {
-          "title": "沙利文高管受邀出席2026世界人工智能大会暨人工智能全球治理高级别会议 - frostchina.com",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xZG5FSk1nTTFnUEJyUHlZYS1RRDZuVVRBRzQzci1PcTJ6dGp2MTFVRi1LT0E2MXMzZzVxaS1XeHI5SUQxOHl5dkJaUEFONFM1OWlmZDZfaHBBbFNOMUhmai1rVExVWG54cHJWVGdIOHlhVjF6dHBxVE1RQQ?oc=5",
-          "source": "frostchina.com",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "沙利文高管受邀出席2026世界人工智能大会暨人工智能全球治理高级别会议 frostchina.com",
-          "image": ""
-        },
-        {
           "title": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 - 新华网上海频道",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SHh2RXdmOGZLTERpNlo3VzB2dkdMdlUyYXJ6V0xSWmI1ckdNTjFNcEJvdDRsMTZ1S2pHRWJvTjlUNlE3RnFWSHM1UXVLaE01MUlxbGFJbFpydGpDSTZFdTB3VGpTYkVNaXVpcjhRWlFYR09G?oc=5",
           "source": "新华网上海频道",
@@ -568,6 +559,15 @@
           "published_at": "2026-07-08T15:00:00+08:00",
           "type": "直播",
           "summary": "[新闻直播间]2026世界人工智能大会暨人工智能全球治理高级别会议17日将在上海启幕规模创新双突破 CCTV节目官网",
+          "image": ""
+        },
+        {
+          "title": "2024年世界人工智能大会 - 科学前沿全体会议 - C114通信网",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VVHIzaERyVXl1bHBGbGRiY3gxQjZLZUtPZ1dwNDl4MEhISmN6ZEFTaFkxTERUcXEtSENlNS1DMmZrZzB3NGc1RlAtZVlhYUk?oc=5",
+          "source": "C114通信网",
+          "published_at": "2024-07-04T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "2024年世界人工智能大会 - 科学前沿全体会议 C114通信网",
           "image": ""
         },
         {
@@ -758,12 +758,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月28日 - 央视网",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jYkVmcTJ3c2FkeExieGpJTTdIZlhyc1hPaHpOVlc4anpIVEhFZTI0UHZIUzFUMXZFX2lCSGtvLWNGT3dMM1BtR1hYcDB0SFA3dnFPSlM1a043YWVKVmZHUXdUX0NVZFc5aWlaTE4tR2ZuWGQ0cVRfaUk4QVY2QQ?oc=5",
-          "source": "央视网",
-          "published_at": "2025-07-28T15:00:00+08:00",
+          "title": "大模型、机器人、Agent扎堆亮相……36氪WAIC2025「氪话未来」直播间藏着多少AI「未来答案」？ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpQ2E3YXM2N1F6eXRubnhFVXhTWlFxdndnMWZWOGsyWklzRGJkMFBZQXBmVnlVek9YNzFXcklDbWpLenhMaGk1bUp4MlZmQQ?oc=5",
+          "source": "36Kr",
+          "published_at": "2025-08-05T15:00:00+08:00",
           "type": "直播",
-          "summary": "WAIC 2025世界人工智能大会 | 魔盒直播间 7月28日 央视网",
+          "summary": "大模型、机器人、Agent扎堆亮相……36氪WAIC2025「氪话未来」直播间藏着多少AI「未来答案」？ 36Kr",
           "image": ""
         },
         {
@@ -791,15 +791,6 @@
           "published_at": "2025-07-24T15:00:00+08:00",
           "type": "直播",
           "summary": "36氪联合WAIC2025打造「氪话未来直播间」，深度剖析AI未来信号 36Kr",
-          "image": ""
-        },
-        {
-          "title": "精彩活动 | WAIC 2024直播不断！3*24小时“全程大放送”持续加码 - 热点科技",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yY0lscTBYY1pwSTZIaVMtOGwySHk5Uk9FSng0eXpNN0JkTHE3SU5FS21BTzl2QmJnOG8zUUYwM2ZLWkIxanBnMGZCZ1FKZ2VLenl5MVEyS2hUam1m?oc=5",
-          "source": "热点科技",
-          "published_at": "2024-08-06T22:08:13+08:00",
-          "type": "直播",
-          "summary": "精彩活动 | WAIC 2024直播不断！3*24小时“全程大放送”持续加码 热点科技",
           "image": ""
         },
         {
