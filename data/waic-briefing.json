@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T23:08:34.930959+08:00",
+  "generated_at": "2026-12-21T03:30:35.903204+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月20日 23:08",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月21日 03:30",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 126 条、直播 19 条、观点 1 条、论坛 29 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 128 条、直播 19 条、观点 1 条、论坛 28 条，已按企业家阅读场景分组。",
     "虎嗅网：海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 - 虎嗅网",
     "36kr：24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 - 36kr",
     "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr",
@@ -51,15 +51,6 @@
           "published_at": "2026-07-19T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 上观新闻",
-          "image": ""
-        },
-        {
-          "title": "多项成果重磅首发！这场WAIC论坛锚定AI全球治理与可持续发展新航向 - 复旦发展研究院",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sY2xxb3lsYVNCVjNVdlJ0SmVhekFJeWlMSmlFVVpFMnRDVUVUN29fOFVadzJKZmJKeDNGb2Fpc21BX1Vudi1zOGw2MW1TOTBINENaSjdHTG5iZ0puQ0RrYnAxMzVYX2Rhc1NYYzdB?oc=5",
-          "source": "复旦发展研究院",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "多项成果重磅首发！这场WAIC论坛锚定AI全球治理与可持续发展新航向 复旦发展研究院",
           "image": ""
         },
         {
@@ -123,6 +114,15 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
+          "image": ""
+        },
+        {
+          "title": "三地四馆、规模创纪录，WAIC 2026今日开幕 - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wSE95eVVKV2IxbHd4amRvSV9zVE4tVjFLTEw2VXV1MWY0eDBucVkyZVVZNkQ5MHJ0OTI2djlpQVQzSzFhWEgxZWFrSFZ0allkeFFDLVR3LUZacGdPVmJHZ3VyRTJKZw?oc=5",
+          "source": "观察者网",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "三地四馆、规模创纪录，WAIC 2026今日开幕 观察者网",
           "image": ""
         }
       ]
@@ -418,15 +418,6 @@
           "image": ""
         },
         {
-          "title": "多项成果重磅首发！这场WAIC论坛锚定AI全球治理与可持续发展新航向 - 复旦发展研究院",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sY2xxb3lsYVNCVjNVdlJ0SmVhekFJeWlMSmlFVVpFMnRDVUVUN29fOFVadzJKZmJKeDNGb2Fpc21BX1Vudi1zOGw2MW1TOTBINENaSjdHTG5iZ0puQ0RrYnAxMzVYX2Rhc1NYYzdB?oc=5",
-          "source": "复旦发展研究院",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "多项成果重磅首发！这场WAIC论坛锚定AI全球治理与可持续发展新航向 复旦发展研究院",
-          "image": ""
-        },
-        {
           "title": "倒计时1天 | 2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程即将启幕 - 启明创投",
           "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQZ1pNSXhacUNLVERTZWNUaWRjZFlTN2Q4SjZqdW5MY3BhWmE0RWFyQTZ4VEFQUFdhZVFCc0RfZHFnUkM5Ulp0SURmMDlDdk1iQnFhbG1XQTlsaUZ3MVAtM2dSeGpvQzh3LWhPeHB4NjVQMWFCeldTYXhQOWx6MU8tVlpsYnpubkdDT3RXN25BQ2dfMTJIdkJZalZ0OUg3YUZJTTNnSGIyVXJzUGtjNDhvYzdSa3BPTUd6NWE1NjFCY01YUkhHeTN4UW9oYjd4R1g0d2NJWnlWUUNrS3E0S0VLb29pYzlqb0MxczI5UDgxSWR2MjNjSzQ3emNTR0Yzc0xSN3F0RzZaeDAwYl9zbTN2X21mR29wVlR0OUVOY2pnRWI0VTBTVTljS2diMkxmTU5XY0s1RUYwRnZsWXAtQ1dTN1VnMmJoLTh3UHV0Y05teTVhMHY5Y3BXWDBNZmhzNjg4VDdWMEptdkVndXpQaUpYeFNrejZwRVVFdTVFNDBYSDlOUGczN0dwYl9hdlRNSjQtNHdOMnV2MFduanpISWNPaUQtb0pTYk80VDJzQTRxRDZUdXhEWEFZbktKWUpadllpQVRvbmpXbV95VGRZZHpHQ1NWTHhHOWRSdWlVX28yckpSajRkbVZCWGQ2UklhN2hEUHRCMGdTRjRWUlgyZDFMYnZwOHNoX084WVI5R0Zn?oc=5",
           "source": "启明创投",
@@ -544,12 +535,12 @@
           "image": ""
         },
         {
-          "title": "WAIC直击丨2026世界人工智能大会暨人工智能全球治理高级别会议主论坛__澎湃新闻-The Paper - ThePaper.cn",
+          "title": "WAIC直击丨2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - ThePaper.cn",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ra09WRlN3b3Z4ODdlTEgyOHFlZXRWZXYtQnBDNGlMUU5vUmpjUXdrU3VrWmh5d1RfZnVKTXRIc2RXVm45RDlmTVREZFdGS1NIdlNOZkFKUHBNbVFGRGVMOQ?oc=5",
           "source": "ThePaper.cn",
           "published_at": "2026-07-16T15:00:00+08:00",
           "type": "论坛",
-          "summary": "WAIC直击丨2026世界人工智能大会暨人工智能全球治理高级别会议主论坛__澎湃新闻-The Paper ThePaper.cn",
+          "summary": "WAIC直击丨2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 ThePaper.cn",
           "image": ""
         },
         {
