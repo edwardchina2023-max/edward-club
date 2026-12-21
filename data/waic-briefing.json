@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T17:33:24.430857+08:00",
+  "generated_at": "2026-12-22T03:43:07.667761+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月21日 17:33",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月22日 03:43",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 128 条、直播 18 条、观点 1 条、论坛 28 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 127 条、直播 18 条、观点 1 条、论坛 30 条，已按企业家阅读场景分组。",
     "36Kr：爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
     "虎嗅网：海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 - 虎嗅网",
     "36kr：24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 - 36kr",
@@ -51,6 +51,15 @@
           "published_at": "2026-07-20T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026世界人工智能大会闭幕式论坛 21财经",
+          "image": ""
+        },
+        {
+          "title": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX19DcHJPT1BfbkRqTHIzU2dfcEFVV1RpZFFPSWJaZFhhT1FVWV82dTNRM1lOWGlNcEdYSHBURVN3TVExOVNHd1N4eFFBTV83RmF5RFQzZFZURjA?oc=5",
+          "source": "上观新闻",
+          "published_at": "2026-07-19T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 上观新闻",
           "image": ""
         },
         {
@@ -115,15 +124,6 @@
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
           "image": ""
-        },
-        {
-          "title": "三地四馆、规模创纪录，WAIC 2026今日开幕 - 观察者网",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wSE95eVVKV2IxbHd4amRvSV9zVE4tVjFLTEw2VXV1MWY0eDBucVkyZVVZNkQ5MHJ0OTI2djlpQVQzSzFhWEgxZWFrSFZ0allkeFFDLVR3LUZacGdPVmJHZ3VyRTJKZw?oc=5",
-          "source": "观察者网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "三地四馆、规模创纪录，WAIC 2026今日开幕 观察者网",
-          "image": ""
         }
       ]
     },
@@ -169,12 +169,12 @@
           "image": ""
         },
         {
-          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经_金融信息服务商",
+          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdnVvaExCWGxDT0FTOFkzLUYzWXExekV2NnpOWk5MQ3RYaEEwcVhKWTlpSFpkSlpKUWdTYl9VakJkT0FMQjYzb0g2aTNrTV9FVW1nQmE0LU1ERllrdTZWZUNYdHI1VzRkUzU2ajBYcw?oc=5",
-          "source": "新浪财经_金融信息服务商",
+          "source": "新浪财经",
           "published_at": "2026-07-17T16:20:41+08:00",
           "type": "直播",
-          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经_金融信息服务商",
+          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经",
           "image": ""
         },
         {
@@ -318,15 +318,6 @@
           "image": ""
         },
         {
-          "title": "世界AI大会香港：大家对AI带来的挑战都是懵懵的_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mVkpJM0RPc1d1WHhhcnpqWUwzcnRiNWpkbmxnNDBaYTc0TVpLMXAwVm9ReVlFTEZucG9seEpQRnhZTXB4NW1XYWNMOUo3aXBYRlU4S2tuUQ?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-12T20:00:55+08:00",
-          "type": "媒体",
-          "summary": "世界AI大会香港：大家对AI带来的挑战都是懵懵的_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
           "title": "跟着36氪逛2026云栖大会：AI如何变成生产力？ - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iSWRVODFxYk8xWkNXNWh6bFBhMDQ5OUE4WUpLU3ByZGxHN2dBUU9xeEVFdXFuZFBwVjRtMENTcXNaelF6OG5CVmN1YkpPZw?oc=5",
           "source": "36Kr",
@@ -369,6 +360,15 @@
           "published_at": "2026-07-23T15:00:00+08:00",
           "type": "媒体",
           "summary": "同济大学科技园硬科技企业组团亮相2026世界人工智能大会 同济大学新闻网",
+          "image": ""
+        },
+        {
+          "title": "WAIC 2025观察：AI从屏幕走向现实，Agent与具身智能加速落地 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GYlg5YVZTLUZhN1p5MzBwazZ4TGxoRExXSTlTUzJBUU5QYWdjMGZWR0VfWkhaQzNsRnRwU2habFJSUDhCcjAwN2JQUmlWRldEalFMZA?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2026-07-23T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "WAIC 2025观察：AI从屏幕走向现实，Agent与具身智能加速落地 虎嗅网",
           "image": ""
         }
       ]
@@ -415,6 +415,15 @@
           "published_at": "2026-07-20T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026世界人工智能大会闭幕式论坛 21财经",
+          "image": ""
+        },
+        {
+          "title": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX19DcHJPT1BfbkRqTHIzU2dfcEFVV1RpZFFPSWJaZFhhT1FVWV82dTNRM1lOWGlNcEdYSHBURVN3TVExOVNHd1N4eFFBTV83RmF5RFQzZFZURjA?oc=5",
+          "source": "上观新闻",
+          "published_at": "2026-07-19T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 上观新闻",
           "image": ""
         },
         {
@@ -659,6 +668,24 @@
           "image": ""
         },
         {
+          "title": "世界人工智能大会上，AI走出“青春期”丨C视频·唐探 - 四川新闻",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jbmtvdFJsRTVjTWg3dG5RZDBwcFdPY1dzaEZ3YjMyLVl6aTF2OHpMelVSa1dUVTREY1dXcjNGRnRQZDFTVTREaE1lZEtoM1Nld256RzJfZGktbUZnX01iaEJ6Zw?oc=5",
+          "source": "四川新闻",
+          "published_at": "2026-07-20T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "世界人工智能大会上，AI走出“青春期”丨C视频·唐探 四川新闻",
+          "image": ""
+        },
+        {
+          "title": "安谋科技揭秘新一代玲珑VPU“武当”，开创AI视频压缩新范式|2026世界人工智能大会|上海市|黄鑫|服务|端到端_手机新浪网 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOZ1RpS2djMkhYRnREWE1fWmc4UmQ5YUFrX0ZDWm9OZ1FZQm5PM0U1VEQ5S0pkZFRLYVJ1ME9IODJCVldwMHV4NGY4YlphSHVGbldDc1ZPMG1QaGdoZGgydDJrN1pRNXZRRFl3eVFRdU5QdUhYMW1oanM2R3NPRTdkNFU5ZU9XWWpXOUFSY3hwVFNIRUNLSGNTejVWWnR3bzlRVzBUeG9PS25iT3dVZkViTXpoc0x3Ri1OaVVQbnlRTFNfeko0bnJYX3ZtUHR2ckpiMmM2bldHVU1iMXNneGxsT1FvWFQ4a0YzRnE0eUtseXFtcmF4TWtuRG1QbEFqckE3LWc1SldUTFZHQkkxWWJodjh4TkV1WmI0WW0wb1YtOVEzYmVFOUs2STF4Y2lQcVZjNnlKMnhpdEc4UQ?oc=5",
+          "source": "新浪财经",
+          "published_at": "2026-07-19T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "安谋科技揭秘新一代玲珑VPU“武当”，开创AI视频压缩新范式|2026世界人工智能大会|上海市|黄鑫|服务|端到端_手机新浪网 新浪财经",
+          "image": ""
+        },
+        {
           "title": "[新闻直播间]2026世界人工智能大会 中国气象“妈祖”方案助力全球防灾减灾 - CCTV节目官网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QNWhBMHRCakZUNjlLeEgwU090VGdyT1RxaEh3bERKMGpsSnpBSkg0YjBoSWJhYVNDUVpMWDNlVHZ3SWJCcTgzYnZMSFgySHJWMDBUeDZwR1NPT1FoMGVZblgwblFmc212MEVyV3RVTDZobHRKTmc?oc=5",
           "source": "CCTV节目官网",
@@ -677,12 +704,12 @@
           "image": ""
         },
         {
-          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经_金融信息服务商",
+          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdnVvaExCWGxDT0FTOFkzLUYzWXExekV2NnpOWk5MQ3RYaEEwcVhKWTlpSFpkSlpKUWdTYl9VakJkT0FMQjYzb0g2aTNrTV9FVW1nQmE0LU1ERllrdTZWZUNYdHI1VzRkUzU2ajBYcw?oc=5",
-          "source": "新浪财经_金融信息服务商",
+          "source": "新浪财经",
           "published_at": "2026-07-17T16:20:41+08:00",
           "type": "直播",
-          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经_金融信息服务商",
+          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经",
           "image": ""
         },
         {
