@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T10:29:36.606862+08:00",
+  "generated_at": "2026-12-21T17:33:24.430857+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月21日 10:29",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月21日 17:33",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 119 条、直播 18 条、观点 1 条、论坛 30 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 128 条、直播 18 条、观点 1 条、论坛 28 条，已按企业家阅读场景分组。",
+    "36Kr：爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
     "虎嗅网：海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 - 虎嗅网",
     "36kr：24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 - 36kr",
     "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr",
-    "虎嗅网：豆包手机系统级智能体服务突然下线，涉及努比亚M153和NaviX Ultra两款机型 - 虎嗅网",
-    "36Kr：15位大厂天才集体跨界入局机器人赛道 前沿科技创业新势力崛起 - 36Kr"
+    "虎嗅网：豆包手机系统级智能体服务突然下线，涉及努比亚M153和NaviX Ultra两款机型 - 虎嗅网"
   ],
   "sections": [
     {
@@ -51,15 +51,6 @@
           "published_at": "2026-07-20T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026世界人工智能大会闭幕式论坛 21财经",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX19DcHJPT1BfbkRqTHIzU2dfcEFVV1RpZFFPSWJaZFhhT1FVWV82dTNRM1lOWGlNcEdYSHBURVN3TVExOVNHd1N4eFFBTV83RmF5RFQzZFZURjA?oc=5",
-          "source": "上观新闻",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 上观新闻",
           "image": ""
         },
         {
@@ -123,6 +114,15 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
+          "image": ""
+        },
+        {
+          "title": "三地四馆、规模创纪录，WAIC 2026今日开幕 - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wSE95eVVKV2IxbHd4amRvSV9zVE4tVjFLTEw2VXV1MWY0eDBucVkyZVVZNkQ5MHJ0OTI2djlpQVQzSzFhWEgxZWFrSFZ0allkeFFDLVR3LUZacGdPVmJHZ3VyRTJKZw?oc=5",
+          "source": "观察者网",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "三地四馆、规模创纪录，WAIC 2026今日开幕 观察者网",
           "image": ""
         }
       ]
@@ -264,6 +264,15 @@
       "en": "Media updates and industry announcements",
       "items": [
         {
+          "title": "爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wMWNvaXZRWGt0eVpSZEprU1B5b29zd2pIYm9KdHVEbGp1bGphSW4wd1Z4Y1ZtZk40aTVFZnhUTEsydk1wS0JWZ3ZvMFdUT1ZS?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-20T19:19:00+08:00",
+          "type": "媒体",
+          "summary": "爆火一整年的智能体，现在闯到哪一关了？ 36Kr",
+          "image": ""
+        },
+        {
           "title": "海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 - 虎嗅网",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oVDZmZ3NQbGY0dmpkVUZ5ZlRTOWZYTWhGOXhRckZ3WVFpbkNmTUxPM1pETmNZOUlKaTRzYWRYZnBGMndNLTRhanVvNVBoazFTUDR5QQ?oc=5",
           "source": "虎嗅网",
@@ -315,15 +324,6 @@
           "published_at": "2026-12-12T20:00:55+08:00",
           "type": "媒体",
           "summary": "世界AI大会香港：大家对AI带来的挑战都是懵懵的_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
-          "title": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1d0E5NTR4WHd5dURORFlrbUc3LV9aMnJPd1NxOXdCU1BCeDc4a2tieEVwNEc3c21CaWpoTmx3NXZ0RnZQNWN4M19LS0s4RnoyOGtwanM0OA?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-11T16:00:00+08:00",
-          "type": "媒体",
-          "summary": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想_哔哩哔哩 Bilibili",
           "image": ""
         },
         {
@@ -415,15 +415,6 @@
           "published_at": "2026-07-20T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026世界人工智能大会闭幕式论坛 21财经",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX19DcHJPT1BfbkRqTHIzU2dfcEFVV1RpZFFPSWJaZFhhT1FVWV82dTNRM1lOWGlNcEdYSHBURVN3TVExOVNHd1N4eFFBTV83RmF5RFQzZFZURjA?oc=5",
-          "source": "上观新闻",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 上观新闻",
           "image": ""
         },
         {
@@ -839,6 +830,16 @@
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
+      "source": "36Kr",
+      "title": "爆火一整年的智能体，现在闯到哪一关了？",
+      "point": "爆火一整年的智能体，现在闯到哪一关了？ 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wMWNvaXZRWGt0eVpSZEprU1B5b29zd2pIYm9KdHVEbGp1bGphSW4wd1Z4Y1ZtZk40aTVFZnhUTEsydk1wS0JWZ3ZvMFdUT1ZS?oc=5",
+      "published_at": "2026-12-20T19:19:00+08:00",
+      "type": "媒体"
+    },
+    {
+      "channel": "媒体快讯",
+      "en": "Media Signals",
       "source": "虎嗅网",
       "title": "海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速",
       "point": "海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 虎嗅网",
@@ -854,16 +855,6 @@
       "point": "24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 36kr",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVG5UbmNRbm1sZzYzSEFLOHRFajB2ODFyd1Y3MEF1S1FhZFEwcEV0UjlidXA4NEpRcTlDMTgtVGhFeVBwTWFEOXI1M3Y1QUtC?oc=5",
       "published_at": "2026-12-16T18:39:00+08:00",
-      "type": "媒体"
-    },
-    {
-      "channel": "媒体快讯",
-      "en": "Media Signals",
-      "source": "36Kr",
-      "title": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」",
-      "point": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKclZvZmVOUXpZUi14V3E4NFlQVnBNUUF6aE44OFE1QloyT2dsdTdxcG9KdWk0M01EYnh2REdDMFJYQmEwTldwNnBsa3QxZw?oc=5",
-      "published_at": "2026-12-15T02:13:00+08:00",
       "type": "媒体"
     },
     {
