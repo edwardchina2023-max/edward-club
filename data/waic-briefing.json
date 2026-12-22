@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T09:59:58.515594+08:00",
+  "generated_at": "2026-12-22T16:44:25.134879+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月22日 09:59",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月22日 16:44",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 127 条、直播 18 条、观点 1 条、论坛 31 条，已按企业家阅读场景分组。",
-    "虎嗅网：苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速 - 虎嗅网",
+    "本轮抓取到 媒体 128 条、直播 17 条、观点 1 条、论坛 30 条，已按企业家阅读场景分组。",
     "36Kr：爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
     "虎嗅网：海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 - 虎嗅网",
     "36kr：24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 - 36kr",
-    "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr"
+    "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr",
+    "新浪财经_金融信息服务商：世界人工智能大会剧透：智算、具身两大赛道各汇聚超200家企业 - 新浪财经_金融信息服务商"
   ],
   "sections": [
     {
@@ -51,15 +51,6 @@
           "published_at": "2026-07-20T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026世界人工智能大会闭幕式论坛 21财经",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX19DcHJPT1BfbkRqTHIzU2dfcEFVV1RpZFFPSWJaZFhhT1FVWV82dTNRM1lOWGlNcEdYSHBURVN3TVExOVNHd1N4eFFBTV83RmF5RFQzZFZURjA?oc=5",
-          "source": "上观新闻",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 上观新闻",
           "image": ""
         },
         {
@@ -124,6 +115,15 @@
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
           "image": ""
+        },
+        {
+          "title": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 - 新华网上海频道",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SHh2RXdmOGZLTERpNlo3VzB2dkdMdlUyYXJ6V0xSWmI1ckdNTjFNcEJvdDRsMTZ1S2pHRWJvTjlUNlE3RnFWSHM1UXVLaE01MUlxbGFJbFpydGpDSTZFdTB3VGpTYkVNaXVpcjhRWlFYR09G?oc=5",
+          "source": "新华网上海频道",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 新华网上海频道",
+          "image": ""
         }
       ]
     },
@@ -166,15 +166,6 @@
           "published_at": "2026-07-18T15:00:00+08:00",
           "type": "直播",
           "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 品玩",
-          "image": ""
-        },
-        {
-          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdnVvaExCWGxDT0FTOFkzLUYzWXExekV2NnpOWk5MQ3RYaEEwcVhKWTlpSFpkSlpKUWdTYl9VakJkT0FMQjYzb0g2aTNrTV9FVW1nQmE0LU1ERllrdTZWZUNYdHI1VzRkUzU2ajBYcw?oc=5",
-          "source": "新浪财经",
-          "published_at": "2026-07-17T16:20:41+08:00",
-          "type": "直播",
-          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经",
           "image": ""
         },
         {
@@ -239,6 +230,15 @@
           "type": "直播",
           "summary": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 Sohu",
           "image": ""
+        },
+        {
+          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-06-28T15:00:00+08:00",
+          "type": "直播",
+          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
+          "image": ""
         }
       ]
     },
@@ -263,15 +263,6 @@
       "title": "媒体快讯与产业发布",
       "en": "Media updates and industry announcements",
       "items": [
-        {
-          "title": "苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WaExlcy02VWk0TnhtNjN5clVvWVBldmc3UEFpWEhDbjFJUjA2UmRhYnJSemJmZ0pzSENLS21ac29BZ2V0YkFrNXkwVzl0SnJJbHZTQQ?oc=5",
-          "source": "虎嗅网",
-          "published_at": "2026-12-22T07:27:37+08:00",
-          "type": "媒体",
-          "summary": "苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速 虎嗅网",
-          "image": ""
-        },
         {
           "title": "爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wMWNvaXZRWGt0eVpSZEprU1B5b29zd2pIYm9KdHVEbGp1bGphSW4wd1Z4Y1ZtZk40aTVFZnhUTEsydk1wS0JWZ3ZvMFdUT1ZS?oc=5",
@@ -309,12 +300,21 @@
           "image": ""
         },
         {
-          "title": "15位大厂天才集体跨界入局机器人赛道 前沿科技创业新势力崛起 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wd2xVSGl2RVhBdUVqTjJTbE5jNlF0QTBCenIzWWd5YjFJYkJoNjUxdlNGSUk0c29OdjZuOXBOdUVSbDE1WEJFUFZ3Uy1ZR29yTzJR?oc=5",
-          "source": "36Kr",
-          "published_at": "2026-12-14T19:08:00+08:00",
+          "title": "世界人工智能大会剧透：智算、具身两大赛道各汇聚超200家企业 - 新浪财经_金融信息服务商",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaUJ4NnFtVzE0cW5oYjV2LUVJRmFFdlM1dERZVUY2Q1RuVHZzd1piLWs2V0J6YXhUbmdNRTlOamtoZ1p5NDhqZTVNVlB0Unl5UmUtUmpYS0VGd2JXTEMzMkswLVU0WndSejJUS0RKSnJOdVQ0RXAwUFpCeWRMREctdG14U0tQcXc?oc=5",
+          "source": "新浪财经_金融信息服务商",
+          "published_at": "2026-12-10T12:24:51+08:00",
           "type": "媒体",
-          "summary": "15位大厂天才集体跨界入局机器人赛道 前沿科技创业新势力崛起 36Kr",
+          "summary": "世界人工智能大会剧透：智算、具身两大赛道各汇聚超200家企业 新浪财经_金融信息服务商",
+          "image": ""
+        },
+        {
+          "title": "具身智能大脑赛道混战！9家头部企业跑出4条技术路线，类脑架构崭露头角 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWSWk2RGdsUFB3RldjeHF0VTRicy1WSExpckU0V3ZyTGJjcFJ2YWktVHZwbERXcjA2VzRXaFdiNldobk45N0lIM2tQMm9JV0ZUODRv?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-11-03T16:00:00+08:00",
+          "type": "媒体",
+          "summary": "具身智能大脑赛道混战！9家头部企业跑出4条技术路线，类脑架构崭露头角 36Kr",
           "image": ""
         },
         {
@@ -415,15 +415,6 @@
           "published_at": "2026-07-20T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026世界人工智能大会闭幕式论坛 21财经",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX19DcHJPT1BfbkRqTHIzU2dfcEFVV1RpZFFPSWJaZFhhT1FVWV82dTNRM1lOWGlNcEdYSHBURVN3TVExOVNHd1N4eFFBTV83RmF5RFQzZFZURjA?oc=5",
-          "source": "上观新闻",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 上观新闻",
           "image": ""
         },
         {
@@ -544,6 +535,15 @@
           "image": ""
         },
         {
+          "title": "WAIC 2026世界人工智能大会：前沿AI与智能体安全论坛 - 21财经",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ubFhwMnFBRFZ1ckVxN0hENTNQQVdNMVNDRmkyS2ZEd2RXZTZmeXhkZXkySG1rVk9BQjBLR25FWjRtNERoWEk0aU1Hdnl3d2hDd2U0?oc=5",
+          "source": "21财经",
+          "published_at": "2026-07-16T18:05:49+08:00",
+          "type": "论坛",
+          "summary": "WAIC 2026世界人工智能大会：前沿AI与智能体安全论坛 21财经",
+          "image": ""
+        },
+        {
           "title": "WAIC直击丨2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - ThePaper.cn",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ra09WRlN3b3Z4ODdlTEgyOHFlZXRWZXYtQnBDNGlMUU5vUmpjUXdrU3VrWmh5d1RfZnVKTXRIc2RXVm45RDlmTVREZFdGS1NIdlNOZkFKUHBNbVFGRGVMOQ?oc=5",
           "source": "ThePaper.cn",
@@ -604,15 +604,6 @@
           "published_at": "2022-09-01T15:00:00+08:00",
           "type": "论坛",
           "summary": "高通总裁兼CEO安蒙（Cristiano Amon）开幕式主题演讲_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
-          "title": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZXZxZDZycElld3ZPdjBZTDh3Wk1lTmVjVV9xOWhxNzV6V3dLQVNoRDhTVzNBX3NkN1RsaDVFeExOcWNZelZ6QmQzbUJfSzBVaDU0Wl96ZmxtQQ?oc=5",
-          "source": "上观新闻",
-          "published_at": "2020-06-09T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 上观新闻",
           "image": ""
         }
       ]
@@ -710,15 +701,6 @@
           "published_at": "2026-07-18T15:00:00+08:00",
           "type": "直播",
           "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 品玩",
-          "image": ""
-        },
-        {
-          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdnVvaExCWGxDT0FTOFkzLUYzWXExekV2NnpOWk5MQ3RYaEEwcVhKWTlpSFpkSlpKUWdTYl9VakJkT0FMQjYzb0g2aTNrTV9FVW1nQmE0LU1ERllrdTZWZUNYdHI1VzRkUzU2ajBYcw?oc=5",
-          "source": "新浪财经",
-          "published_at": "2026-07-17T16:20:41+08:00",
-          "type": "直播",
-          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经",
           "image": ""
         },
         {
@@ -866,16 +848,6 @@
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "虎嗅网",
-      "title": "苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速",
-      "point": "苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WaExlcy02VWk0TnhtNjN5clVvWVBldmc3UEFpWEhDbjFJUjA2UmRhYnJSemJmZ0pzSENLS21ac29BZ2V0YkFrNXkwVzl0SnJJbHZTQQ?oc=5",
-      "published_at": "2026-12-22T07:27:37+08:00",
-      "type": "媒体"
-    },
-    {
-      "channel": "媒体快讯",
-      "en": "Media Signals",
       "source": "36Kr",
       "title": "爆火一整年的智能体，现在闯到哪一关了？",
       "point": "爆火一整年的智能体，现在闯到哪一关了？ 36Kr",
@@ -891,6 +863,16 @@
       "point": "海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oVDZmZ3NQbGY0dmpkVUZ5ZlRTOWZYTWhGOXhRckZ3WVFpbkNmTUxPM1pETmNZOUlKaTRzYWRYZnBGMndNLTRhanVvNVBoazFTUDR5QQ?oc=5",
       "published_at": "2026-12-17T21:13:07+08:00",
+      "type": "媒体"
+    },
+    {
+      "channel": "媒体快讯",
+      "en": "Media Signals",
+      "source": "36kr",
+      "title": "24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪",
+      "point": "24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 36kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVG5UbmNRbm1sZzYzSEFLOHRFajB2ODFyd1Y3MEF1S1FhZFEwcEV0UjlidXA4NEpRcTlDMTgtVGhFeVBwTWFEOXI1M3Y1QUtC?oc=5",
+      "published_at": "2026-12-16T18:39:00+08:00",
       "type": "媒体"
     },
     {
