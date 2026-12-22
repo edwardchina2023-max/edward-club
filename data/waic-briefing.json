@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T00:32:56.585425+08:00",
+  "generated_at": "2026-12-23T05:50:26.556244+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月23日 00:32",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月23日 05:50",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 128 条、直播 18 条、观点 1 条、论坛 30 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 125 条、直播 18 条、观点 1 条、论坛 31 条，已按企业家阅读场景分组。",
     "虎嗅网：具身智能融资由热转冷，业内预计2027年进入洗牌年 - 虎嗅网",
     "36Kr：热钱退去，具身智能回归商业现实 - 36Kr",
+    "Bilibili：突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！_哔哩哔哩 - Bilibili",
     "36Kr：爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
-    "虎嗅网：海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 - 虎嗅网",
-    "36Kr：具身智能大脑赛道混战！9家头部企业跑出4条技术路线，类脑架构崭露头角 - 36Kr"
+    "虎嗅网：海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 - 虎嗅网"
   ],
   "sections": [
     {
@@ -117,12 +117,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 - 新华网上海频道",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SHh2RXdmOGZLTERpNlo3VzB2dkdMdlUyYXJ6V0xSWmI1ckdNTjFNcEJvdDRsMTZ1S2pHRWJvTjlUNlE3RnFWSHM1UXVLaE01MUlxbGFJbFpydGpDSTZFdTB3VGpTYkVNaXVpcjhRWlFYR09G?oc=5",
-          "source": "新华网上海频道",
+          "title": "三地四馆、规模创纪录，WAIC 2026今日开幕 - 观察者网",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wSE95eVVKV2IxbHd4amRvSV9zVE4tVjFLTEw2VXV1MWY0eDBucVkyZVVZNkQ5MHJ0OTI2djlpQVQzSzFhWEgxZWFrSFZ0allkeFFDLVR3LUZacGdPVmJHZ3VyRTJKZw?oc=5",
+          "source": "观察者网",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
-          "summary": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 新华网上海频道",
+          "summary": "三地四馆、规模创纪录，WAIC 2026今日开幕 观察者网",
           "image": ""
         }
       ]
@@ -282,6 +282,15 @@
           "image": ""
         },
         {
+          "title": "突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kVnBrZllHWmJKU28xTFpnWjJkZkh2MUVnaDE3YVZvLTRXTUlCRXVGOXd3N2hUX0dqY1VuLW1iUk5XaHFRZTl1c2ZzWFE0WmxtajZQZGJlNA?oc=5",
+          "source": "Bilibili",
+          "published_at": "2026-12-21T23:11:09+08:00",
+          "type": "媒体",
+          "summary": "突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！_哔哩哔哩 Bilibili",
+          "image": ""
+        },
+        {
           "title": "爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wMWNvaXZRWGt0eVpSZEprU1B5b29zd2pIYm9KdHVEbGp1bGphSW4wd1Z4Y1ZtZk40aTVFZnhUTEsydk1wS0JWZ3ZvMFdUT1ZS?oc=5",
           "source": "36Kr",
@@ -360,15 +369,6 @@
           "published_at": "2026-07-23T15:00:00+08:00",
           "type": "媒体",
           "summary": "带着AI去前线！36氪逛透WAIC，带你看懂2026全行业AI最真实走向！ 36Kr",
-          "image": ""
-        },
-        {
-          "title": "SMG千人团队深度参与2026世界人工智能大会 - guan.media",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FU1BueTFZM2ZXT2xEemNWY29KMmNQWF9VUGRTczhCTXB4ZEJ0Znp2Q3NaY2VHMUlkRXdIcnVGTWdRRzZFV0lwcDBfSnZZcENwcTdZ?oc=5",
-          "source": "guan.media",
-          "published_at": "2026-07-22T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "SMG千人团队深度参与2026世界人工智能大会 guan.media",
           "image": ""
         }
       ]
@@ -613,6 +613,15 @@
           "published_at": "2022-09-01T15:00:00+08:00",
           "type": "论坛",
           "summary": "高通总裁兼CEO安蒙（Cristiano Amon）开幕式主题演讲_哔哩哔哩 Bilibili",
+          "image": ""
+        },
+        {
+          "title": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZXZxZDZycElld3ZPdjBZTDh3Wk1lTmVjVV9xOWhxNzV6V3dLQVNoRDhTVzNBX3NkN1RsaDVFeExOcWNZelZ6QmQzbUJfSzBVaDU0Wl96ZmxtQQ?oc=5",
+          "source": "上观新闻",
+          "published_at": "2020-06-09T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 上观新闻",
           "image": ""
         }
       ]
@@ -877,11 +886,11 @@
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "36Kr",
-      "title": "爆火一整年的智能体，现在闯到哪一关了？",
-      "point": "爆火一整年的智能体，现在闯到哪一关了？ 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wMWNvaXZRWGt0eVpSZEprU1B5b29zd2pIYm9KdHVEbGp1bGphSW4wd1Z4Y1ZtZk40aTVFZnhUTEsydk1wS0JWZ3ZvMFdUT1ZS?oc=5",
-      "published_at": "2026-12-20T19:19:00+08:00",
+      "source": "Bilibili",
+      "title": "突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！_哔哩哔哩",
+      "point": "突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！_哔哩哔哩 Bilibili",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kVnBrZllHWmJKU28xTFpnWjJkZkh2MUVnaDE3YVZvLTRXTUlCRXVGOXd3N2hUX0dqY1VuLW1iUk5XaHFRZTl1c2ZzWFE0WmxtajZQZGJlNA?oc=5",
+      "published_at": "2026-12-21T23:11:09+08:00",
       "type": "媒体"
     },
     {
