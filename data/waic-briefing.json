@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T03:43:07.667761+08:00",
+  "generated_at": "2026-12-22T09:59:58.515594+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月22日 03:43",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月22日 09:59",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 127 条、直播 18 条、观点 1 条、论坛 30 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 127 条、直播 18 条、观点 1 条、论坛 31 条，已按企业家阅读场景分组。",
+    "虎嗅网：苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速 - 虎嗅网",
     "36Kr：爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
     "虎嗅网：海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 - 虎嗅网",
     "36kr：24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 - 36kr",
-    "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr",
-    "虎嗅网：豆包手机系统级智能体服务突然下线，涉及努比亚M153和NaviX Ultra两款机型 - 虎嗅网"
+    "36Kr：集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 - 36Kr"
   ],
   "sections": [
     {
@@ -248,12 +248,12 @@
       "en": "Creator and KOL viewpoints",
       "items": [
         {
-          "title": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 - Sohu",
+          "title": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 - 搜狐网",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGNDdHhHVXhGQzg1LWxieEloV1NoQ0pZRVVwY1BOVVlqaEE2Tjg0anY2RWw2ZDV0SGhMem1FSmpQVXduYmw1QmRydFdxZzV5OU5UTmM2WUJoaFBoRXVPUEVlMFJ5MW5ueThiYTdNdk1nSTRwY1gwWlVTT1g4VlFmTm9VM1FvUmpMb2N1clZ5bTZ5Q0cyZm03UmgyUmJhU3Np?oc=5",
-          "source": "Sohu",
+          "source": "搜狐网",
           "published_at": "2026-07-19T15:00:00+08:00",
           "type": "观点",
-          "summary": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 Sohu",
+          "summary": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 搜狐网",
           "image": ""
         }
       ]
@@ -263,6 +263,15 @@
       "title": "媒体快讯与产业发布",
       "en": "Media updates and industry announcements",
       "items": [
+        {
+          "title": "苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WaExlcy02VWk0TnhtNjN5clVvWVBldmc3UEFpWEhDbjFJUjA2UmRhYnJSemJmZ0pzSENLS21ac29BZ2V0YkFrNXkwVzl0SnJJbHZTQQ?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2026-12-22T07:27:37+08:00",
+          "type": "媒体",
+          "summary": "苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速 虎嗅网",
+          "image": ""
+        },
         {
           "title": "爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wMWNvaXZRWGt0eVpSZEprU1B5b29zd2pIYm9KdHVEbGp1bGphSW4wd1Z4Y1ZtZk40aTVFZnhUTEsydk1wS0JWZ3ZvMFdUT1ZS?oc=5",
@@ -297,15 +306,6 @@
           "published_at": "2026-12-15T02:13:00+08:00",
           "type": "媒体",
           "summary": "集福、停车、当导游……一副眼镜，正在打开AI的「 生活副本 」 36Kr",
-          "image": ""
-        },
-        {
-          "title": "豆包手机系统级智能体服务突然下线，涉及努比亚M153和NaviX Ultra两款机型 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TSVdrSUhJdXRsY3hGNWl1bGlsYkNCQXNBLXp2VXFXTWtxeDE0XzRTTk1XNHQ3Ymc0eEFNOHBRaGFJMG5nUnNsSmh2ME5sQXVWTlJuQg?oc=5",
-          "source": "虎嗅网",
-          "published_at": "2026-12-14T19:39:30+08:00",
-          "type": "媒体",
-          "summary": "豆包手机系统级智能体服务突然下线，涉及努比亚M153和NaviX Ultra两款机型 虎嗅网",
           "image": ""
         },
         {
@@ -363,12 +363,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2025观察：AI从屏幕走向现实，Agent与具身智能加速落地 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GYlg5YVZTLUZhN1p5MzBwazZ4TGxoRExXSTlTUzJBUU5QYWdjMGZWR0VfWkhaQzNsRnRwU2habFJSUDhCcjAwN2JQUmlWRldEalFMZA?oc=5",
-          "source": "虎嗅网",
+          "title": "带着AI去前线！36氪逛透WAIC，带你看懂2026全行业AI最真实走向！ - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51X05nYUU1cnJDUzdYTDZQQkZ5ZWxSdzhsSTVuMGRVQndsMEQ1SERnTGRPRUk3T1VqZFBDc1RtMEZIU1dkRGEtS0V1cDVKdw?oc=5",
+          "source": "36Kr",
           "published_at": "2026-07-23T15:00:00+08:00",
           "type": "媒体",
-          "summary": "WAIC 2025观察：AI从屏幕走向现实，Agent与具身智能加速落地 虎嗅网",
+          "summary": "带着AI去前线！36氪逛透WAIC，带你看懂2026全行业AI最真实走向！ 36Kr",
           "image": ""
         }
       ]
@@ -604,6 +604,15 @@
           "published_at": "2022-09-01T15:00:00+08:00",
           "type": "论坛",
           "summary": "高通总裁兼CEO安蒙（Cristiano Amon）开幕式主题演讲_哔哩哔哩 Bilibili",
+          "image": ""
+        },
+        {
+          "title": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZXZxZDZycElld3ZPdjBZTDh3Wk1lTmVjVV9xOWhxNzV6V3dLQVNoRDhTVzNBX3NkN1RsaDVFeExOcWNZelZ6QmQzbUJfSzBVaDU0Wl96ZmxtQQ?oc=5",
+          "source": "上观新闻",
+          "published_at": "2020-06-09T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "倒计时30天，2020世界人工智能大会云端峰会7月9日至11日在沪举行 上观新闻",
           "image": ""
         }
       ]
@@ -857,6 +866,16 @@
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
+      "source": "虎嗅网",
+      "title": "苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速",
+      "point": "苹果、OpenAI等科技巨头密集加码AI智能体，端侧AI硬件与供应链布局提速 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WaExlcy02VWk0TnhtNjN5clVvWVBldmc3UEFpWEhDbjFJUjA2UmRhYnJSemJmZ0pzSENLS21ac29BZ2V0YkFrNXkwVzl0SnJJbHZTQQ?oc=5",
+      "published_at": "2026-12-22T07:27:37+08:00",
+      "type": "媒体"
+    },
+    {
+      "channel": "媒体快讯",
+      "en": "Media Signals",
       "source": "36Kr",
       "title": "爆火一整年的智能体，现在闯到哪一关了？",
       "point": "爆火一整年的智能体，现在闯到哪一关了？ 36Kr",
@@ -872,16 +891,6 @@
       "point": "海南自贸港封关运作近一年：新增企业增46.4%，琼港合作加速 虎嗅网",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oVDZmZ3NQbGY0dmpkVUZ5ZlRTOWZYTWhGOXhRckZ3WVFpbkNmTUxPM1pETmNZOUlKaTRzYWRYZnBGMndNLTRhanVvNVBoazFTUDR5QQ?oc=5",
       "published_at": "2026-12-17T21:13:07+08:00",
-      "type": "媒体"
-    },
-    {
-      "channel": "媒体快讯",
-      "en": "Media Signals",
-      "source": "36kr",
-      "title": "24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪",
-      "point": "24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次-36氪 36kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVG5UbmNRbm1sZzYzSEFLOHRFajB2ODFyd1Y3MEF1S1FhZFEwcEV0UjlidXA4NEpRcTlDMTgtVGhFeVBwTWFEOXI1M3Y1QUtC?oc=5",
-      "published_at": "2026-12-16T18:39:00+08:00",
       "type": "媒体"
     },
     {
@@ -917,9 +926,9 @@
     {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "Sohu",
+      "source": "搜狐网",
       "title": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会",
-      "point": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 Sohu",
+      "point": "“AI产业内容创作者的理想之城”，网络名人带1.8亿粉丝走进世界人工智能大会 搜狐网",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUGNDdHhHVXhGQzg1LWxieEloV1NoQ0pZRVVwY1BOVVlqaEE2Tjg0anY2RWw2ZDV0SGhMem1FSmpQVXduYmw1QmRydFdxZzV5OU5UTmM2WUJoaFBoRXVPUEVlMFJ5MW5ueThiYTdNdk1nSTRwY1gwWlVTT1g4VlFmTm9VM1FvUmpMb2N1clZ5bTZ5Q0cyZm03UmgyUmJhU3Np?oc=5",
       "published_at": "2026-07-19T15:00:00+08:00",
       "type": "观点"
