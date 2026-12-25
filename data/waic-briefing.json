@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25T16:46:13.315572+08:00",
+  "generated_at": "2026-12-26T00:21:53.236837+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月25日 16:46",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月26日 00:21",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 133 条、直播 19 条、观点 1 条、论坛 27 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 133 条、直播 19 条、观点 1 条、论坛 28 条，已按企业家阅读场景分组。",
+    "虎嗅网：AI治理从原则走向安排：中美有限共治成多边治理现实选择 - 虎嗅网",
     "虎嗅网：ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施 - 虎嗅网",
     "36Kr：一只「手」卖4万+，比机器人还贵的灵巧手，是具身智能的下一战场？ - 36Kr",
     "虎嗅网：具身智能融资由热转冷，业内预计2027年进入洗牌年 - 虎嗅网",
-    "36Kr：热钱退去，具身智能回归商业现实 - 36Kr",
-    "Bilibili：把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 - Bilibili"
+    "36Kr：热钱退去，具身智能回归商业现实 - 36Kr"
   ],
   "sections": [
     {
@@ -17,6 +17,15 @@
       "title": "论坛议题与大会现场",
       "en": "Forum agenda and conference signals",
       "items": [
+        {
+          "title": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛 - 21财经",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hdUFwdV80NURjaHZNQi0wdjgwcHhWbDRtN2Y3YTRCLVk2MDNGYU84V0k4VUNrRWs3NjdtY3lHRmRQRTJDejJ1TXFxNnE2Z1cy?oc=5",
+          "source": "21财经",
+          "published_at": "2026-12-20T01:07:53+08:00",
+          "type": "论坛",
+          "summary": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛 21财经",
+          "image": ""
+        },
         {
           "title": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 - 虎嗅网",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IaEVneklzTXhzcEFYVmNpUl8wNG5qUmE2MEpNNXZGbGlBOHRCSWJHZVhRMEd3NTdBbkVjYkhzellUUldIdEtmV2dscTJPRS1mcXc?oc=5",
@@ -114,15 +123,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
           "summary": "三地四馆、规模创纪录，WAIC 2026今日开幕 观察者网",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 - 新华网上海频道",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SHh2RXdmOGZLTERpNlo3VzB2dkdMdlUyYXJ6V0xSWmI1ckdNTjFNcEJvdDRsMTZ1S2pHRWJvTjlUNlE3RnFWSHM1UXVLaE01MUlxbGFJbFpydGpDSTZFdTB3VGpTYkVNaXVpcjhRWlFYR09G?oc=5",
-          "source": "新华网上海频道",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 新华网上海频道",
           "image": ""
         }
       ]
@@ -264,6 +264,15 @@
       "en": "Media updates and industry announcements",
       "items": [
         {
+          "title": "AI治理从原则走向安排：中美有限共治成多边治理现实选择 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EQnUwN1pTellBZXYwRkpnX0JwMUJHbUo3d0lXdjdfTFVFOEpIRVR1QzduSzhCbElzNlh5SzJPS2xycEhCbExlek9jVkJ0Z054M0h5Vw?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2026-12-25T17:44:30+08:00",
+          "type": "媒体",
+          "summary": "AI治理从原则走向安排：中美有限共治成多边治理现实选择 虎嗅网",
+          "image": ""
+        },
+        {
           "title": "ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施 - 虎嗅网",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IMjZiUE14amhNd3BReTY2NmpmSnNMWE1JYVM1aWVHSDVyQURIMWxCN3B5NGp4QVhFd2JMUm9wS2wzR3FPLUhrZ0ZqcGoxTjBNOTRfVA?oc=5",
           "source": "虎嗅网",
@@ -297,24 +306,6 @@
           "published_at": "2026-12-22T05:21:00+08:00",
           "type": "媒体",
           "summary": "热钱退去，具身智能回归商业现实 36Kr",
-          "image": ""
-        },
-        {
-          "title": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pcEozNEt5RTZEN1daaS1zNlIzWGpFSzhvcVpVMjJiNVZ4Qk9qZXNwbXhsdDNHX3E4NUZQZGxsM2FnTGh5WXBDbE9nNjhrVGRWODktbVVRYw?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-21T16:00:00+08:00",
-          "type": "媒体",
-          "summary": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
-          "title": "爆火一整年的智能体，现在闯到哪一关了？ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wMWNvaXZRWGt0eVpSZEprU1B5b29zd2pIYm9KdHVEbGp1bGphSW4wd1Z4Y1ZtZk40aTVFZnhUTEsydk1wS0JWZ3ZvMFdUT1ZS?oc=5",
-          "source": "36Kr",
-          "published_at": "2026-12-20T19:19:00+08:00",
-          "type": "媒体",
-          "summary": "爆火一整年的智能体，现在闯到哪一关了？ 36Kr",
           "image": ""
         },
         {
@@ -369,6 +360,15 @@
           "published_at": "2026-08-20T20:44:55+08:00",
           "type": "媒体",
           "summary": "WAIC前瞻:近30万AI人才上海如何成为创新强磁场|世界人工智能大会|看看新闻knews|商汤科技|上海市|大模型 新浪财经",
+          "image": ""
+        },
+        {
+          "title": "启明星 | 回顾一下！那些你在WAIC 2026意犹未尽的展览和演讲 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNLUVKcVZwSnhMdzF5c2pOQ2xadTFyaG9jeEhuQk9sbDdGT1VCcXg5M1FqekRaVktlRF9jMFdQZzZpZ19MSFdpMjVZMi1UWFhEMWRnOE12YUE2c1dQT09nOW50c2xPYk9Wcmp0Q3poRVBRUElidC1IVjZfTHdPYnVqdDBkdTFITnhFbUQ0YmhreVJoQXoySVE0alhQT21VWHZwTG9BckdLSWJuRWduRTZxYVEtZHFHczZZcXp2VDgxTDAxUjRsNnZCXzlPZ2NIUlNWZzljOU1ieFlTb2Y1TUdHSE1oNlpUd3lERnNfX3JvYnItc3BOSWdybzV5M1ZNNnM5SEEySHkzN2N4Q0RYR001OTJwSzczQmRBOFRPQ2tPalpENzA3elN5RXZ6cEZRRnFaT1ZsdGpKcWlES05VT3EtdG1PYUxSTG9uSG9BZ0gwa0d0d0lhMjNpcms1a2hFQQ?oc=5",
+          "source": "启明创投",
+          "published_at": "2026-07-29T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "启明星 | 回顾一下！那些你在WAIC 2026意犹未尽的展览和演讲 启明创投",
           "image": ""
         }
       ]
@@ -659,6 +659,15 @@
           "image": ""
         },
         {
+          "title": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛 - 21财经",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hdUFwdV80NURjaHZNQi0wdjgwcHhWbDRtN2Y3YTRCLVk2MDNGYU84V0k4VUNrRWs3NjdtY3lHRmRQRTJDejJ1TXFxNnE2Z1cy?oc=5",
+          "source": "21财经",
+          "published_at": "2026-12-20T01:07:53+08:00",
+          "type": "论坛",
+          "summary": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛 21财经",
+          "image": ""
+        },
+        {
           "title": "[新闻直播间]AI新青年 茹彬鑫：自研AI工业大模型 攻克质检难题 - CCTV节目官网",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wTmwzUnotWEczYVBfTUxIYVg5Wkd5YXZDSnl4aDB6OV9XSTdJSi1UcUFJTjhJX3BjYkNfd1p6SnBnT3lGcVM2ZkVHdDFnMEoyNjZ5SkZrdkZwSUJiV1MtdU9LT1hnYjFJZ2Uwb1N3XzJSeC1FT0E?oc=5",
           "source": "CCTV节目官网",
@@ -827,6 +836,16 @@
     {
       "channel": "官方 / 论坛",
       "en": "Official & Forum",
+      "source": "21财经",
+      "title": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛",
+      "point": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛 21财经",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hdUFwdV80NURjaHZNQi0wdjgwcHhWbDRtN2Y3YTRCLVk2MDNGYU84V0k4VUNrRWs3NjdtY3lHRmRQRTJDejJ1TXFxNnE2Z1cy?oc=5",
+      "published_at": "2026-12-20T01:07:53+08:00",
+      "type": "论坛"
+    },
+    {
+      "channel": "官方 / 论坛",
+      "en": "Official & Forum",
       "source": "虎嗅网",
       "title": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现",
       "point": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 虎嗅网",
@@ -845,14 +864,14 @@
       "type": "论坛"
     },
     {
-      "channel": "官方 / 论坛",
-      "en": "Official & Forum",
-      "source": "中国日报网",
-      "title": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行",
-      "point": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行 中国日报网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pVVRGMG1Od3lLZHpScUJ2cVdtUmk2S2ptMVhZWERqSEIzUUZqXzRTM1NwUGFpNFZ4blU4WnVocnBQNkE1Um9GcHNERlVsR01HTXIzbFRIRFN6VHFQRXlJaHpyU2k0dWJtamxWRUN4Rnd2TVdJdVNOYUVETW0?oc=5",
-      "published_at": "2026-07-21T15:00:00+08:00",
-      "type": "论坛"
+      "channel": "媒体快讯",
+      "en": "Media Signals",
+      "source": "虎嗅网",
+      "title": "AI治理从原则走向安排：中美有限共治成多边治理现实选择",
+      "point": "AI治理从原则走向安排：中美有限共治成多边治理现实选择 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EQnUwN1pTellBZXYwRkpnX0JwMUJHbUo3d0lXdjdfTFVFOEpIRVR1QzduSzhCbElzNlh5SzJPS2xycEhCbExlek9jVkJ0Z054M0h5Vw?oc=5",
+      "published_at": "2026-12-25T17:44:30+08:00",
+      "type": "媒体"
     },
     {
       "channel": "媒体快讯",
@@ -872,16 +891,6 @@
       "point": "一只「手」卖4万+，比机器人还贵的灵巧手，是具身智能的下一战场？ 36Kr",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UbmZzQkVITk9xYWVKQXRVWVVTYjMxZXQxTzFObkJQQkFrUGljekRBRGxwcm1saDd4Z3lnZmE0blp3S1ItLVZvcGRWR1N3QQ?oc=5",
       "published_at": "2026-12-23T01:25:00+08:00",
-      "type": "媒体"
-    },
-    {
-      "channel": "媒体快讯",
-      "en": "Media Signals",
-      "source": "虎嗅网",
-      "title": "具身智能融资由热转冷，业内预计2027年进入洗牌年",
-      "point": "具身智能融资由热转冷，业内预计2027年进入洗牌年 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fSzhwYlkxNHBPd1I5OGhoWHM2bXlRQ2ljZmRwZzUxTHlLSjh3ZzZHUjl4UjRtc1NaQlhZdWVPLWpwbWwyZmcyMmdMN1pSMkdvbVJoSA?oc=5",
-      "published_at": "2026-12-22T16:05:40+08:00",
       "type": "媒体"
     },
     {
@@ -937,12 +946,12 @@
     {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "CCTV节目官网",
-      "title": "[新闻直播间]AI新青年 茹彬鑫：自研AI工业大模型 攻克质检难题",
-      "point": "[新闻直播间]AI新青年 茹彬鑫：自研AI工业大模型 攻克质检难题 CCTV节目官网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wTmwzUnotWEczYVBfTUxIYVg5Wkd5YXZDSnl4aDB6OV9XSTdJSi1UcUFJTjhJX3BjYkNfd1p6SnBnT3lGcVM2ZkVHdDFnMEoyNjZ5SkZrdkZwSUJiV1MtdU9LT1hnYjFJZ2Uwb1N3XzJSeC1FT0E?oc=5",
-      "published_at": "2026-07-20T15:00:00+08:00",
-      "type": "直播"
+      "source": "21财经",
+      "title": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛",
+      "point": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛 21财经",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hdUFwdV80NURjaHZNQi0wdjgwcHhWbDRtN2Y3YTRCLVk2MDNGYU84V0k4VUNrRWs3NjdtY3lHRmRQRTJDejJ1TXFxNnE2Z1cy?oc=5",
+      "published_at": "2026-12-20T01:07:53+08:00",
+      "type": "论坛"
     }
   ],
   "sources": [
