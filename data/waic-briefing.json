@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T17:32:04.032322+08:00",
+  "generated_at": "2026-12-29T04:40:43.243815+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月28日 17:32",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月29日 04:40",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
     "本轮抓取到 媒体 136 条、直播 17 条、论坛 26 条，已按企业家阅读场景分组。",
-    "虎嗅网：AI治理从原则走向安排：中美有限共治成多边治理现实选择 - 虎嗅网",
-    "虎嗅网：梁文锋闭门交流实录引发讨论：DeepSeek的克制与字节AI组织调整的追赶难题 - 虎嗅网",
-    "虎嗅网：ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施 - 虎嗅网",
-    "Bilibili：《我身上有一个可被随意战胜的夏天》_哔哩哔哩 - Bilibili",
-    "36Kr：一只「手」卖4万+，比机器人还贵的灵巧手，是具身智能的下一战场？ - 36Kr"
+    "虎嗅网：我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网",
+    "虎嗅网：AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 - 虎嗅网",
+    "虎嗅网：2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗 - 虎嗅网",
+    "36Kr：2026十大科技产品榜单：AI为王，落地为证 - 36Kr",
+    "虎嗅网：AI治理从原则走向安排：中美有限共治成多边治理现实选择 - 虎嗅网"
   ],
   "sections": [
     {
@@ -223,12 +223,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
+          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36氪",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
-          "source": "36Kr",
+          "source": "36氪",
           "published_at": "2026-06-28T15:00:00+08:00",
           "type": "直播",
-          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
+          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36氪",
           "image": ""
         },
         {
@@ -281,6 +281,42 @@
       "title": "媒体快讯与产业发布",
       "en": "Media updates and industry announcements",
       "items": [
+        {
+          "title": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4waHVRMEQ1X2YzNlVUZFUwRGNHWm1TNUJXNEo1em5OS3FlWVVLQXl5SEFYS3NPeUFMYTk2bjM3aVhmbmx3UVJqcDQ3dEx2SzBjNFJTNw?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2026-12-28T20:56:38+08:00",
+          "type": "媒体",
+          "summary": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 虎嗅网",
+          "image": ""
+        },
+        {
+          "title": "AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44X2lGZW1tTjRRUmhsYmg2N0h3YUUxNFVSTXJPbGk4ZUk5OTA3WUc3ZzRGaWFsVUg0ajJpZ0Nna0w5U0JZdHlnT2VSTWFIMmd1a1l5clpGTkpmXzZf?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2026-12-28T20:24:49+08:00",
+          "type": "媒体",
+          "summary": "AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 虎嗅网",
+          "image": ""
+        },
+        {
+          "title": "2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzT3Bhb25wRXBnM2tUT2lXbG5mQnk0VU5mbkdkWU1oY2YzaDhWZXRpMGJwNjJoZ29qTnFINXFfWG03a09NQWRybC1lZjVIMm1RZGFhTFE1UGJycFZ2?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2026-12-28T18:19:02+08:00",
+          "type": "媒体",
+          "summary": "2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗 虎嗅网",
+          "image": ""
+        },
+        {
+          "title": "2026十大科技产品榜单：AI为王，落地为证 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZNVhYZzhkYTlfUlBIRHdZU0JHWTE3d25oQzN5M0pDNVdmaEtSTEZmek13MkJsUWF0cFZISkVxeTV6UlNoUHBrTkhHU01tSWtE?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-28T02:53:00+08:00",
+          "type": "媒体",
+          "summary": "2026十大科技产品榜单：AI为王，落地为证 36Kr",
+          "image": ""
+        },
         {
           "title": "AI治理从原则走向安排：中美有限共治成多边治理现实选择 - 虎嗅网",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EQnUwN1pTellBZXYwRkpnX0JwMUJHbUo3d0lXdjdfTFVFOEpIRVR1QzduSzhCbElzNlh5SzJPS2xycEhCbExlek9jVkJ0Z054M0h5Vw?oc=5",
@@ -345,48 +381,12 @@
           "image": ""
         },
         {
-          "title": "突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kVnBrZllHWmJKU28xTFpnWjJkZkh2MUVnaDE3YVZvLTRXTUlCRXVGOXd3N2hUX0dqY1VuLW1iUk5XaHFRZTl1c2ZzWFE0WmxtajZQZGJlNA?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-21T23:11:09+08:00",
-          "type": "媒体",
-          "summary": "突发：OpenAI 推出 Voyager 计划并介绍 GPT-Ada 模型！_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
           "title": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 - Bilibili",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pcEozNEt5RTZEN1daaS1zNlIzWGpFSzhvcVpVMjJiNVZ4Qk9qZXNwbXhsdDNHX3E4NUZQZGxsM2FnTGh5WXBDbE9nNjhrVGRWODktbVVRYw?oc=5",
           "source": "Bilibili",
           "published_at": "2026-12-21T16:00:00+08:00",
           "type": "媒体",
           "summary": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会观感与思考 - 华人头条",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXVzcVlqeDNmMHJzc0pmajdBSHhPb3I1OU0tTTg5S212dUZBOHAzNmJaY3V2RW9aa1NpelUwY2ZQYmt5WUhET2t3M285TWoxYnhsbW1sV3JLXzFINVNoTGpTdzh0MDlGZXU3R0dPSVYwbUQ3cV94eDFpRkFzLS1OQ3pRbEd5X1gt?oc=5",
-          "source": "华人头条",
-          "published_at": "2026-12-14T18:45:03+08:00",
-          "type": "媒体",
-          "summary": "2026世界人工智能大会观感与思考 华人头条",
-          "image": ""
-        },
-        {
-          "title": "世界人工智能大会剧透：智算、具身两大赛道各汇聚超200家企业 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaUJ4NnFtVzE0cW5oYjV2LUVJRmFFdlM1dERZVUY2Q1RuVHZzd1piLWs2V0J6YXhUbmdNRTlOamtoZ1p5NDhqZTVNVlB0Unl5UmUtUmpYS0VGd2JXTEMzMkswLVU0WndSejJUS0RKSnJOdVQ0RXAwUFpCeWRMREctdG14U0tQcXc?oc=5",
-          "source": "新浪财经",
-          "published_at": "2026-11-19T03:02:54+08:00",
-          "type": "媒体",
-          "summary": "世界人工智能大会剧透：智算、具身两大赛道各汇聚超200家企业 新浪财经",
-          "image": ""
-        },
-        {
-          "title": "“新”动了！智能经济新形态，到底新在哪？-飞象网 - cctime.com",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42NzJKRkpUZ05lMzNLc1hyTy1Nd19LQjJYVGNxc1VrVFk0MGM0eHNLTDJQTi1NaXJDVTZsZlNVSVVIUVBnYWRka1B4R2o?oc=5",
-          "source": "cctime.com",
-          "published_at": "2026-11-07T16:00:00+08:00",
-          "type": "媒体",
-          "summary": "“新”动了！智能经济新形态，到底新在哪？-飞象网 cctime.com",
           "image": ""
         }
       ]
@@ -758,12 +758,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
+          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36氪",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
-          "source": "36Kr",
+          "source": "36氪",
           "published_at": "2026-06-28T15:00:00+08:00",
           "type": "直播",
-          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
+          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36氪",
           "image": ""
         },
         {
@@ -858,30 +858,30 @@
       "channel": "媒体快讯",
       "en": "Media Signals",
       "source": "虎嗅网",
-      "title": "AI治理从原则走向安排：中美有限共治成多边治理现实选择",
-      "point": "AI治理从原则走向安排：中美有限共治成多边治理现实选择 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EQnUwN1pTellBZXYwRkpnX0JwMUJHbUo3d0lXdjdfTFVFOEpIRVR1QzduSzhCbElzNlh5SzJPS2xycEhCbExlek9jVkJ0Z054M0h5Vw?oc=5",
-      "published_at": "2026-12-25T17:44:30+08:00",
+      "title": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争",
+      "point": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4waHVRMEQ1X2YzNlVUZFUwRGNHWm1TNUJXNEo1em5OS3FlWVVLQXl5SEFYS3NPeUFMYTk2bjM3aVhmbmx3UVJqcDQ3dEx2SzBjNFJTNw?oc=5",
+      "published_at": "2026-12-28T20:56:38+08:00",
       "type": "媒体"
     },
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
       "source": "虎嗅网",
-      "title": "梁文锋闭门交流实录引发讨论：DeepSeek的克制与字节AI组织调整的追赶难题",
-      "point": "梁文锋闭门交流实录引发讨论：DeepSeek的克制与字节AI组织调整的追赶难题 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jVnV5aGNEWmF6ZU9nUTZOWG9kSFZveGYzem9uMnVFb3VaSldmVF9rZldRU042d3c4d3JuQzdrY2hhRGRLaG55YXYwdmZKY2ZUVTQ0Xw?oc=5",
-      "published_at": "2026-12-25T17:37:12+08:00",
+      "title": "AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中",
+      "point": "AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44X2lGZW1tTjRRUmhsYmg2N0h3YUUxNFVSTXJPbGk4ZUk5OTA3WUc3ZzRGaWFsVUg0ajJpZ0Nna0w5U0JZdHlnT2VSTWFIMmd1a1l5clpGTkpmXzZf?oc=5",
+      "published_at": "2026-12-28T20:24:49+08:00",
       "type": "媒体"
     },
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
       "source": "虎嗅网",
-      "title": "ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施",
-      "point": "ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IMjZiUE14amhNd3BReTY2NmpmSnNMWE1JYVM1aWVHSDVyQURIMWxCN3B5NGp4QVhFd2JMUm9wS2wzR3FPLUhrZ0ZqcGoxTjBNOTRfVA?oc=5",
-      "published_at": "2026-12-25T14:08:01+08:00",
+      "title": "2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗",
+      "point": "2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzT3Bhb25wRXBnM2tUT2lXbG5mQnk0VU5mbkdkWU1oY2YzaDhWZXRpMGJwNjJoZ29qTnFINXFfWG03a09NQWRybC1lZjVIMm1RZGFhTFE1UGJycFZ2?oc=5",
+      "published_at": "2026-12-28T18:19:02+08:00",
       "type": "媒体"
     },
     {
