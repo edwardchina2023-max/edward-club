@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T04:40:43.243815+08:00",
+  "generated_at": "2026-12-29T11:31:47.715775+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月29日 04:40",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月29日 11:31",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 136 条、直播 17 条、论坛 26 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 134 条、直播 18 条、论坛 26 条，已按企业家阅读场景分组。",
     "虎嗅网：我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网",
     "虎嗅网：AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 - 虎嗅网",
     "虎嗅网：2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗 - 虎嗅网",
-    "36Kr：2026十大科技产品榜单：AI为王，落地为证 - 36Kr",
-    "虎嗅网：AI治理从原则走向安排：中美有限共治成多边治理现实选择 - 虎嗅网"
+    "36Kr：AI短剧的2026：人被AI放大，又被AI抛弃 - 36Kr",
+    "36Kr：2026十大科技产品榜单：AI为王，落地为证 - 36Kr"
   ],
   "sections": [
     {
@@ -81,12 +81,12 @@
           "image": ""
         },
         {
-          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 上观",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNF9ET1pWMG9hNXg1eFdhMGNra0NyQ3BnMDl6ZFdNWXdXaGstaUlneGMxRF8yYk8yZ29DWHpHem1ldGo1Zll5VHlHTlZNcFNHd1lrTEpkZlBOSmFH?oc=5",
-          "source": "上观",
+          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 东方财富",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51SHdoYnZ6N3lpMGpzSmFkbHlkUlF6MkhTay1jUEl1bTdvMk1rNkVqSzVOV0FGNDRtRlZGQkl4bXpwS3BUbXRKUUVUOWhHZUtnbDRrODRTeFZWbXVXMGpjQw?oc=5",
+          "source": "东方财富",
           "published_at": "2026-07-19T15:00:00+08:00",
           "type": "论坛",
-          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 上观",
+          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 东方财富",
           "image": ""
         },
         {
@@ -196,12 +196,21 @@
           "image": ""
         },
         {
-          "title": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42enQ4azlGcWNrYk5FWkpVU1AwMzdyTFNXTGF3TUpmemdpU1BfdWY5Ni04UWVtRWlxY29WSjNrc0J2YXRYYkg1N3ZYRi1mUDlfR0tGSEw5QjQ5eVUz?oc=5",
+          "title": "【直播】2026世界人工智能大会专属光影展演来了 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NcDc0Y01Pd1c5X0R4QkVZVUhBcTBmQUVacURnZ3hmWVNKTVFiSGJvbjdxZXdVWHo0VHJRdkwyelhJdk5kdVFzSG5iUHUyOEZHaDEwUXJGNU93QQ?oc=5",
           "source": "上观新闻",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "【直播】2026世界人工智能大会专属光影展演来了 上观新闻",
+          "image": ""
+        },
+        {
+          "title": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42enQ4azlGcWNrYk5FWkpVU1AwMzdyTFNXTGF3TUpmemdpU1BfdWY5Ni04UWVtRWlxY29WSjNrc0J2YXRYYkg1N3ZYRi1mUDlfR0tGSEw5QjQ5eVUz?oc=5",
+          "source": "上观",
           "published_at": "2026-07-16T15:00:00+08:00",
           "type": "直播",
-          "summary": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 上观新闻",
+          "summary": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 上观",
           "image": ""
         },
         {
@@ -223,21 +232,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36氪",
+          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
-          "source": "36氪",
-          "published_at": "2026-06-28T15:00:00+08:00",
-          "type": "直播",
-          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36氪",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会（WAIC 2026）× 36氪「氪话未来直播间」：携AI奔赴前线 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2M1d5eHpGYklHQ3Z1Z0s0Q0pUT1JYOTg4eE5FZVhZTzIwUWJUYWNwaHNWaGVUNlZuaDNZLTB3Vk5HcGxDbDM0RERRREVWS3BQZTlZ?oc=5",
           "source": "36Kr",
           "published_at": "2026-06-28T15:00:00+08:00",
           "type": "直播",
-          "summary": "2026世界人工智能大会（WAIC 2026）× 36氪「氪话未来直播间」：携AI奔赴前线 36Kr",
+          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
           "image": ""
         }
       ]
@@ -306,6 +306,15 @@
           "published_at": "2026-12-28T18:19:02+08:00",
           "type": "媒体",
           "summary": "2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗 虎嗅网",
+          "image": ""
+        },
+        {
+          "title": "AI短剧的2026：人被AI放大，又被AI抛弃 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LdnJQNy11MHNEMHRsc19nMEdRbHdTVFZXMzNIclVOOGNoaG9Uck5qbGNadDhMX080LTNtS3k4Z19zS3lVLUdQcldqQXlYbXZz?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-28T16:00:00+08:00",
+          "type": "媒体",
+          "summary": "AI短剧的2026：人被AI放大，又被AI抛弃 36Kr",
           "image": ""
         },
         {
@@ -378,15 +387,6 @@
           "published_at": "2026-12-22T05:21:00+08:00",
           "type": "媒体",
           "summary": "热钱退去，具身智能回归商业现实 36Kr",
-          "image": ""
-        },
-        {
-          "title": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pcEozNEt5RTZEN1daaS1zNlIzWGpFSzhvcVpVMjJiNVZ4Qk9qZXNwbXhsdDNHX3E4NUZQZGxsM2FnTGh5WXBDbE9nNjhrVGRWODktbVVRYw?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-21T16:00:00+08:00",
-          "type": "媒体",
-          "summary": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 Bilibili",
           "image": ""
         }
       ]
@@ -463,12 +463,12 @@
           "image": ""
         },
         {
-          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 上观",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNF9ET1pWMG9hNXg1eFdhMGNra0NyQ3BnMDl6ZFdNWXdXaGstaUlneGMxRF8yYk8yZ29DWHpHem1ldGo1Zll5VHlHTlZNcFNHd1lrTEpkZlBOSmFH?oc=5",
-          "source": "上观",
+          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 东方财富",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51SHdoYnZ6N3lpMGpzSmFkbHlkUlF6MkhTay1jUEl1bTdvMk1rNkVqSzVOV0FGNDRtRlZGQkl4bXpwS3BUbXRKUUVUOWhHZUtnbDRrODRTeFZWbXVXMGpjQw?oc=5",
+          "source": "东方财富",
           "published_at": "2026-07-19T15:00:00+08:00",
           "type": "论坛",
-          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 上观",
+          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 东方财富",
           "image": ""
         },
         {
@@ -740,12 +740,21 @@
           "image": ""
         },
         {
-          "title": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 - 上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42enQ4azlGcWNrYk5FWkpVU1AwMzdyTFNXTGF3TUpmemdpU1BfdWY5Ni04UWVtRWlxY29WSjNrc0J2YXRYYkg1N3ZYRi1mUDlfR0tGSEw5QjQ5eVUz?oc=5",
+          "title": "【直播】2026世界人工智能大会专属光影展演来了 - 上观新闻",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NcDc0Y01Pd1c5X0R4QkVZVUhBcTBmQUVacURnZ3hmWVNKTVFiSGJvbjdxZXdVWHo0VHJRdkwyelhJdk5kdVFzSG5iUHUyOEZHaDEwUXJGNU93QQ?oc=5",
           "source": "上观新闻",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "【直播】2026世界人工智能大会专属光影展演来了 上观新闻",
+          "image": ""
+        },
+        {
+          "title": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42enQ4azlGcWNrYk5FWkpVU1AwMzdyTFNXTGF3TUpmemdpU1BfdWY5Ni04UWVtRWlxY29WSjNrc0J2YXRYYkg1N3ZYRi1mUDlfR0tGSEw5QjQ5eVUz?oc=5",
+          "source": "上观",
           "published_at": "2026-07-16T15:00:00+08:00",
           "type": "直播",
-          "summary": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 上观新闻",
+          "summary": "【直播】探营2026世界人工智能大会 抢先感受盛会氛围、体验精彩展项 上观",
           "image": ""
         },
         {
@@ -758,12 +767,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36氪",
+          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
-          "source": "36氪",
+          "source": "36Kr",
           "published_at": "2026-06-28T15:00:00+08:00",
           "type": "直播",
-          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36氪",
+          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
           "image": ""
         },
         {
