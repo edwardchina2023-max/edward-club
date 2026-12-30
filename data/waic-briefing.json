@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T16:29:42.161402+08:00",
+  "generated_at": "2026-12-31T00:27:58.350343+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月30日 16:29",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月31日 00:27",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 134 条、直播 19 条、论坛 25 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 134 条、直播 19 条、论坛 24 条，已按企业家阅读场景分组。",
     "虎嗅网：香港44岁科技创业者黄斌坠楼身亡，港媒称其疑将4亿港元公司资金投入ETF亏损1亿港元 - 虎嗅网",
     "虎嗅网：我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网",
     "虎嗅网：AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 - 虎嗅网",
@@ -33,6 +33,15 @@
           "published_at": "2026-08-25T17:48:21+08:00",
           "type": "论坛",
           "summary": "2026年夏季全球AI治理峰会密集召开，中美双轨竞争格局显现 虎嗅网",
+          "image": ""
+        },
+        {
+          "title": "WAIC 2026｜「未来计算·未来算力」论坛，头部科技现场对话新加坡工程院院士、南洋理工大学计算机与数据科学学院校长讲席教授、IEEE Fellow、ACM杰_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jaVRVME5BVk42cGRyME9TTEVGYm16bTd3QTlDaGFYYkg3VUN2TWV2MW5ZcFZYdnVKcFFHdXhvM0QxaGxiS2N2VTdFbi1vMDYwLXZ5cC1B?oc=5",
+          "source": "Bilibili",
+          "published_at": "2026-08-07T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC 2026｜「未来计算·未来算力」论坛，头部科技现场对话新加坡工程院院士、南洋理工大学计算机与数据科学学院校长讲席教授、IEEE Fellow、ACM杰_哔哩哔哩 Bilibili",
           "image": ""
         },
         {
@@ -115,15 +124,6 @@
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
           "image": ""
-        },
-        {
-          "title": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 - 新华网上海频道",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SHh2RXdmOGZLTERpNlo3VzB2dkdMdlUyYXJ6V0xSWmI1ckdNTjFNcEJvdDRsMTZ1S2pHRWJvTjlUNlE3RnFWSHM1UXVLaE01MUlxbGFJbFpydGpDSTZFdTB3VGpTYkVNaXVpcjhRWlFYR09G?oc=5",
-          "source": "新华网上海频道",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 新华网上海频道",
-          "image": ""
         }
       ]
     },
@@ -160,12 +160,12 @@
           "image": ""
         },
         {
-          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdnVvaExCWGxDT0FTOFkzLUYzWXExekV2NnpOWk5MQ3RYaEEwcVhKWTlpSFpkSlpKUWdTYl9VakJkT0FMQjYzb0g2aTNrTV9FVW1nQmE0LU1ERllrdTZWZUNYdHI1VzRkUzU2ajBYcw?oc=5",
-          "source": "新浪财经",
-          "published_at": "2026-07-17T16:20:41+08:00",
+          "title": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQ0UtYUpIdTJ2XzRGUy04cGh3amIxMzJvV3BnQVNnUnBxaFRFVHpvT1Azc21NTTEtaHJBVk1rM282SlpwZGZQbUtYMDJjLUh6MTdSNkZlTTkxUQ?oc=5",
+          "source": "上观",
+          "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
-          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经",
+          "summary": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 上观",
           "image": ""
         },
         {
@@ -184,15 +184,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
           "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
-          "image": ""
-        },
-        {
-          "title": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 上观",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQ0UtYUpIdTJ2XzRGUy04cGh3amIxMzJvV3BnQVNnUnBxaFRFVHpvT1Azc21NTTEtaHJBVk1rM282SlpwZGZQbUtYMDJjLUh6MTdSNkZlTTkxUQ?oc=5",
-          "source": "上观",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 上观",
           "image": ""
         },
         {
@@ -223,6 +214,15 @@
           "image": ""
         },
         {
+          "title": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI - 智源社区",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sZmxId1hRWFB0R2s2NXFkMVFUWGZPQk83Umk2MW9uVjItd3pad2xFNGtNQUozc1R0dXRsVHd4dFo5SmpzUFRxdw?oc=5",
+          "source": "智源社区",
+          "published_at": "2026-07-14T15:00:00+08:00",
+          "type": "直播",
+          "summary": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI 智源社区",
+          "image": ""
+        },
+        {
           "title": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 - 搜狐网",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wN3EzWnhjaXRLUDVWaU1Wc3JONGtlZ2VGMFFGc0lsdVE2dG1EM2V0MVRTVDZrdUpQbmNjaUxvYUgya3VXTG9QV212dEl3cmFFTmc?oc=5",
           "source": "搜狐网",
@@ -232,12 +232,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36氪",
+          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
-          "source": "36氪",
+          "source": "36Kr",
           "published_at": "2026-06-28T15:00:00+08:00",
           "type": "直播",
-          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36氪",
+          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
           "image": ""
         }
       ]
@@ -327,12 +327,12 @@
           "image": ""
         },
         {
-          "title": "2026十大科技产品榜单：AI为王，落地为证 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZNVhYZzhkYTlfUlBIRHdZU0JHWTE3d25oQzN5M0pDNVdmaEtSTEZmek13MkJsUWF0cFZISkVxeTV6UlNoUHBrTkhHU01tSWtE?oc=5",
-          "source": "36Kr",
+          "title": "2026十大科技产品榜单：AI为王，落地为证 - 36氪",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmQXNvMTNDM2R1N0NvX2tqNi1jRnhsT0gtMVB1dDR6M1hRY0JMSzV3VFc5M1g2cVpsclZrN1piTXAzWXBSaDlfWDFhSnBqdw?oc=5",
+          "source": "36氪",
           "published_at": "2026-12-28T02:53:00+08:00",
           "type": "媒体",
-          "summary": "2026十大科技产品榜单：AI为王，落地为证 36Kr",
+          "summary": "2026十大科技产品榜单：AI为王，落地为证 36氪",
           "image": ""
         },
         {
@@ -363,30 +363,30 @@
           "image": ""
         },
         {
-          "title": "《我身上有一个可被随意战胜的夏天》_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSbTdSWkdDV0RVaFBaSmQzemVmSjJkWTNzdjFHUG92UFgybm9wTWZUU2o5aXlramM5V1A5RjFJRGRJU21LemdLNDVORjFkalowU21IMTVHQQ?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-24T19:57:58+08:00",
-          "type": "媒体",
-          "summary": "《我身上有一个可被随意战胜的夏天》_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
-          "title": "一只「手」卖4万+，比机器人还贵的灵巧手，是具身智能的下一战场？ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UbmZzQkVITk9xYWVKQXRVWVVTYjMxZXQxTzFObkJQQkFrUGljekRBRGxwcm1saDd4Z3lnZmE0blp3S1ItLVZvcGRWR1N3QQ?oc=5",
-          "source": "36Kr",
-          "published_at": "2026-12-23T01:25:00+08:00",
-          "type": "媒体",
-          "summary": "一只「手」卖4万+，比机器人还贵的灵巧手，是具身智能的下一战场？ 36Kr",
-          "image": ""
-        },
-        {
           "title": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 - Bilibili",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pcEozNEt5RTZEN1daaS1zNlIzWGpFSzhvcVpVMjJiNVZ4Qk9qZXNwbXhsdDNHX3E4NUZQZGxsM2FnTGh5WXBDbE9nNjhrVGRWODktbVVRYw?oc=5",
           "source": "Bilibili",
           "published_at": "2026-12-21T16:00:00+08:00",
           "type": "媒体",
           "summary": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 Bilibili",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会观感与思考 - 华人头条",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXVzcVlqeDNmMHJzc0pmajdBSHhPb3I1OU0tTTg5S212dUZBOHAzNmJaY3V2RW9aa1NpelUwY2ZQYmt5WUhET2t3M285TWoxYnhsbW1sV3JLXzFINVNoTGpTdzh0MDlGZXU3R0dPSVYwbUQ3cV94eDFpRkFzLS1OQ3pRbEd5X1gt?oc=5",
+          "source": "华人头条",
+          "published_at": "2026-12-14T18:45:03+08:00",
+          "type": "媒体",
+          "summary": "2026世界人工智能大会观感与思考 华人头条",
+          "image": ""
+        },
+        {
+          "title": "世界人工智能大会剧透：智算、具身两大赛道各汇聚超200家企业 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaUJ4NnFtVzE0cW5oYjV2LUVJRmFFdlM1dERZVUY2Q1RuVHZzd1piLWs2V0J6YXhUbmdNRTlOamtoZ1p5NDhqZTVNVlB0Unl5UmUtUmpYS0VGd2JXTEMzMkswLVU0WndSejJUS0RKSnJOdVQ0RXAwUFpCeWRMREctdG14U0tQcXc?oc=5",
+          "source": "新浪财经",
+          "published_at": "2026-11-19T03:02:54+08:00",
+          "type": "媒体",
+          "summary": "世界人工智能大会剧透：智算、具身两大赛道各汇聚超200家企业 新浪财经",
           "image": ""
         }
       ]
@@ -490,6 +490,15 @@
           "image": ""
         },
         {
+          "title": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQ0UtYUpIdTJ2XzRGUy04cGh3amIxMzJvV3BnQVNnUnBxaFRFVHpvT1Azc21NTTEtaHJBVk1rM282SlpwZGZQbUtYMDJjLUh6MTdSNkZlTTkxUQ?oc=5",
+          "source": "上观",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 上观",
+          "image": ""
+        },
+        {
           "title": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 证券时报",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53cFJaZ25uMEwzdDRYaDVWb1VSNmdEYkRVXzBFR19lMjIxMG5WU0pwYXRwMVNYcmlDOE9FS0FhdWZQdHRqUHNXaVgyYWtMN1I3OFRiUQ?oc=5",
           "source": "证券时报",
@@ -505,15 +514,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 新华网上海频道",
-          "image": ""
-        },
-        {
-          "title": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 上观",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQ0UtYUpIdTJ2XzRGUy04cGh3amIxMzJvV3BnQVNnUnBxaFRFVHpvT1Azc21NTTEtaHJBVk1rM282SlpwZGZQbUtYMDJjLUh6MTdSNkZlTTkxUQ?oc=5",
-          "source": "上观",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 上观",
           "image": ""
         },
         {
@@ -541,15 +541,6 @@
           "published_at": "2026-07-16T18:05:49+08:00",
           "type": "论坛",
           "summary": "WAIC 2026世界人工智能大会：未来计算与未来算力论坛 21财经",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026世界人工智能大会：前沿AI与智能体安全论坛 - 21财经",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ubFhwMnFBRFZ1ckVxN0hENTNQQVdNMVNDRmkyS2ZEd2RXZTZmeXhkZXkySG1rVk9BQjBLR25FWjRtNERoWEk0aU1Hdnl3d2hDd2U0?oc=5",
-          "source": "21财经",
-          "published_at": "2026-07-16T18:05:49+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026世界人工智能大会：前沿AI与智能体安全论坛 21财经",
           "image": ""
         },
         {
@@ -596,15 +587,6 @@
           "type": "直播",
           "summary": "WAIC 2024直播不断！3*24小时“全程大放送”持续加码，“AI魔盒直播间”焕新启动，打造WAIC云端峰会！ 观察者网",
           "image": ""
-        },
-        {
-          "title": "高通总裁兼CEO安蒙（Cristiano Amon）开幕式主题演讲_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDeEtUbkJCNGZNSHNPV0pGbTU4VEVUbDJNOWFGLThfclJjOGdsVF9SeDhCalZmME1pT0hDd3JKVWp0T3NYTWJxY1ZiczN4ZTVhZGxTVE9QTQ?oc=5",
-          "source": "Bilibili",
-          "published_at": "2022-09-01T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "高通总裁兼CEO安蒙（Cristiano Amon）开幕式主题演讲_哔哩哔哩 Bilibili",
-          "image": ""
         }
       ]
     },
@@ -630,6 +612,15 @@
           "published_at": "2026-07-15T15:00:00+08:00",
           "type": "媒体",
           "summary": "视频丨2026世界人工智能大会逛展指南 请查收 光明网",
+          "image": ""
+        },
+        {
+          "title": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI - 智源社区",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sZmxId1hRWFB0R2s2NXFkMVFUWGZPQk83Umk2MW9uVjItd3pad2xFNGtNQUozc1R0dXRsVHd4dFo5SmpzUFRxdw?oc=5",
+          "source": "智源社区",
+          "published_at": "2026-07-14T15:00:00+08:00",
+          "type": "直播",
+          "summary": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI 智源社区",
           "image": ""
         },
         {
@@ -668,6 +659,15 @@
           "image": ""
         },
         {
+          "title": "WAIC 2026｜「未来计算·未来算力」论坛，头部科技现场对话新加坡工程院院士、南洋理工大学计算机与数据科学学院校长讲席教授、IEEE Fellow、ACM杰_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jaVRVME5BVk42cGRyME9TTEVGYm16bTd3QTlDaGFYYkg3VUN2TWV2MW5ZcFZYdnVKcFFHdXhvM0QxaGxiS2N2VTdFbi1vMDYwLXZ5cC1B?oc=5",
+          "source": "Bilibili",
+          "published_at": "2026-08-07T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC 2026｜「未来计算·未来算力」论坛，头部科技现场对话新加坡工程院院士、南洋理工大学计算机与数据科学学院校长讲席教授、IEEE Fellow、ACM杰_哔哩哔哩 Bilibili",
+          "image": ""
+        },
+        {
           "title": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 - CSDN",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWOHdWYjdnS0J4R2ZoWWhmWXNGcGFOSG05MFM3OWNBaUVUQjRUdkRINEg2VVZqbUFScjRydEdkck1pRnUydy1HN2w2cFhUd0hCMnhxTlF6ejJxQW1VZHc?oc=5",
           "source": "CSDN",
@@ -692,15 +692,6 @@
           "published_at": "2026-07-18T15:00:00+08:00",
           "type": "直播",
           "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 品玩",
-          "image": ""
-        },
-        {
-          "title": "现场直击2026WAIC（7月17日直播一览） - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSdnVvaExCWGxDT0FTOFkzLUYzWXExekV2NnpOWk5MQ3RYaEEwcVhKWTlpSFpkSlpKUWdTYl9VakJkT0FMQjYzb0g2aTNrTV9FVW1nQmE0LU1ERllrdTZWZUNYdHI1VzRkUzU2ajBYcw?oc=5",
-          "source": "新浪财经",
-          "published_at": "2026-07-17T16:20:41+08:00",
-          "type": "直播",
-          "summary": "现场直击2026WAIC（7月17日直播一览） 新浪财经",
           "image": ""
         },
         {
@@ -758,12 +749,12 @@
           "image": ""
         },
         {
-          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36氪",
+          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
-          "source": "36氪",
+          "source": "36Kr",
           "published_at": "2026-06-28T15:00:00+08:00",
           "type": "直播",
-          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36氪",
+          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
           "image": ""
         },
         {
@@ -856,11 +847,11 @@
     {
       "channel": "官方 / 论坛",
       "en": "Official & Forum",
-      "source": "智慧城市行业分析",
-      "title": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势",
-      "point": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势 智慧城市行业分析",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlMGxJRlB6MzV1UjlNcnc4SnVMT003RUZzNmJtbnZjR1BVZ3g4QnlQS0ZnZllMZFpBZmJHX0lLTDFBTm1qM3hQX01VVjBVaU1TdXJDWGEtTGpwcWJB?oc=5",
-      "published_at": "2026-07-27T15:00:00+08:00",
+      "source": "Bilibili",
+      "title": "WAIC 2026｜「未来计算·未来算力」论坛，头部科技现场对话新加坡工程院院士、南洋理工大学计算机与数据科学学院校长讲席教授、IEEE Fellow、ACM杰_哔哩哔哩",
+      "point": "WAIC 2026｜「未来计算·未来算力」论坛，头部科技现场对话新加坡工程院院士、南洋理工大学计算机与数据科学学院校长讲席教授、IEEE Fellow、ACM杰_哔哩哔哩 Bilibili",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jaVRVME5BVk42cGRyME9TTEVGYm16bTd3QTlDaGFYYkg3VUN2TWV2MW5ZcFZYdnVKcFFHdXhvM0QxaGxiS2N2VTdFbi1vMDYwLXZ5cC1B?oc=5",
+      "published_at": "2026-08-07T15:00:00+08:00",
       "type": "论坛"
     },
     {
@@ -916,11 +907,11 @@
     {
       "channel": "直播 / 逛展",
       "en": "Live & Expo",
-      "source": "搜狐网",
-      "title": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会",
-      "point": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wN3EzWnhjaXRLUDVWaU1Wc3JONGtlZ2VGMFFGc0lsdVE2dG1EM2V0MVRTVDZrdUpQbmNjaUxvYUgya3VXTG9QV212dEl3cmFFTmc?oc=5",
-      "published_at": "2026-07-07T15:00:00+08:00",
+      "source": "智源社区",
+      "title": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI",
+      "point": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI 智源社区",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sZmxId1hRWFB0R2s2NXFkMVFUWGZPQk83Umk2MW9uVjItd3pad2xFNGtNQUozc1R0dXRsVHd4dFo5SmpzUFRxdw?oc=5",
+      "published_at": "2026-07-14T15:00:00+08:00",
       "type": "直播"
     },
     {
