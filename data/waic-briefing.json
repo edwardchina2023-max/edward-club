@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T06:22:54.434069+08:00",
+  "generated_at": "2026-12-31T10:57:08.049540+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月31日 06:22",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月31日 10:57",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 137 条、直播 20 条、论坛 24 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 140 条、直播 18 条、论坛 24 条，已按企业家阅读场景分组。",
     "虎嗅网：香港44岁科技创业者黄斌坠楼身亡，港媒称其疑将4亿港元公司资金投入ETF亏损1亿港元 - 虎嗅网",
     "虎嗅网：我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网",
     "虎嗅网：AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 - 虎嗅网",
@@ -133,15 +133,6 @@
       "en": "Livestream rooms and replays",
       "items": [
         {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - finance.tom.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3alV1ZEVTamJ2VXdVZ0dhb0J6ZVRCcDJRdTVuMDNWUTVLcHNGVkYxZGl2b1VBQ2hnZUQ1dUx2bFdncXc3akgzTGZHZExKY295RFR1QTNmZlVvQQ?oc=5",
-          "source": "finance.tom.com",
-          "published_at": "2026-07-20T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 finance.tom.com",
-          "image": ""
-        },
-        {
           "title": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 - CSDN",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWOHdWYjdnS0J4R2ZoWWhmWXNGcGFOSG05MFM3OWNBaUVUQjRUdkRINEg2VVZqbUFScjRydEdkck1pRnUydy1HN2w2cFhUd0hCMnhxTlF6ejJxQW1VZHc?oc=5",
           "source": "CSDN",
@@ -187,15 +178,6 @@
           "image": ""
         },
         {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
-          "source": "中华网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
-          "image": ""
-        },
-        {
           "title": "【直播】2026世界人工智能大会专属光影展演来了 - 上观新闻",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NcDc0Y01Pd1c5X0R4QkVZVUhBcTBmQUVacURnZ3hmWVNKTVFiSGJvbjdxZXdVWHo0VHJRdkwyelhJdk5kdVFzSG5iUHUyOEZHaDEwUXJGNU93QQ?oc=5",
           "source": "上观新闻",
@@ -238,6 +220,24 @@
           "published_at": "2026-07-07T15:00:00+08:00",
           "type": "直播",
           "summary": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 搜狐网",
+          "image": ""
+        },
+        {
+          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-06-28T15:00:00+08:00",
+          "type": "直播",
+          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会（WAIC 2026）× 36氪「氪话未来直播间」：携AI奔赴前线 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2M1d5eHpGYklHQ3Z1Z0s0Q0pUT1JYOTg4eE5FZVhZTzIwUWJUYWNwaHNWaGVUNlZuaDNZLTB3Vk5HcGxDbDM0RERRREVWS3BQZTlZ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-06-28T15:00:00+08:00",
+          "type": "直播",
+          "summary": "2026世界人工智能大会（WAIC 2026）× 36氪「氪话未来直播间」：携AI奔赴前线 36Kr",
           "image": ""
         }
       ]
@@ -310,7 +310,7 @@
         },
         {
           "title": "2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzT3Bhb25wRXBnM2tUT2lXbG5mQnk0VU5mbkdkWU1oY2YzaDhWZXRpMGJwNjJoZ29qTnFINXFfWG03a09NQWRybC1lZjVIMm1RZGFhTFE1UGJycFZ2?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCSzB2bF90cWhQM0tWSmpUeXpHSmNuNEcwMzBhZF9JTnZJWUdlS3psWm5DVU5oUG0xTE41TGo5aFVDNDFtazlxSFZibjRDNVhRa3JBeQ?oc=5",
           "source": "虎嗅网",
           "published_at": "2026-12-28T18:19:02+08:00",
           "type": "媒体",
@@ -381,12 +381,12 @@
           "image": ""
         },
         {
-          "title": "世界人工智能大会剧透：智算、具身两大赛道各汇聚超200家企业 - 新浪财经",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaUJ4NnFtVzE0cW5oYjV2LUVJRmFFdlM1dERZVUY2Q1RuVHZzd1piLWs2V0J6YXhUbmdNRTlOamtoZ1p5NDhqZTVNVlB0Unl5UmUtUmpYS0VGd2JXTEMzMkswLVU0WndSejJUS0RKSnJOdVQ0RXAwUFpCeWRMREctdG14U0tQcXc?oc=5",
-          "source": "新浪财经",
-          "published_at": "2026-11-19T03:02:54+08:00",
+          "title": "“新”动了！智能经济新形态，到底新在哪？-飞象网 - cctime.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42NzJKRkpUZ05lMzNLc1hyTy1Nd19LQjJYVGNxc1VrVFk0MGM0eHNLTDJQTi1NaXJDVTZsZlNVSVVIUVBnYWRka1B4R2o?oc=5",
+          "source": "cctime.com",
+          "published_at": "2026-11-07T16:00:00+08:00",
           "type": "媒体",
-          "summary": "世界人工智能大会剧透：智算、具身两大赛道各汇聚超200家企业 新浪财经",
+          "summary": "“新”动了！智能经济新形态，到底新在哪？-飞象网 cctime.com",
           "image": ""
         }
       ]
@@ -668,15 +668,6 @@
           "image": ""
         },
         {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - finance.tom.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3alV1ZEVTamJ2VXdVZ0dhb0J6ZVRCcDJRdTVuMDNWUTVLcHNGVkYxZGl2b1VBQ2hnZUQ1dUx2bFdncXc3akgzTGZHZExKY295RFR1QTNmZlVvQQ?oc=5",
-          "source": "finance.tom.com",
-          "published_at": "2026-07-20T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 finance.tom.com",
-          "image": ""
-        },
-        {
           "title": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 - CSDN",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWOHdWYjdnS0J4R2ZoWWhmWXNGcGFOSG05MFM3OWNBaUVUQjRUdkRINEg2VVZqbUFScjRydEdkck1pRnUydy1HN2w2cFhUd0hCMnhxTlF6ejJxQW1VZHc?oc=5",
           "source": "CSDN",
@@ -719,15 +710,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "媒体",
           "summary": "B站成WAIC官方AI科技视频平台，月均超1.9亿用户观看AI内容 TradingView",
-          "image": ""
-        },
-        {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
-          "source": "中华网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 中华网",
           "image": ""
         },
         {
