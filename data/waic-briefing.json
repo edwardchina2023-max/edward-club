@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T10:57:08.049540+08:00",
+  "generated_at": "2026-12-31T18:31:09.249107+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 12月31日 10:57",
+  "edition_title": "上海人工智能大会公开信号追踪 · 12月31日 18:31",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 140 条、直播 18 条、论坛 24 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 121 条、直播 18 条、论坛 24 条，已按企业家阅读场景分组。",
+    "www.36kr.com：AI狂飙2026：三次转向席卷，谁被洗牌？ - www.36kr.com",
+    "36Kr：入口、算力、模型和 Scaling，2027年大厂 AI 还有四场硬仗要打 - 36Kr",
+    "36Kr：活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人 - 36Kr",
     "虎嗅网：香港44岁科技创业者黄斌坠楼身亡，港媒称其疑将4亿港元公司资金投入ETF亏损1亿港元 - 虎嗅网",
-    "虎嗅网：我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网",
-    "虎嗅网：AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 - 虎嗅网",
-    "虎嗅网：2026年国产AI算力芯片出货份额首超50%，全年缺口仍近150万颗 - 虎嗅网",
-    "36Kr：AI短剧的2026：人被AI放大，又被AI抛弃 - 36Kr"
+    "虎嗅网：我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网"
   ],
   "sections": [
     {
@@ -81,12 +81,12 @@
           "image": ""
         },
         {
-          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 东方财富",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51SHdoYnZ6N3lpMGpzSmFkbHlkUlF6MkhTay1jUEl1bTdvMk1rNkVqSzVOV0FGNDRtRlZGQkl4bXpwS3BUbXRKUUVUOWhHZUtnbDRrODRTeFZWbXVXMGpjQw?oc=5",
-          "source": "东方财富",
+          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNF9ET1pWMG9hNXg1eFdhMGNra0NyQ3BnMDl6ZFdNWXdXaGstaUlneGMxRF8yYk8yZ29DWHpHem1ldGo1Zll5VHlHTlZNcFNHd1lrTEpkZlBOSmFH?oc=5",
+          "source": "上观",
           "published_at": "2026-07-19T15:00:00+08:00",
           "type": "论坛",
-          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 东方财富",
+          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 上观",
           "image": ""
         },
         {
@@ -282,6 +282,33 @@
       "en": "Media updates and industry announcements",
       "items": [
         {
+          "title": "AI狂飙2026：三次转向席卷，谁被洗牌？ - www.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96ZldyNzltZ2V2Q2RIUFF5dW0zUlJNSW80bEp3WkJ2cF9tMERtemYzVi1RUkJBay1wTjRzNzFuWmhZQTdsaVVSemZrYXBJWml3?oc=5",
+          "source": "www.36kr.com",
+          "published_at": "2026-12-31T15:34:22+08:00",
+          "type": "媒体",
+          "summary": "AI狂飙2026：三次转向席卷，谁被洗牌？ www.36kr.com",
+          "image": ""
+        },
+        {
+          "title": "入口、算力、模型和 Scaling，2027年大厂 AI 还有四场硬仗要打 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LdlpMeDRZV01iNDBXYkJvUmI2Y1dpM09RUXlsSEp0NUg3eTVEYWZ1UU5JN2dCazJQVlA5LThqWlJ3Znc0Ul9HekQtY2VVdw?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-30T21:05:00+08:00",
+          "type": "媒体",
+          "summary": "入口、算力、模型和 Scaling，2027年大厂 AI 还有四场硬仗要打 36Kr",
+          "image": ""
+        },
+        {
+          "title": "活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44WERTSUhVYnZJajl5Z0NQNG1kUDNxUzczMHU3WjE3TjRoLTlob0lyZlNDdGtzT19WRG5DaV84ZEtHVXgtMktlemZsX09ZNHQwNFg4?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-12-30T20:02:00+08:00",
+          "type": "媒体",
+          "summary": "活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人 36Kr",
+          "image": ""
+        },
+        {
           "title": "香港44岁科技创业者黄斌坠楼身亡，港媒称其疑将4亿港元公司资金投入ETF亏损1亿港元 - 虎嗅网",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52cU5ISjJOaDFQc0Y3UnltSGxWX0RZMTNwNjV2VVFnM3Q5UVR5UXVSWWtMdVphakt4UmRtUnlMa1FUVGRxb1FnS2M4N2hVUS1LS25mXw?oc=5",
           "source": "虎嗅网",
@@ -361,33 +388,6 @@
           "type": "媒体",
           "summary": "ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施 虎嗅网",
           "image": ""
-        },
-        {
-          "title": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pcEozNEt5RTZEN1daaS1zNlIzWGpFSzhvcVpVMjJiNVZ4Qk9qZXNwbXhsdDNHX3E4NUZQZGxsM2FnTGh5WXBDbE9nNjhrVGRWODktbVVRYw?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-21T16:00:00+08:00",
-          "type": "媒体",
-          "summary": "把AI压力到崩溃？美国把AI变成鬼，中国把AI变成大肥鱼？【毒舌的南瓜】_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会观感与思考 - 华人头条",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXVzcVlqeDNmMHJzc0pmajdBSHhPb3I1OU0tTTg5S212dUZBOHAzNmJaY3V2RW9aa1NpelUwY2ZQYmt5WUhET2t3M285TWoxYnhsbW1sV3JLXzFINVNoTGpTdzh0MDlGZXU3R0dPSVYwbUQ3cV94eDFpRkFzLS1OQ3pRbEd5X1gt?oc=5",
-          "source": "华人头条",
-          "published_at": "2026-12-14T18:45:03+08:00",
-          "type": "媒体",
-          "summary": "2026世界人工智能大会观感与思考 华人头条",
-          "image": ""
-        },
-        {
-          "title": "“新”动了！智能经济新形态，到底新在哪？-飞象网 - cctime.com",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42NzJKRkpUZ05lMzNLc1hyTy1Nd19LQjJYVGNxc1VrVFk0MGM0eHNLTDJQTi1NaXJDVTZsZlNVSVVIUVBnYWRka1B4R2o?oc=5",
-          "source": "cctime.com",
-          "published_at": "2026-11-07T16:00:00+08:00",
-          "type": "媒体",
-          "summary": "“新”动了！智能经济新形态，到底新在哪？-飞象网 cctime.com",
-          "image": ""
         }
       ]
     }
@@ -454,12 +454,12 @@
           "image": ""
         },
         {
-          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 东方财富",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51SHdoYnZ6N3lpMGpzSmFkbHlkUlF6MkhTay1jUEl1bTdvMk1rNkVqSzVOV0FGNDRtRlZGQkl4bXpwS3BUbXRKUUVUOWhHZUtnbDRrODRTeFZWbXVXMGpjQw?oc=5",
-          "source": "东方财富",
+          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNF9ET1pWMG9hNXg1eFdhMGNra0NyQ3BnMDl6ZFdNWXdXaGstaUlneGMxRF8yYk8yZ29DWHpHem1ldGo1Zll5VHlHTlZNcFNHd1lrTEpkZlBOSmFH?oc=5",
+          "source": "上观",
           "published_at": "2026-07-19T15:00:00+08:00",
           "type": "论坛",
-          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 东方财富",
+          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 上观",
           "image": ""
         },
         {
@@ -490,21 +490,21 @@
           "image": ""
         },
         {
-          "title": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 上观",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQ0UtYUpIdTJ2XzRGUy04cGh3amIxMzJvV3BnQVNnUnBxaFRFVHpvT1Azc21NTTEtaHJBVk1rM282SlpwZGZQbUtYMDJjLUh6MTdSNkZlTTkxUQ?oc=5",
-          "source": "上观",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "直播",
-          "summary": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 上观",
-          "image": ""
-        },
-        {
           "title": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 证券时报",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53cFJaZ25uMEwzdDRYaDVWb1VSNmdEYkRVXzBFR19lMjIxMG5WU0pwYXRwMVNYcmlDOE9FS0FhdWZQdHRqUHNXaVgyYWtMN1I3OFRiUQ?oc=5",
           "source": "证券时报",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
+          "image": ""
+        },
+        {
+          "title": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQ0UtYUpIdTJ2XzRGUy04cGh3amIxMzJvV3BnQVNnUnBxaFRFVHpvT1Azc21NTTEtaHJBVk1rM282SlpwZGZQbUtYMDJjLUh6MTdSNkZlTTkxUQ?oc=5",
+          "source": "上观",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "【直播】2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 上观",
           "image": ""
         },
         {
@@ -674,15 +674,6 @@
           "published_at": "2026-07-20T15:00:00+08:00",
           "type": "直播",
           "summary": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 CSDN",
-          "image": ""
-        },
-        {
-          "title": "世界人工智能大会上，AI走出“青春期”丨C视频·唐探 - 四川新闻",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jbmtvdFJsRTVjTWg3dG5RZDBwcFdPY1dzaEZ3YjMyLVl6aTF2OHpMelVSa1dUVTREY1dXcjNGRnRQZDFTVTREaE1lZEtoM1Nld256RzJfZGktbUZnX01iaEJ6Zw?oc=5",
-          "source": "四川新闻",
-          "published_at": "2026-07-20T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "世界人工智能大会上，AI走出“青春期”丨C视频·唐探 四川新闻",
           "image": ""
         },
         {
@@ -857,31 +848,31 @@
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "虎嗅网",
-      "title": "香港44岁科技创业者黄斌坠楼身亡，港媒称其疑将4亿港元公司资金投入ETF亏损1亿港元",
-      "point": "香港44岁科技创业者黄斌坠楼身亡，港媒称其疑将4亿港元公司资金投入ETF亏损1亿港元 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52cU5ISjJOaDFQc0Y3UnltSGxWX0RZMTNwNjV2VVFnM3Q5UVR5UXVSWWtMdVphakt4UmRtUnlMa1FUVGRxb1FnS2M4N2hVUS1LS25mXw?oc=5",
-      "published_at": "2026-12-29T18:31:35+08:00",
+      "source": "www.36kr.com",
+      "title": "AI狂飙2026：三次转向席卷，谁被洗牌？",
+      "point": "AI狂飙2026：三次转向席卷，谁被洗牌？ www.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96ZldyNzltZ2V2Q2RIUFF5dW0zUlJNSW80bEp3WkJ2cF9tMERtemYzVi1RUkJBay1wTjRzNzFuWmhZQTdsaVVSemZrYXBJWml3?oc=5",
+      "published_at": "2026-12-31T15:34:22+08:00",
       "type": "媒体"
     },
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "虎嗅网",
-      "title": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争",
-      "point": "我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4waHVRMEQ1X2YzNlVUZFUwRGNHWm1TNUJXNEo1em5OS3FlWVVLQXl5SEFYS3NPeUFMYTk2bjM3aVhmbmx3UVJqcDQ3dEx2SzBjNFJTNw?oc=5",
-      "published_at": "2026-12-28T20:56:38+08:00",
+      "source": "36Kr",
+      "title": "入口、算力、模型和 Scaling，2027年大厂 AI 还有四场硬仗要打",
+      "point": "入口、算力、模型和 Scaling，2027年大厂 AI 还有四场硬仗要打 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LdlpMeDRZV01iNDBXYkJvUmI2Y1dpM09RUXlsSEp0NUg3eTVEYWZ1UU5JN2dCazJQVlA5LThqWlJ3Znc0Ul9HekQtY2VVdw?oc=5",
+      "published_at": "2026-12-30T21:05:00+08:00",
       "type": "媒体"
     },
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "虎嗅网",
-      "title": "AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中",
-      "point": "AI短剧产量激增17倍后进入裁员与低价竞争阶段，利润向IP与平台集中 虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44X2lGZW1tTjRRUmhsYmg2N0h3YUUxNFVSTXJPbGk4ZUk5OTA3WUc3ZzRGaWFsVUg0ajJpZ0Nna0w5U0JZdHlnT2VSTWFIMmd1a1l5clpGTkpmXzZf?oc=5",
-      "published_at": "2026-12-28T20:24:49+08:00",
+      "source": "36Kr",
+      "title": "活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人",
+      "point": "活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44WERTSUhVYnZJajl5Z0NQNG1kUDNxUzczMHU3WjE3TjRoLTlob0lyZlNDdGtzT19WRG5DaV84ZEtHVXgtMktlemZsX09ZNHQwNFg4?oc=5",
+      "published_at": "2026-12-30T20:02:00+08:00",
       "type": "媒体"
     },
     {
