@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T08:07:49.739339+08:00",
+  "generated_at": "2027-01-01T15:29:32.187172+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 01月01日 08:07",
+  "edition_title": "上海人工智能大会公开信号追踪 · 01月01日 15:29",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 130 条、直播 19 条、论坛 16 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 139 条、直播 20 条、论坛 24 条，已按企业家阅读场景分组。",
     "www.36kr.com：AI狂飙2026：三次转向席卷，谁被洗牌？ - www.36kr.com",
     "36Kr：入口、算力、模型和 Scaling，2027年大厂 AI 还有四场硬仗要打 - 36Kr",
-    "36Kr：活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人 - 36Kr",
+    "36氪：活动回顾｜海聚英才×WAIC：在AI中看见具体的人 - 36氪",
     "虎嗅网：香港44岁科技创业者黄斌坠楼身亡，港媒称其疑将4亿港元公司资金投入ETF亏损1亿港元 - 虎嗅网",
     "虎嗅网：我国日均词元调用量超1200万亿，AI算力行业转向效率与盈利竞争 - 虎嗅网"
   ],
@@ -45,12 +45,66 @@
           "image": ""
         },
         {
+          "title": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势 - 智慧城市行业分析",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlMGxJRlB6MzV1UjlNcnc4SnVMT003RUZzNmJtbnZjR1BVZ3g4QnlQS0ZnZllMZFpBZmJHX0lLTDFBTm1qM3hQX01VVjBVaU1TdXJDWGEtTGpwcWJB?oc=5",
+          "source": "智慧城市行业分析",
+          "published_at": "2026-07-27T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势 智慧城市行业分析",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行 - 中国日报网",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pVVRGMG1Od3lLZHpScUJ2cVdtUmk2S2ptMVhZWERqSEIzUUZqXzRTM1NwUGFpNFZ4blU4WnVocnBQNkE1Um9GcHNERlVsR01HTXIzbFRIRFN6VHFQRXlJaHpyU2k0dWJtamxWRUN4Rnd2TVdJdVNOYUVETW0?oc=5",
+          "source": "中国日报网",
+          "published_at": "2026-07-21T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行 中国日报网",
+          "image": ""
+        },
+        {
           "title": "WAIC 2026世界人工智能大会闭幕式论坛 - 21财经",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wNU91Ym9jOF9VallZS25GLTNHd3JycWdGN2VrT3pMTmJOdTdnQzJVTWFKVmJud2VBZkxGV1U5VVFwaFpiZ2JRZ3l3NGVEeERDekJF?oc=5",
           "source": "21财经",
           "published_at": "2026-07-20T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026世界人工智能大会闭幕式论坛 21财经",
+          "image": ""
+        },
+        {
+          "title": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX19DcHJPT1BfbkRqTHIzU2dfcEFVV1RpZFFPSWJaZFhhT1FVWV82dTNRM1lOWGlNcEdYSHBURVN3TVExOVNHd1N4eFFBTV83RmF5RFQzZFZURjA?oc=5",
+          "source": "上观",
+          "published_at": "2026-07-19T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 上观",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNF9ET1pWMG9hNXg1eFdhMGNra0NyQ3BnMDl6ZFdNWXdXaGstaUlneGMxRF8yYk8yZ29DWHpHem1ldGo1Zll5VHlHTlZNcFNHd1lrTEpkZlBOSmFH?oc=5",
+          "source": "上观",
+          "published_at": "2026-07-19T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 上观",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会人工智能国际标准化论坛在沪召开 - 中国科技网",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLWnpzNGcySXdrQlAxaUZfS0dBNVhqQl83SGYxYkZaQkdTYU1iUGh2OVlJcXJCV2F1ZVNLVVE5WFE1ZGtVMVBmV2hEeUhGQWc0aVdYYXF4dzRsWFh1eFF2V096LUhxdTVPa0o2V0o2SVg?oc=5",
+          "source": "中国科技网",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会人工智能国际标准化论坛在沪召开 中国科技网",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会“AI+媒体”主题论坛在沪举行 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vLUdZb0x1OUFRYUtKaEhoWWt4eGxMVkdITEM0X2k4WkwydHlwQ25wdHVES1JEMGx2cWc2cjNFOEtNeEpIRVI0OEt1VlJYV04tajRlU1JQMUpjdw?oc=5",
+          "source": "上观",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“AI+媒体”主题论坛在沪举行 上观",
           "image": ""
         },
         {
@@ -69,60 +123,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
-          "image": ""
-        },
-        {
-          "title": "WAIC主论坛现场直击｜第三波AI浪潮是智能体？_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wY040Rkt1Yzc3MUo5Z2NQMmtwUXBMS2RHSnVYUjMxUUZ5MmxqVlZreHdHaVFyWjBpcnpzbEtiXzdKQ1I3MzROTGxlMmtZRjhzaFVUTE9rQQ?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "WAIC主论坛现场直击｜第三波AI浪潮是智能体？_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
-          "title": "[智能伙伴共创未来]2026世界人工智能大会今天开幕上海前沿科技产品亮相感受中国AI发展动能 - CCTV节目官网",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZeHo4NUMzeVB3LTBjM01yX3B0XzVvN2NTWTc3TDA1YS1DQVdjd1N2LWt2amtodnFZTDhCN1EtempUVTdZdzZFNEx5YWNnVWk1OHp1dXVnTDdKOXVMU2Fmc1NHbktUX0ZuX2VnSlI3Y1hCRDJnS3c?oc=5",
-          "source": "CCTV节目官网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "[智能伙伴共创未来]2026世界人工智能大会今天开幕上海前沿科技产品亮相感受中国AI发展动能 CCTV节目官网",
-          "image": ""
-        },
-        {
-          "title": "三地四馆、规模创纪录，WAIC 2026今日开幕 - 观察者网",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wSE95eVVKV2IxbHd4amRvSV9zVE4tVjFLTEw2VXV1MWY0eDBucVkyZVVZNkQ5MHJ0OTI2djlpQVQzSzFhWEgxZWFrSFZ0allkeFFDLVR3LUZacGdPVmJHZ3VyRTJKZw?oc=5",
-          "source": "观察者网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "三地四馆、规模创纪录，WAIC 2026今日开幕 观察者网",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026世界人工智能大会主论坛 - 21财经",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FeVdpdXg3Zi1GblFHTE5IbWlDRXhWMlI1VmFBdkVleXZYRm9PQmJrTG9GcUQ4T19sVXMzZUlGSzdBWi1GdWlUUW5PX0J0dkdPSmJB?oc=5",
-          "source": "21财经",
-          "published_at": "2026-07-16T20:59:33+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026世界人工智能大会主论坛 21财经",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026世界人工智能大会：未来计算与未来算力论坛 - 21财经",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ib18yYnZVLWhfR0EyY3luUF9BN2Q2VXZlNHp3YmlVWjBUVXpjWGZjNUJYa0JKUEtsTTkwVjJmbUZhOHh0NEpXYmExdHdBRjJWVGNZ?oc=5",
-          "source": "21财经",
-          "published_at": "2026-07-16T18:05:49+08:00",
-          "type": "论坛",
-          "summary": "WAIC 2026世界人工智能大会：未来计算与未来算力论坛 21财经",
-          "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会开幕在即 中国与各国携手共促智能向善 - 中国网新闻中心",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RV0N3czNGVGxWNTEzN0I5bWJoa1JUVmpEdko1ekdVNDFNUHBJX1JlTHVxS3VBbVFzZlZDSHB2cmg2bGVweFJaT2VRZzdLN0dfQTdYRDhWWGdyaUZoeW1HaVJTMy1jWmgxckE?oc=5",
-          "source": "中国网新闻中心",
-          "published_at": "2026-07-16T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "2026世界人工智能大会开幕在即 中国与各国携手共促智能向善 中国网新闻中心",
           "image": ""
         }
       ]
@@ -187,12 +187,21 @@
           "image": ""
         },
         {
-          "title": "【直播】2026世界人工智能大会专属光影展演来了 - 上观新闻",
+          "title": "【直播】2026世界人工智能大会专属光影展演来了 - 上观",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NcDc0Y01Pd1c5X0R4QkVZVUhBcTBmQUVacURnZ3hmWVNKTVFiSGJvbjdxZXdVWHo0VHJRdkwyelhJdk5kdVFzSG5iUHUyOEZHaDEwUXJGNU93QQ?oc=5",
-          "source": "上观新闻",
+          "source": "上观",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
-          "summary": "【直播】2026世界人工智能大会专属光影展演来了 上观新闻",
+          "summary": "【直播】2026世界人工智能大会专属光影展演来了 上观",
+          "image": ""
+        },
+        {
+          "title": "直播 | 华沿机器人邀您线上逛WAIC 2026 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96ZHZ0UktJVEFVZzhZWUpiZ1U3VUVOMFAzV19mbzZrMEtDWFdSMzMtcjRrVWFiZkNUN3dMT0lmMGNxejBhUHVmVmw3RjFjcHdfSC1ocnhxTm5vVWt0ZWlJOE9sdEhDMzlEZ2FBUUV6WWhPOUNsNlE?oc=5",
+          "source": "新浪财经",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "直播 | 华沿机器人邀您线上逛WAIC 2026 新浪财经",
           "image": ""
         },
         {
@@ -229,15 +238,6 @@
           "published_at": "2026-07-07T15:00:00+08:00",
           "type": "直播",
           "summary": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 搜狐网",
-          "image": ""
-        },
-        {
-          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
-          "source": "36Kr",
-          "published_at": "2026-06-28T15:00:00+08:00",
-          "type": "直播",
-          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
           "image": ""
         }
       ]
@@ -300,12 +300,12 @@
           "image": ""
         },
         {
-          "title": "活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44WERTSUhVYnZJajl5Z0NQNG1kUDNxUzczMHU3WjE3TjRoLTlob0lyZlNDdGtzT19WRG5DaV84ZEtHVXgtMktlemZsX09ZNHQwNFg4?oc=5",
-          "source": "36Kr",
+          "title": "活动回顾｜海聚英才×WAIC：在AI中看见具体的人 - 36氪",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zX3ZxSUtabEhtaVZsTktYeDRPQXVkd19lNnp1Y1V6Vmc3dTNLODZFS29DR1ZuQm5hT1I3U0htaWZ2QjRNMDJOdGxUSUtpZw?oc=5",
+          "source": "36氪",
           "published_at": "2026-12-30T20:02:00+08:00",
           "type": "媒体",
-          "summary": "活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人 36Kr",
+          "summary": "活动回顾｜海聚英才×WAIC：在AI中看见具体的人 36氪",
           "image": ""
         },
         {
@@ -372,21 +372,21 @@
           "image": ""
         },
         {
+          "title": "保护互联网50年的锁，是怎么被AI撬开的？_哔哩哔哩 - Bilibili",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KUlJLZUhtZnNRV3Z5QUhWd3ZqSF9SUWZHNFpyZVJJbjR1V2tSMFQ3Q0dnOGFNeV9rdWI3WlRYSGFJakRfNTRta2gzd2lubXVVeXUzSXdGTQ?oc=5",
+          "source": "Bilibili",
+          "published_at": "2026-12-25T19:00:00+08:00",
+          "type": "媒体",
+          "summary": "保护互联网50年的锁，是怎么被AI撬开的？_哔哩哔哩 Bilibili",
+          "image": ""
+        },
+        {
           "title": "AI治理从原则走向安排：中美有限共治成多边治理现实选择 - 虎嗅网",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EQnUwN1pTellBZXYwRkpnX0JwMUJHbUo3d0lXdjdfTFVFOEpIRVR1QzduSzhCbElzNlh5SzJPS2xycEhCbExlek9jVkJ0Z054M0h5Vw?oc=5",
           "source": "虎嗅网",
           "published_at": "2026-12-25T17:44:30+08:00",
           "type": "媒体",
           "summary": "AI治理从原则走向安排：中美有限共治成多边治理现实选择 虎嗅网",
-          "image": ""
-        },
-        {
-          "title": "梁文锋闭门交流实录引发讨论：DeepSeek的克制与字节AI组织调整的追赶难题 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jVnV5aGNEWmF6ZU9nUTZOWG9kSFZveGYzem9uMnVFb3VaSldmVF9rZldRU042d3c4d3JuQzdrY2hhRGRLaG55YXYwdmZKY2ZUVTQ0Xw?oc=5",
-          "source": "虎嗅网",
-          "published_at": "2026-12-25T17:37:12+08:00",
-          "type": "媒体",
-          "summary": "梁文锋闭门交流实录引发讨论：DeepSeek的克制与字节AI组织调整的追赶难题 虎嗅网",
           "image": ""
         }
       ]
@@ -409,6 +409,24 @@
           "image": ""
         },
         {
+          "title": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势 - 智慧城市行业分析",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlMGxJRlB6MzV1UjlNcnc4SnVMT003RUZzNmJtbnZjR1BVZ3g4QnlQS0ZnZllMZFpBZmJHX0lLTDFBTm1qM3hQX01VVjBVaU1TdXJDWGEtTGpwcWJB?oc=5",
+          "source": "智慧城市行业分析",
+          "published_at": "2026-07-27T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "【重磅合集】2026WAIC 世界人工智能大会 20+专业论坛演讲稿，助您了解 AI 新前沿新趋势 智慧城市行业分析",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行 - 中国日报网",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pVVRGMG1Od3lLZHpScUJ2cVdtUmk2S2ptMVhZWERqSEIzUUZqXzRTM1NwUGFpNFZ4blU4WnVocnBQNkE1Um9GcHNERlVsR01HTXIzbFRIRFN6VHFQRXlJaHpyU2k0dWJtamxWRUN4Rnd2TVdJdVNOYUVETW0?oc=5",
+          "source": "中国日报网",
+          "published_at": "2026-07-21T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会｜贵州·AI驱动东西部协同发展论坛在上海举行 中国日报网",
+          "image": ""
+        },
+        {
           "title": "WAIC 2026世界人工智能大会闭幕式论坛 - 21财经",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wNU91Ym9jOF9VallZS25GLTNHd3JycWdGN2VrT3pMTmJOdTdnQzJVTWFKVmJud2VBZkxGV1U5VVFwaFpiZ2JRZ3l3NGVEeERDekJF?oc=5",
           "source": "21财经",
@@ -424,6 +442,42 @@
           "published_at": "2026-07-19T15:00:00+08:00",
           "type": "直播",
           "summary": "直播预约| 就在今日！相约2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程 启明创投",
+          "image": ""
+        },
+        {
+          "title": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX19DcHJPT1BfbkRqTHIzU2dfcEFVV1RpZFFPSWJaZFhhT1FVWV82dTNRM1lOWGlNcEdYSHBURVN3TVExOVNHd1N4eFFBTV83RmF5RFQzZFZURjA?oc=5",
+          "source": "上观",
+          "published_at": "2026-07-19T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 上观",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzNF9ET1pWMG9hNXg1eFdhMGNra0NyQ3BnMDl6ZFdNWXdXaGstaUlneGMxRF8yYk8yZ29DWHpHem1ldGo1Zll5VHlHTlZNcFNHd1lrTEpkZlBOSmFH?oc=5",
+          "source": "上观",
+          "published_at": "2026-07-19T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 上观",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会人工智能国际标准化论坛在沪召开 - 中国科技网",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLWnpzNGcySXdrQlAxaUZfS0dBNVhqQl83SGYxYkZaQkdTYU1iUGh2OVlJcXJCV2F1ZVNLVVE5WFE1ZGtVMVBmV2hEeUhGQWc0aVdYYXF4dzRsWFh1eFF2V096LUhxdTVPa0o2V0o2SVg?oc=5",
+          "source": "中国科技网",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会人工智能国际标准化论坛在沪召开 中国科技网",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会“AI+媒体”主题论坛在沪举行 - 上观",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vLUdZb0x1OUFRYUtKaEhoWWt4eGxMVkdITEM0X2k4WkwydHlwQ25wdHVES1JEMGx2cWc2cjNFOEtNeEpIRVI0OEt1VlJYV04tajRlU1JQMUpjdw?oc=5",
+          "source": "上观",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会“AI+媒体”主题论坛在沪举行 上观",
           "image": ""
         },
         {
@@ -454,6 +508,15 @@
           "image": ""
         },
         {
+          "title": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 - 新华网上海频道",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SHh2RXdmOGZLTERpNlo3VzB2dkdMdlUyYXJ6V0xSWmI1ckdNTjFNcEJvdDRsMTZ1S2pHRWJvTjlUNlE3RnFWSHM1UXVLaE01MUlxbGFJbFpydGpDSTZFdTB3VGpTYkVNaXVpcjhRWlFYR09G?oc=5",
+          "source": "新华网上海频道",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "WAIC 2026“数学与人工智能”创新论坛召开 聚焦“共振之巅”——AI与数学的双向范式跃迁 新华网上海频道",
+          "image": ""
+        },
+        {
           "title": "WAIC主论坛现场直击｜第三波AI浪潮是智能体？_哔哩哔哩 - Bilibili",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wY040Rkt1Yzc3MUo5Z2NQMmtwUXBMS2RHSnVYUjMxUUZ5MmxqVlZreHdHaVFyWjBpcnpzbEtiXzdKQ1I3MzROTGxlMmtZRjhzaFVUTE9rQQ?oc=5",
           "source": "Bilibili",
@@ -478,6 +541,15 @@
           "published_at": "2026-07-16T18:05:49+08:00",
           "type": "论坛",
           "summary": "WAIC 2026世界人工智能大会：未来计算与未来算力论坛 21财经",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会· 低空经济论坛将在长宁举办2026-07-16 - 上海市人民政府",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ24xajRVQW9iV2prNlMwU29Db2ZZWjliZ0NBZGdSdTBBRUFyVHFxQ0t6a25JUHNLa1ZXMDhOWG9CalpSQWdIV0UwbEJNdU5uZnRIR1BXem56Ni1FNC1Pb29YM1RsM0hwdFB1SFZNRWpSNnNzQ0NxTXFSRERYWGhnMWpUU3lLOEdyVUE?oc=5",
+          "source": "上海市人民政府",
+          "published_at": "2026-07-16T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "2026世界人工智能大会· 低空经济论坛将在长宁举办2026-07-16 上海市人民政府",
           "image": ""
         },
         {
@@ -569,15 +641,6 @@
       "description": "大会嘉宾、专家、企业家、科技媒体和科普创作者的观点解读直播/回放入口。",
       "items": [
         {
-          "title": "ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IMjZiUE14amhNd3BReTY2NmpmSnNMWE1JYVM1aWVHSDVyQURIMWxCN3B5NGp4QVhFd2JMUm9wS2wzR3FPLUhrZ0ZqcGoxTjBNOTRfVA?oc=5",
-          "source": "虎嗅网",
-          "published_at": "2026-12-25T14:08:01+08:00",
-          "type": "媒体",
-          "summary": "ChatGPT上线四年：AI从对话框走向视频产能、机器人量产与万亿美元基础设施 虎嗅网",
-          "image": ""
-        },
-        {
           "title": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛 - 21财经",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hdUFwdV80NURjaHZNQi0wdjgwcHhWbDRtN2Y3YTRCLVk2MDNGYU84V0k4VUNrRWs3NjdtY3lHRmRQRTJDejJ1TXFxNnE2Z1cy?oc=5",
           "source": "21财经",
@@ -641,12 +704,21 @@
           "image": ""
         },
         {
-          "title": "【直播】2026世界人工智能大会专属光影展演来了 - 上观新闻",
+          "title": "【直播】2026世界人工智能大会专属光影展演来了 - 上观",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NcDc0Y01Pd1c5X0R4QkVZVUhBcTBmQUVacURnZ3hmWVNKTVFiSGJvbjdxZXdVWHo0VHJRdkwyelhJdk5kdVFzSG5iUHUyOEZHaDEwUXJGNU93QQ?oc=5",
-          "source": "上观新闻",
+          "source": "上观",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "直播",
-          "summary": "【直播】2026世界人工智能大会专属光影展演来了 上观新闻",
+          "summary": "【直播】2026世界人工智能大会专属光影展演来了 上观",
+          "image": ""
+        },
+        {
+          "title": "直播 | 华沿机器人邀您线上逛WAIC 2026 - 新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96ZHZ0UktJVEFVZzhZWUpiZ1U3VUVOMFAzV19mbzZrMEtDWFdSMzMtcjRrVWFiZkNUN3dMT0lmMGNxejBhUHVmVmw3RjFjcHdfSC1ocnhxTm5vVWt0ZWlJOE9sdEhDMzlEZ2FBUUV6WWhPOUNsNlE?oc=5",
+          "source": "新浪财经",
+          "published_at": "2026-07-17T15:00:00+08:00",
+          "type": "直播",
+          "summary": "直播 | 华沿机器人邀您线上逛WAIC 2026 新浪财经",
           "image": ""
         },
         {
@@ -710,6 +782,15 @@
           "published_at": "2025-07-24T15:00:00+08:00",
           "type": "直播",
           "summary": "36氪联合WAIC2025打造「氪话未来直播间」，深度剖析AI未来信号 36Kr",
+          "image": ""
+        },
+        {
+          "title": "直击AI春晚的“纯AI战士” - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KYU90S1MtWmdpX2M1NU8yMVNuaXZ4a0tEQ1g1LXkzVm9selQ5N2xtMW1hYWhjYTctWllPS1pDSElONWxzczFPR01FU1QwTVh3di1ySw?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2024-07-06T15:00:00+08:00",
+          "type": "媒体",
+          "summary": "直击AI春晚的“纯AI战士” 虎嗅网",
           "image": ""
         },
         {
@@ -787,10 +868,10 @@
     {
       "channel": "媒体快讯",
       "en": "Media Signals",
-      "source": "36Kr",
-      "title": "活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人",
-      "point": "活动回顾｜海聚英才×WAIC：探索AI世界 看见每一个具体的人 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44WERTSUhVYnZJajl5Z0NQNG1kUDNxUzczMHU3WjE3TjRoLTlob0lyZlNDdGtzT19WRG5DaV84ZEtHVXgtMktlemZsX09ZNHQwNFg4?oc=5",
+      "source": "36氪",
+      "title": "活动回顾｜海聚英才×WAIC：在AI中看见具体的人",
+      "point": "活动回顾｜海聚英才×WAIC：在AI中看见具体的人 36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zX3ZxSUtabEhtaVZsTktYeDRPQXVkd19lNnp1Y1V6Vmc3dTNLODZFS29DR1ZuQm5hT1I3U0htaWZ2QjRNMDJOdGxUSUtpZw?oc=5",
       "published_at": "2026-12-30T20:02:00+08:00",
       "type": "媒体"
     },
