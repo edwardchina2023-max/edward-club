@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T15:29:32.187172+08:00",
+  "generated_at": "2027-01-01T23:59:51.248630+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 01月01日 15:29",
+  "edition_title": "上海人工智能大会公开信号追踪 · 01月01日 23:59",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 139 条、直播 20 条、论坛 24 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 136 条、直播 20 条、观点 1 条、论坛 25 条，已按企业家阅读场景分组。",
     "www.36kr.com：AI狂飙2026：三次转向席卷，谁被洗牌？ - www.36kr.com",
     "36Kr：入口、算力、模型和 Scaling，2027年大厂 AI 还有四场硬仗要打 - 36Kr",
     "36氪：活动回顾｜海聚英才×WAIC：在AI中看见具体的人 - 36氪",
@@ -117,12 +117,12 @@
           "image": ""
         },
         {
-          "title": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 证券时报",
+          "title": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 证券时报网",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53cFJaZ25uMEwzdDRYaDVWb1VSNmdEYkRVXzBFR19lMjIxMG5WU0pwYXRwMVNYcmlDOE9FS0FhdWZQdHRqUHNXaVgyYWtMN1I3OFRiUQ?oc=5",
-          "source": "证券时报",
+          "source": "证券时报网",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
-          "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
+          "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报网",
           "image": ""
         }
       ]
@@ -248,30 +248,12 @@
       "en": "Creator and KOL viewpoints",
       "items": [
         {
-          "title": "公众号观点检索：WAIC / 世界人工智能大会",
-          "url": "https://www.google.com/search?q=site%3Amp.weixin.qq.com+WAIC+%E4%B8%96%E7%95%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A+%E8%A7%82%E7%82%B9",
-          "source": "Google Search",
-          "published_at": "",
+          "title": "AI赋能影视创作：产能暴涨但精品稀缺，创作者的生活体验成不可替代核心 - 虎嗅网",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qbGgyOS1STzgtNTNlVU1qRGx2a21RQ2pMMXh1Yl8yOWMwLU9lc1RLVlhYOFdCc3pEbktmNWlrX2p3TjlGWG5kYmRubnc5YUtkT1E?oc=5",
+          "source": "虎嗅网",
+          "published_at": "2026-07-19T15:00:00+08:00",
           "type": "观点",
-          "summary": "公开新闻源未抓到稳定公众号结果时，保留可点击检索入口，便于人工快速查看科技与科普作者更新。",
-          "image": ""
-        },
-        {
-          "title": "B站观点检索：WAIC 现场与科普解读",
-          "url": "https://www.google.com/search?q=site%3Abilibili.com+WAIC+%E4%B8%96%E7%95%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A+AI+%E8%A7%82%E7%82%B9",
-          "source": "Google Search",
-          "published_at": "",
-          "type": "观点",
-          "summary": "用于追踪视频创作者、科技媒体号和大会现场解读内容。",
-          "image": ""
-        },
-        {
-          "title": "知乎/专栏观点检索：AI 大会讨论",
-          "url": "https://www.google.com/search?q=WAIC+2026+%E4%B8%96%E7%95%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A+%E8%A7%82%E7%82%B9+%E7%9F%A5%E4%B9%8E+%E7%A7%91%E6%8A%80",
-          "source": "Google Search",
-          "published_at": "",
-          "type": "观点",
-          "summary": "用于补充大会期间的行业讨论、问答与长文观点。",
+          "summary": "AI赋能影视创作：产能暴涨但精品稀缺，创作者的生活体验成不可替代核心 虎嗅网",
           "image": ""
         }
       ]
@@ -346,7 +328,7 @@
         },
         {
           "title": "AI短剧的2026：人被AI放大，又被AI抛弃 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LdnJQNy11MHNEMHRsc19nMEdRbHdTVFZXMzNIclVOOGNoaG9Uck5qbGNadDhMX080LTNtS3k4Z19zS3lVLUdQcldqQXlYbXZz?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hWkhpMTRraldOOW5QVjJmSXR5NGxpeHVuTHJOd1BpRFh3SmF5bWN2QWhRX0tEbEFGRVZiMjdWWGF0ZlN6ZW9KM1BCcG82QQ?oc=5",
           "source": "36Kr",
           "published_at": "2026-12-28T16:00:00+08:00",
           "type": "媒体",
@@ -363,15 +345,6 @@
           "image": ""
         },
         {
-          "title": "取代人类后，AI发明了高级AI，普通AI怎么办？_哔哩哔哩 - Bilibili",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ldFdBLU43OFEtY1I4T3V6T0xadUFHOFJrRW9rODhvZUdkclQtcjNQbktad0l3bEw0QVdrajZTM1cteE9ZVU9kd0hmVjhJXzNXeFNZamJRcw?oc=5",
-          "source": "Bilibili",
-          "published_at": "2026-12-27T12:56:36+08:00",
-          "type": "媒体",
-          "summary": "取代人类后，AI发明了高级AI，普通AI怎么办？_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
           "title": "保护互联网50年的锁，是怎么被AI撬开的？_哔哩哔哩 - Bilibili",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KUlJLZUhtZnNRV3Z5QUhWd3ZqSF9SUWZHNFpyZVJJbjR1V2tSMFQ3Q0dnOGFNeV9rdWI3WlRYSGFJakRfNTRta2gzd2lubXVVeXUzSXdGTQ?oc=5",
           "source": "Bilibili",
@@ -381,12 +354,21 @@
           "image": ""
         },
         {
-          "title": "AI治理从原则走向安排：中美有限共治成多边治理现实选择 - 虎嗅网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EQnUwN1pTellBZXYwRkpnX0JwMUJHbUo3d0lXdjdfTFVFOEpIRVR1QzduSzhCbElzNlh5SzJPS2xycEhCbExlek9jVkJ0Z054M0h5Vw?oc=5",
-          "source": "虎嗅网",
-          "published_at": "2026-12-25T17:44:30+08:00",
+          "title": "2026世界人工智能大会观感与思考 - 华人头条",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXVzcVlqeDNmMHJzc0pmajdBSHhPb3I1OU0tTTg5S212dUZBOHAzNmJaY3V2RW9aa1NpelUwY2ZQYmt5WUhET2t3M285TWoxYnhsbW1sV3JLXzFINVNoTGpTdzh0MDlGZXU3R0dPSVYwbUQ3cV94eDFpRkFzLS1OQ3pRbEd5X1gt?oc=5",
+          "source": "华人头条",
+          "published_at": "2026-12-14T18:45:03+08:00",
           "type": "媒体",
-          "summary": "AI治理从原则走向安排：中美有限共治成多边治理现实选择 虎嗅网",
+          "summary": "2026世界人工智能大会观感与思考 华人头条",
+          "image": ""
+        },
+        {
+          "title": "以“上海定制”解锁专属精彩，2026进博会上海馆抢先看 - 京报网",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pYXpwRG5mSUlsazh1MGstQTBLTFlEeENIblVjUjhmVGc1TXFINEJmZEFiUEpCT2RaX2FNZUpNMmViczUxM3ZGcVFGUk02Wkk0M0pNTktndF9vZnk2ZVAzS1dNMTlrdFFmUnhGbFFMS0lZZw?oc=5",
+          "source": "京报网",
+          "published_at": "2026-11-02T16:00:00+08:00",
+          "type": "媒体",
+          "summary": "以“上海定制”解锁专属精彩，2026进博会上海馆抢先看 京报网",
           "image": ""
         }
       ]
@@ -499,12 +481,12 @@
           "image": ""
         },
         {
-          "title": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 证券时报",
+          "title": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 证券时报网",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53cFJaZ25uMEwzdDRYaDVWb1VSNmdEYkRVXzBFR19lMjIxMG5WU0pwYXRwMVNYcmlDOE9FS0FhdWZQdHRqUHNXaVgyYWtMN1I3OFRiUQ?oc=5",
-          "source": "证券时报",
+          "source": "证券时报网",
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "论坛",
-          "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报",
+          "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报网",
           "image": ""
         },
         {
@@ -603,15 +585,6 @@
           "published_at": "2026-07-17T15:00:00+08:00",
           "type": "媒体",
           "summary": "WAIC 2026现场直击：10万平米“AI宇宙”开启，智能伙伴陪你逛展！ 国际金融报",
-          "image": ""
-        },
-        {
-          "title": "视频丨2026世界人工智能大会逛展指南 请查收 - 光明网",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SMUJyM285UHdsUEFBbXVxeGtRdUozaDg1QWtHZ2J3V2lhSlpSaG5LZzJid3ZtLVdxMS1POEZLRnZJdVMwQWxoaTVpTlpwMnBaWWxlWGkwZTJvNW1rdHlWd1FST2t2QQ?oc=5",
-          "source": "光明网",
-          "published_at": "2026-07-15T15:00:00+08:00",
-          "type": "媒体",
-          "summary": "视频丨2026世界人工智能大会逛展指南 请查收 光明网",
           "image": ""
         },
         {
@@ -794,21 +767,21 @@
           "image": ""
         },
         {
-          "title": "36氪 x WAIC携手推出「AI Partner氪话未来直播间」，AI热门话题这里都在聊！ - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xZ0dDb2FZLTIzTWVFV0VFeUphVVBMeEtSWmdrUzRxSEpZdTY4OTdjN2NrNDNnNjNnZFVVLVBFRWZtMS1nZ1Z5X1lYM3p0dw?oc=5",
-          "source": "36Kr",
-          "published_at": "2024-07-02T15:00:00+08:00",
-          "type": "直播",
-          "summary": "36氪 x WAIC携手推出「AI Partner氪话未来直播间」，AI热门话题这里都在聊！ 36Kr",
-          "image": ""
-        },
-        {
           "title": "【直播回顾】WAIC开幕式现场直击01：沈南鹏孙正义等重磅嘉宾畅想对论 - 21财经",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fMmFDV0l4UzB5eWtiR25wYTJVUHd1UnA1UDZXSm92djZrQ3FFbHF2UWFuTHVYRWVLZ1hENmhOSWF5WGVTM2Z6OHMzeVZLOUkya0E?oc=5",
           "source": "21财经",
           "published_at": "2023-02-12T16:32:04+08:00",
           "type": "直播",
           "summary": "【直播回顾】WAIC开幕式现场直击01：沈南鹏孙正义等重磅嘉宾畅想对论 21财经",
+          "image": ""
+        },
+        {
+          "title": "直播预告 | 低比特量化、海量智能体、大模型创新实践，你感兴趣的开发工具与工程实践都在这 - 腾讯云",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00bWx2djU2Zm9KcnNHSjdkVXY0NXMwekNWTGFVeVVQYmpCSG5mMm1USnliMkRDSEx3cUtGX0xTemJMY1lMOHo0M1AwVGxlX01pTmtYSXJuZnRoRERMT3RSZg?oc=5",
+          "source": "腾讯云",
+          "published_at": "2022-09-05T15:00:00+08:00",
+          "type": "直播",
+          "summary": "直播预告 | 低比特量化、海量智能体、大模型创新实践，你感兴趣的开发工具与工程实践都在这 腾讯云",
           "image": ""
         }
       ]
@@ -888,16 +861,6 @@
     {
       "channel": "直播 / 逛展",
       "en": "Live & Expo",
-      "source": "光明网",
-      "title": "视频丨2026世界人工智能大会逛展指南 请查收",
-      "point": "视频丨2026世界人工智能大会逛展指南 请查收 光明网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SMUJyM285UHdsUEFBbXVxeGtRdUozaDg1QWtHZ2J3V2lhSlpSaG5LZzJid3ZtLVdxMS1POEZLRnZJdVMwQWxoaTVpTlpwMnBaWWxlWGkwZTJvNW1rdHlWd1FST2t2QQ?oc=5",
-      "published_at": "2026-07-15T15:00:00+08:00",
-      "type": "媒体"
-    },
-    {
-      "channel": "直播 / 逛展",
-      "en": "Live & Expo",
       "source": "智源社区",
       "title": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI",
       "point": "WAIC'26探展召集令！和量子位一起逛展、直播、聊AI 智源社区",
@@ -906,34 +869,44 @@
       "type": "直播"
     },
     {
+      "channel": "直播 / 逛展",
+      "en": "Live & Expo",
+      "source": "搜狐网",
+      "title": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会",
+      "point": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wN3EzWnhjaXRLUDVWaU1Wc3JONGtlZ2VGMFFGc0lsdVE2dG1EM2V0MVRTVDZrdUpQbmNjaUxvYUgya3VXTG9QV212dEl3cmFFTmc?oc=5",
+      "published_at": "2026-07-07T15:00:00+08:00",
+      "type": "直播"
+    },
+    {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "Google Search",
-      "title": "公众号观点检索：WAIC / 世界人工智能大会",
-      "point": "公开新闻源未抓到稳定公众号结果时，保留可点击检索入口，便于人工快速查看科技与科普作者更新。",
-      "url": "https://www.google.com/search?q=site%3Amp.weixin.qq.com+WAIC+%E4%B8%96%E7%95%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A+%E8%A7%82%E7%82%B9",
-      "published_at": "",
+      "source": "虎嗅网",
+      "title": "AI赋能影视创作：产能暴涨但精品稀缺，创作者的生活体验成不可替代核心",
+      "point": "AI赋能影视创作：产能暴涨但精品稀缺，创作者的生活体验成不可替代核心 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qbGgyOS1STzgtNTNlVU1qRGx2a21RQ2pMMXh1Yl8yOWMwLU9lc1RLVlhYOFdCc3pEbktmNWlrX2p3TjlGWG5kYmRubnc5YUtkT1E?oc=5",
+      "published_at": "2026-07-19T15:00:00+08:00",
       "type": "观点"
     },
     {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "Google Search",
-      "title": "B站观点检索：WAIC 现场与科普解读",
-      "point": "用于追踪视频创作者、科技媒体号和大会现场解读内容。",
-      "url": "https://www.google.com/search?q=site%3Abilibili.com+WAIC+%E4%B8%96%E7%95%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A+AI+%E8%A7%82%E7%82%B9",
-      "published_at": "",
-      "type": "观点"
+      "source": "21财经",
+      "title": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛",
+      "point": "WAIC现场直击08 | 当代青年对话智能农业新未来论坛 21财经",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hdUFwdV80NURjaHZNQi0wdjgwcHhWbDRtN2Y3YTRCLVk2MDNGYU84V0k4VUNrRWs3NjdtY3lHRmRQRTJDejJ1TXFxNnE2Z1cy?oc=5",
+      "published_at": "2026-12-20T01:07:53+08:00",
+      "type": "论坛"
     },
     {
       "channel": "嘉宾 / 自媒体",
       "en": "Guests & Creators",
-      "source": "Google Search",
-      "title": "知乎/专栏观点检索：AI 大会讨论",
-      "point": "用于补充大会期间的行业讨论、问答与长文观点。",
-      "url": "https://www.google.com/search?q=WAIC+2026+%E4%B8%96%E7%95%8C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E4%BC%9A+%E8%A7%82%E7%82%B9+%E7%9F%A5%E4%B9%8E+%E7%A7%91%E6%8A%80",
-      "published_at": "",
-      "type": "观点"
+      "source": "Bilibili",
+      "title": "WAIC 2026｜「未来计算·未来算力」论坛，头部科技现场对话新加坡工程院院士、南洋理工大学计算机与数据科学学院校长讲席教授、IEEE Fellow、ACM杰_哔哩哔哩",
+      "point": "WAIC 2026｜「未来计算·未来算力」论坛，头部科技现场对话新加坡工程院院士、南洋理工大学计算机与数据科学学院校长讲席教授、IEEE Fellow、ACM杰_哔哩哔哩 Bilibili",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jaVRVME5BVk42cGRyME9TTEVGYm16bTd3QTlDaGFYYkg3VUN2TWV2MW5ZcFZYdnVKcFFHdXhvM0QxaGxiS2N2VTdFbi1vMDYwLXZ5cC1B?oc=5",
+      "published_at": "2026-08-07T15:00:00+08:00",
+      "type": "论坛"
     }
   ],
   "sources": [
