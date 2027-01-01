@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T23:59:51.248630+08:00",
+  "generated_at": "2027-01-02T06:07:49.301354+08:00",
   "status": "auto",
-  "edition_title": "上海人工智能大会公开信号追踪 · 01月01日 23:59",
+  "edition_title": "上海人工智能大会公开信号追踪 · 01月02日 06:07",
   "summary": "本简报由自动任务从公开搜索源与可访问页面中生成，供企业家快速浏览大会论坛、直播、媒体报道与科技创作者观点。请以原始链接为准做最终核验。",
   "highlights": [
-    "本轮抓取到 媒体 136 条、直播 20 条、观点 1 条、论坛 25 条，已按企业家阅读场景分组。",
+    "本轮抓取到 媒体 135 条、直播 18 条、观点 1 条、论坛 26 条，已按企业家阅读场景分组。",
     "www.36kr.com：AI狂飙2026：三次转向席卷，谁被洗牌？ - www.36kr.com",
     "36Kr：入口、算力、模型和 Scaling，2027年大厂 AI 还有四场硬仗要打 - 36Kr",
     "36氪：活动回顾｜海聚英才×WAIC：在AI中看见具体的人 - 36氪",
@@ -90,6 +90,15 @@
           "image": ""
         },
         {
+          "title": "倒计时1天 | 2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程即将启幕 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQZ1pNSXhacUNLVERTZWNUaWRjZFlTN2Q4SjZqdW5MY3BhWmE0RWFyQTZ4VEFQUFdhZVFCc0RfZHFnUkM5Ulp0SURmMDlDdk1iQnFhbG1XQTlsaUZ3MVAtM2dSeGpvQzh3LWhPeHB4NjVQMWFCeldTYXhQOWx6MU8tVlpsYnpubkdDT3RXN25BQ2dfMTJIdkJZalZ0OUg3YUZJTTNnSGIyVXJzUGtjNDhvYzdSa3BPTUd6NWE1NjFCY01YUkhHeTN4UW9oYjd4R1g0d2NJWnlWUUNrS3E0S0VLb29pYzlqb0MxczI5UDgxSWR2MjNjSzQ3emNTR0Yzc0xSN3F0RzZaeDAwYl9zbTN2X21mR29wVlR0OUVOY2pnRWI0VTBTVTljS2diMkxmTU5XY0s1RUYwRnZsWXAtQ1dTN1VnMmJoLTh3UHV0Y05teTVhMHY5Y3BXWDBNZmhzNjg4VDdWMEptdkVndXpQaUpYeFNrejZwRVVFdTVFNDBYSDlOUGczN0dwYl9hdlRNSjQtNHdOMnV2MFduanpISWNPaUQtb0pTYk80VDJzQTRxRDZUdXhEWEFZbktKWUpadllpQVRvbmpXbV95VGRZZHpHQ1NWTHhHOWRSdWlVX28yckpSajRkbVZCWGQ2UklhN2hEUHRCMGdTRjRWUlgyZDFMYnZwOHNoX084WVI5R0Zn?oc=5",
+          "source": "启明创投",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "倒计时1天 | 2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程即将启幕 启明创投",
+          "image": ""
+        },
+        {
           "title": "2026世界人工智能大会人工智能国际标准化论坛在沪召开 - 中国科技网",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLWnpzNGcySXdrQlAxaUZfS0dBNVhqQl83SGYxYkZaQkdTYU1iUGh2OVlJcXJCV2F1ZVNLVVE5WFE1ZGtVMVBmV2hEeUhGQWc0aVdYYXF4dzRsWFh1eFF2V096LUhxdTVPa0o2V0o2SVg?oc=5",
           "source": "中国科技网",
@@ -115,15 +124,6 @@
           "type": "论坛",
           "summary": "WAIC 2026“从大模型到智能体：迈向自主智能新纪元”论坛圆满举办，多项智能体产业成果集中亮相 中华网",
           "image": ""
-        },
-        {
-          "title": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 - 证券时报网",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53cFJaZ25uMEwzdDRYaDVWb1VSNmdEYkRVXzBFR19lMjIxMG5WU0pwYXRwMVNYcmlDOE9FS0FhdWZQdHRqUHNXaVgyYWtMN1I3OFRiUQ?oc=5",
-          "source": "证券时报网",
-          "published_at": "2026-07-17T15:00:00+08:00",
-          "type": "论坛",
-          "summary": "2026世界人工智能大会暨人工智能全球治理高级别会议主论坛 证券时报网",
-          "image": ""
         }
       ]
     },
@@ -133,30 +133,12 @@
       "en": "Livestream rooms and replays",
       "items": [
         {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - finance.tom.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3alV1ZEVTamJ2VXdVZ0dhb0J6ZVRCcDJRdTVuMDNWUTVLcHNGVkYxZGl2b1VBQ2hnZUQ1dUx2bFdncXc3akgzTGZHZExKY295RFR1QTNmZlVvQQ?oc=5",
-          "source": "finance.tom.com",
-          "published_at": "2026-07-20T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 finance.tom.com",
-          "image": ""
-        },
-        {
           "title": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 - CSDN",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWOHdWYjdnS0J4R2ZoWWhmWXNGcGFOSG05MFM3OWNBaUVUQjRUdkRINEg2VVZqbUFScjRydEdkck1pRnUydy1HN2w2cFhUd0hCMnhxTlF6ejJxQW1VZHc?oc=5",
           "source": "CSDN",
           "published_at": "2026-07-20T15:00:00+08:00",
           "type": "直播",
           "summary": "WAIC 2026 | 禾蛙CEO何洪锴做客36氪直播间，首发猎头AI Agent Domi，共话猎头行业的AI解法 CSDN",
-          "image": ""
-        },
-        {
-          "title": "直播预约| 就在今日！相约2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTnYwM0NyX1JObFRzUU9DNUxhOUNPLVNrdG56TTRTRUpHc0R5UmRxTS01cTZaYlRrY05vWUlnR1l2ejNpd3RYYzFiT0pnYzhCamZ4MHhfemVpOUVfc2dqT1UxWGNEYm95RVBBd2FjMXRsc2RDZ3N4a0ZkQVhIZTFURGhkRndWN2c1MnFwS3lFX3VNc2htTkJUZng4YXRSQXZqNlJkUmdiVjZlYUZ0Tjcwa3VmdDVyVUt2UzZia0VPVC1SU3RpTEFoTEptYTBXSXZ0VGVsWU1qa3JZeG5yYzdUODJyOGV3YWZfQ0dFTGxJUHp2dmprQmQtbElRalN1TDMySkxmcWYteWtibndPSVowZVE3YnJDb1luamxUU0NaVlYycHI2UXRzVDBMbEJQcFRETFozQVlSRmowTXZZblVMMjhTVTRkbTJwU0c5UUl1QkZDbGR4WU9PNmZvbWZjNWR3OVU0VWJVS0tzSThUYmFBb2FnYmtPZktDcjJUalkwVl9aR001bFFoRk9RcHJUNmdNY2lRemU1M2dlN3djX05VS1N2YnR3VXUxRXZvWl9vZFZjLWIzd2NHei04OURLYUFsbHlsOFFKQkp5OHU1SjgwaWhxR3MxVWw2VzhqVkotNjkyV2loZnN3b2FvY09rQkJrOXlGb3NMWGdKQVI1U2J5WnZONG1tM29XUHV5QlJIWlp6aW9odENjUkhjcFo4SE8wbFhYWFNyRUxnbjZGeWEyaQ?oc=5",
-          "source": "启明创投",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "直播",
-          "summary": "直播预约| 就在今日！相约2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程 启明创投",
           "image": ""
         },
         {
@@ -238,6 +220,24 @@
           "published_at": "2026-07-07T15:00:00+08:00",
           "type": "直播",
           "summary": "蓝鲸新闻×WAIC 2026｜视频探馆、现场直播间、专场活动、私享局，邀您共赴盛会 搜狐网",
+          "image": ""
+        },
+        {
+          "title": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVNUEtMXVjbEQzam5uamVaRU85aWh4Q19RdHVRRnFBQ2xoSkptMUpVSGNTeVVtdmZKRmJrZXJMcUNVaUYtZjJ3VlNuTGJEQQ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-06-28T15:00:00+08:00",
+          "type": "直播",
+          "summary": "WAIC 2026 × 36氪「氪话未来直播间」：带着AI去前线 36Kr",
+          "image": ""
+        },
+        {
+          "title": "2026世界人工智能大会（WAIC 2026）× 36氪「氪话未来直播间」：携AI奔赴前线 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2M1d5eHpGYklHQ3Z1Z0s0Q0pUT1JYOTg4eE5FZVhZTzIwUWJUYWNwaHNWaGVUNlZuaDNZLTB3Vk5HcGxDbDM0RERRREVWS3BQZTlZ?oc=5",
+          "source": "36Kr",
+          "published_at": "2026-06-28T15:00:00+08:00",
+          "type": "直播",
+          "summary": "2026世界人工智能大会（WAIC 2026）× 36氪「氪话未来直播间」：携AI奔赴前线 36Kr",
           "image": ""
         }
       ]
@@ -354,21 +354,21 @@
           "image": ""
         },
         {
-          "title": "2026世界人工智能大会观感与思考 - 华人头条",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXVzcVlqeDNmMHJzc0pmajdBSHhPb3I1OU0tTTg5S212dUZBOHAzNmJaY3V2RW9aa1NpelUwY2ZQYmt5WUhET2t3M285TWoxYnhsbW1sV3JLXzFINVNoTGpTdzh0MDlGZXU3R0dPSVYwbUQ3cV94eDFpRkFzLS1OQ3pRbEd5X1gt?oc=5",
-          "source": "华人头条",
-          "published_at": "2026-12-14T18:45:03+08:00",
-          "type": "媒体",
-          "summary": "2026世界人工智能大会观感与思考 华人头条",
-          "image": ""
-        },
-        {
           "title": "以“上海定制”解锁专属精彩，2026进博会上海馆抢先看 - 京报网",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pYXpwRG5mSUlsazh1MGstQTBLTFlEeENIblVjUjhmVGc1TXFINEJmZEFiUEpCT2RaX2FNZUpNMmViczUxM3ZGcVFGUk02Wkk0M0pNTktndF9vZnk2ZVAzS1dNMTlrdFFmUnhGbFFMS0lZZw?oc=5",
           "source": "京报网",
           "published_at": "2026-11-02T16:00:00+08:00",
           "type": "媒体",
           "summary": "以“上海定制”解锁专属精彩，2026进博会上海馆抢先看 京报网",
+          "image": ""
+        },
+        {
+          "title": "定档10月22日！2026世界物理AI大会暨宇树合作伙伴生态大会将在杭州举办 - 新浪新闻_手机新浪网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hZGs5MDFoQXNEYm42S1ZZbktSV0lWbW12YngxQi10STF0eUdzeTQwUmtHcy1lQVFwdGNIMzdDZVdUcmJPb1BlVi1Fd1pNZVM3YUFkN2hkLXN0TlhZQ0NRSjFibkdVekpvX3pHV3hLWW85MHk5OVN2cQ?oc=5",
+          "source": "新浪新闻_手机新浪网",
+          "published_at": "2026-10-22T03:58:33+08:00",
+          "type": "媒体",
+          "summary": "定档10月22日！2026世界物理AI大会暨宇树合作伙伴生态大会将在杭州举办 新浪新闻_手机新浪网",
           "image": ""
         }
       ]
@@ -418,15 +418,6 @@
           "image": ""
         },
         {
-          "title": "直播预约| 就在今日！相约2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程 - 启明创投",
-          "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxPTnYwM0NyX1JObFRzUU9DNUxhOUNPLVNrdG56TTRTRUpHc0R5UmRxTS01cTZaYlRrY05vWUlnR1l2ejNpd3RYYzFiT0pnYzhCamZ4MHhfemVpOUVfc2dqT1UxWGNEYm95RVBBd2FjMXRsc2RDZ3N4a0ZkQVhIZTFURGhkRndWN2c1MnFwS3lFX3VNc2htTkJUZng4YXRSQXZqNlJkUmdiVjZlYUZ0Tjcwa3VmdDVyVUt2UzZia0VPVC1SU3RpTEFoTEptYTBXSXZ0VGVsWU1qa3JZeG5yYzdUODJyOGV3YWZfQ0dFTGxJUHp2dmprQmQtbElRalN1TDMySkxmcWYteWtibndPSVowZVE3YnJDb1luamxUU0NaVlYycHI2UXRzVDBMbEJQcFRETFozQVlSRmowTXZZblVMMjhTVTRkbTJwU0c5UUl1QkZDbGR4WU9PNmZvbWZjNWR3OVU0VWJVS0tzSThUYmFBb2FnYmtPZktDcjJUalkwVl9aR001bFFoRk9RcHJUNmdNY2lRemU1M2dlN3djX05VS1N2YnR3VXUxRXZvWl9vZFZjLWIzd2NHei04OURLYUFsbHlsOFFKQkp5OHU1SjgwaWhxR3MxVWw2VzhqVkotNjkyV2loZnN3b2FvY09rQkJrOXlGb3NMWGdKQVI1U2J5WnZONG1tM29XUHV5QlJIWlp6aW9odENjUkhjcFo4SE8wbFhYWFNyRUxnbjZGeWEyaQ?oc=5",
-          "source": "启明创投",
-          "published_at": "2026-07-19T15:00:00+08:00",
-          "type": "直播",
-          "summary": "直播预约| 就在今日！相约2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程 启明创投",
-          "image": ""
-        },
-        {
           "title": "WAIC 2026科学智能开放论坛举行，聚焦AI原生时代的科学闭环发现 - 上观",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jX19DcHJPT1BfbkRqTHIzU2dfcEFVV1RpZFFPSWJaZFhhT1FVWV82dTNRM1lOWGlNcEdYSHBURVN3TVExOVNHd1N4eFFBTV83RmF5RFQzZFZURjA?oc=5",
           "source": "上观",
@@ -442,6 +433,15 @@
           "published_at": "2026-07-19T15:00:00+08:00",
           "type": "论坛",
           "summary": "2026世界人工智能大会“AI未来发展论坛” 聚焦产学研深度融合 上观",
+          "image": ""
+        },
+        {
+          "title": "倒计时1天 | 2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程即将启幕 - 启明创投",
+          "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQZ1pNSXhacUNLVERTZWNUaWRjZFlTN2Q4SjZqdW5MY3BhWmE0RWFyQTZ4VEFQUFdhZVFCc0RfZHFnUkM5Ulp0SURmMDlDdk1iQnFhbG1XQTlsaUZ3MVAtM2dSeGpvQzh3LWhPeHB4NjVQMWFCeldTYXhQOWx6MU8tVlpsYnpubkdDT3RXN25BQ2dfMTJIdkJZalZ0OUg3YUZJTTNnSGIyVXJzUGtjNDhvYzdSa3BPTUd6NWE1NjFCY01YUkhHeTN4UW9oYjd4R1g0d2NJWnlWUUNrS3E0S0VLb29pYzlqb0MxczI5UDgxSWR2MjNjSzQ3emNTR0Yzc0xSN3F0RzZaeDAwYl9zbTN2X21mR29wVlR0OUVOY2pnRWI0VTBTVTljS2diMkxmTU5XY0s1RUYwRnZsWXAtQ1dTN1VnMmJoLTh3UHV0Y05teTVhMHY5Y3BXWDBNZmhzNjg4VDdWMEptdkVndXpQaUpYeFNrejZwRVVFdTVFNDBYSDlOUGczN0dwYl9hdlRNSjQtNHdOMnV2MFduanpISWNPaUQtb0pTYk80VDJzQTRxRDZUdXhEWEFZbktKWUpadllpQVRvbmpXbV95VGRZZHpHQ1NWTHhHOWRSdWlVX28yckpSajRkbVZCWGQ2UklhN2hEUHRCMGdTRjRWUlgyZDFMYnZwOHNoX084WVI5R0Zn?oc=5",
+          "source": "启明创投",
+          "published_at": "2026-07-18T15:00:00+08:00",
+          "type": "论坛",
+          "summary": "倒计时1天 | 2026WAIC启明创投·创业与投资论坛——从算力原点到应用落地的进化征程即将启幕 启明创投",
           "image": ""
         },
         {
@@ -629,15 +629,6 @@
           "published_at": "2026-08-07T15:00:00+08:00",
           "type": "论坛",
           "summary": "WAIC 2026｜「未来计算·未来算力」论坛，头部科技现场对话新加坡工程院院士、南洋理工大学计算机与数据科学学院校长讲席教授、IEEE Fellow、ACM杰_哔哩哔哩 Bilibili",
-          "image": ""
-        },
-        {
-          "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - finance.tom.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3alV1ZEVTamJ2VXdVZ0dhb0J6ZVRCcDJRdTVuMDNWUTVLcHNGVkYxZGl2b1VBQ2hnZUQ1dUx2bFdncXc3akgzTGZHZExKY295RFR1QTNmZlVvQQ?oc=5",
-          "source": "finance.tom.com",
-          "published_at": "2026-07-20T15:00:00+08:00",
-          "type": "直播",
-          "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 finance.tom.com",
           "image": ""
         },
         {
